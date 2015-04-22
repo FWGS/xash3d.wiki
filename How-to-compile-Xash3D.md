@@ -4,7 +4,7 @@ Make sure you have a gcc/clang toolchain, SDL2, CMake and OpenGL-compatible syst
 
 `mkdir /home/$USER/xash3d/ && cd /home/$USER/xash3d/`
 
-**2. Clone a HLSDK repository. We recommend use our fork of HLSDK because this can contain fixes for your architecture.**
+**2. Clone a HLSDK repository. We recommend use our fork of HLSDK because this may contain fixes for your architecture.**
 
 `git clone https://github.com/SDLash3D/halflife`
 
