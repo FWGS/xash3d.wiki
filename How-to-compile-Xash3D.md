@@ -8,7 +8,7 @@ Make sure you have a gcc/clang toolchain, SDL2, CMake and OpenGL-compatible syst
 
 `git clone https://github.com/SDLash3D/halflife`
 
-**3. Clone this Xash3D repository and go to it. **
+**3. Clone this Xash3D repository and go to it.**
 
 `git clone https://github.com/SDLash3D/xash3d && cd xash3d`
 
