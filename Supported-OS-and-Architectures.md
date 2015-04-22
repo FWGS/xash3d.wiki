@@ -7,4 +7,4 @@ One of the main goals of porting Xash3D -- supporting many operating systems and
 
 | Arch  | x86       | x86-64  | ARM       |
 | ----- | --------- | ------- | --------- |
-| Status| **Works** | Nope =( | **Works** |
+| Status| **Works** | Nope =( | **Works, gcc4.7+* |
