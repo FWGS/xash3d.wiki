@@ -2,7 +2,7 @@ One of the main goals of porting Xash3D -- supporting many operating systems and
 
 | OS-es  | Linux     | Windows   | Mac OS X   | Android          |
 | ------ | --------- | --------- | ---------- | ---------------- |
-| Status | **Works** | Nope =(   | Nope =(    | **Works, buggy** |
+| Status | **Works** | **Works**  | Nope =(    | **Works, buggy** |
 
 
 | Arch  | x86       | x86-64  | ARM       |
