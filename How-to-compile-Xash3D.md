@@ -21,3 +21,6 @@ Make sure you have a gcc/clang toolchain, SDL2, CMake and OpenGL-compatible syst
 `cmake ../`
 
 **6. `make`**
+
+### Build on non-standard systems
+If you have problems with cmake on your system, try make with Makefile.linux
