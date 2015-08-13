@@ -1,9 +1,8 @@
 # Roadmap
 ### Android port
-1. Solve hardfp/softfp interfaces problems
+1. Client input interface.
 2. Make 0.15 release
-3. Build Blue-Shift
-4. Make templates, examples and port guidelines for mod developers
+3. Make templates, examples and port guidelines for mod developers
 
 ### Common
 1. Add window resize support (maybe hidden, for mobile platforms)
