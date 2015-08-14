@@ -1,8 +1,9 @@
 # Roadmap
 ### Android port
-1. Client input interface.
-2. Make 0.15 release
-3. Make templates, examples and port guidelines for mod developers
+1. Stabilize java launcher interface. Broken now on some buggy devices
+2. Client input interface.
+3. Make 0.15 release
+4. Make templates, examples and port guidelines for mod developers
 
 ### Common
 1. Add window resize support (maybe hidden, for mobile platforms)
