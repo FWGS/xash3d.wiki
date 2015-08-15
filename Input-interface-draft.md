@@ -3,7 +3,7 @@ Clients have different platform-depended input code now.
 It is bad because we cannot use same functions (if we not rewrite almost half of SDL) on different platforms.
 ## Client part
 * Client will have ability to fully implement touch input. Drawing may be done by HUD.
-* Client will receive basic motion and look events form engine
+* Client will receive basic motion and look events from engine
 
 ### Client implementation
 #### Client will optionally export some functions to Engine:
