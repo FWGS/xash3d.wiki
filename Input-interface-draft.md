@@ -58,7 +58,7 @@ Client will rotate camera when needed as in mouse implementation
 
 Before calling ClientMove engine must get touch events.
 
-If client exported IN_ClientTouchEvent, it will be sent to client.
+If client exported IN_ClientTouchEvent, event will be sent to client.
 
 Otherwise engine will draw own touch interface.
 
@@ -67,7 +67,7 @@ Otherwise engine will draw own touch interface.
 
 Перед вызовом ClientMove движок обязан получить события о касании.
 
-Если из клиента экспортирована функция IN_ClientTouchEvent, она будет отправлена клиенту.
+Если из клиента экспортирована функция IN_ClientTouchEvent, событие будет отправлено клиенту.
 
 Иначе, движок будет рисовать свой touch-интерфейс.
 #### Other events / Другие события
