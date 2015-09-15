@@ -1,5 +1,7 @@
 Xash3D port is highly configurable. There is some variables that can be passed to CMake.
 
+To enable, write -DOPTION=true in CMake arguments.
+
 **`XASH_X11`** -- Enable X11 support. 
 
 **`XASH_IPX`** -- Enable IPX support. Note: Supported only on Windows.
