@@ -1,7 +1,7 @@
 ## Purpose / Цель
 **Eng:**
 Clients have different platform-depended input code now.
-It is bad because we cannot use same functions (if we not rewrite almost half of SDL) on different platforms.
+It is bad because we cannot use same functions (if we won't rewrite almost half of SDL) on different platforms.
 
 **Rus:**
 На текущий момент клиенты имеют некоторые части платформозависимого кода внутри себя. Это плохо, т.к. мы не можем использовать одинаковые функции (если не перепишем почти половину кода SDL) на разных платформах.
