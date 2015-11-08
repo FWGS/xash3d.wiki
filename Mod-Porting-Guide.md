@@ -2,7 +2,7 @@
 Original valve's server code was compatible with linux and gcc 2.x
 Never gcc versions made restriction, that breaks build.
 Now, to make it build with gcc 4.x, you need do folowwing:
-* Go to cbase.h and redefine macrosses as following
+* Go to cbase.h and redefine macros as following
 ```
 #define SetThink( a ) m_pfnThink = static_cast <void (CBaseEntity::*)(void)> (&a)
 #define SetTouch( a ) m_pfnTouch = static_cast <void (CBaseEntity::*)(CBaseEntity *)> (&a)
@@ -27,11 +27,12 @@ Most singleplayer mods does not really use vgui it all. It used in multiplayer o
 
 ## Porting
 
-First, remove all files and headers, that uses vgui (contains "vgui" in file name).
-After that, try to build it and remove vgui includes.
-Remove all gViewPort usings.
-Redefine all DLLEXPORT defines as empty field.
-Fix CAPS filenames in includes.
-Add ctype.h where it is need (tolower, isspace functions)
-Add string.h where it is need
+* First, remove all files and headers, that uses vgui (contains "vgui" in file name).
+* After that, try to build it and remove vgui includes.
+* Remove all gViewPort usings.
+* Redefine all DLLEXPORT defines as empty field (Place it under macro if you want to keep windows compatibility).
+* Fix CAPS filenames in includes (like STDIO.H).
+* Add ctype.h where it is need (tolower, isspace functions)
+* Add string.h where it is need
+* Add scoreboard_stub.cpp and input_stub.cpp from hlsdk-client to fix linking.
 
