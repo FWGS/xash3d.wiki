@@ -17,5 +17,11 @@ Now, to make it build with gcc 4.x, you need do folowwing:
 ```
 * Replace all SetThink(NULL), SetTouch(NULL), setUse(NULL) and SetBlocked(NULL) by ResetThink(), ResetTouch(), ResetUse() and ResetBlocked()
 * Sometimes you may need to add #include <ctype.h> if functions tolower or isspace are missing
+
 # Client porting
+
+##VGUI library
+
 Valve's client uses vgui library that is availiable only on x86 systems and has big amount of mistakes in headers. The best and simpliest way of porting is removing vgui dependency at all.
+Most singleplayer mods does not really use vgui it all. It used in multiplayer only to show score table and MOTD window
+
