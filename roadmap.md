@@ -1,7 +1,7 @@
 # Roadmap
 ### Android port
 1. Stabilize java launcher interface. Broken now on some buggy devices
-UPD: Use custom action instead of mime types would be better, WIP
+UPD: Using custom action instead of mime types would be better, WIP
 2. Client input interface.
 3. Make 0.15 release
 4. Make templates, examples and port guidelines for mod developers
