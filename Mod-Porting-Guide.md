@@ -50,3 +50,13 @@ Main changes are:
 * Remove +showscores/-showscores hooks from input.h
 * Fix cl_util.h
 
+### Second way: move mod to hlsdk-client
+Look at changes, you made in client.
+
+If it is not too much changes (for example, only some weapons was add) and make this changes in hlsdk-client
+
+You may use diff with original HLSDK you used and apply it as patch to hlsdk-client
+
+Files must have same line endings (use dos2unix on all files).
+
+I recomend to enable ignoring space changes in diff.
