@@ -1,4 +1,4 @@
-Xash3D port is highly configurable. There is some variables that can be passed to CMake.
+Xash3D port is highly configurable. There are some variables that can be passed to CMake.
 
 To enable, write -DOPTION=true in CMake arguments.
 
