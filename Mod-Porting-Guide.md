@@ -1,7 +1,7 @@
 # Server porting
-Original valve's server code was compatible with linux and gcc 2.x.
-Newer gcc versions have restriction which breaks building.
-Now, to make it build with gcc 4.x, you need do following:
+Original valve's server code was compatible with linux and gcc 2.x
+Never gcc versions made restriction, that breaks build.
+Now, to make it build with gcc 4.x, you need do folowwing:
 * Go to cbase.h and redefine macrosses as following
 ```
 #define SetThink( a ) m_pfnThink = static_cast <void (CBaseEntity::*)(void)> (&a)
@@ -20,7 +20,18 @@ Now, to make it build with gcc 4.x, you need do following:
 
 # Client porting
 
-## VGUI library
+##VGUI library
 
 Valve's client uses vgui library that is availiable only on x86 systems and has big amount of mistakes in headers. The best and simpliest way of porting is removing vgui dependency at all.
 Most singleplayer mods does not really use vgui it all. It used in multiplayer only to show score table and MOTD window
+
+## Porting
+
+First, remove all files and headers, that uses vgui (contains "vgui" in file name).
+After that, try to build it and remove vgui includes.
+Remove all gViewPort usings.
+Redefine all DLLEXPORT defines as empty field.
+Fix CAPS filenames in includes.
+Add ctype.h where it is need (tolower, isspace functions)
+Add string.h where it is need
+
