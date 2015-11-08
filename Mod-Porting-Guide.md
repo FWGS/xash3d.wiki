@@ -16,5 +16,6 @@ Now, to make it build with gcc 4.x, you need do folowwing:
 #define SetMoveDone( a ) m_pfnCallWhenMoveDone = static_cast <void (CBaseToggle::*)(void)> (&a)
 ```
 * Replace all SetThink(NULL), SetTouch(NULL), setUse(NULL) and SetBlocked(NULL) by ResetThink(), ResetTouch(), ResetUse() and ResetBlocked()
-
+* Sometimes you may need to add #include <ctype.h> if functions tolower or isspace are missing
 # Client porting
+Valve's client uses vgui library that is availiable only on x86 systems and has big amount of mistakes in headers. The best and simpliest way of porting is removing vgui dependency at all.
