@@ -36,3 +36,12 @@ First, remove all files and headers, that uses vgui (contains "vgui" in file nam
 * Add string.h where it is need
 * Add scoreboard_stub.cpp and input_stub.cpp from hlsdk-client to fix linking.
 Now you client should build and work correctly. Add input_xash3d.cpp from hlsdk-client project to fix input
+
+### Multiplayer fix
+Look at hlsdk-client project.
+Main changes are:
+* Add MOTD.cpp, scoreboard.cpp and input_xash3d.cpp
+* Add missing functions to hud_redraw.cpp, hud.cpp and tri.cpp, fix class defination in hud.h
+* Remove duplicate functions from hud.cpp and HOOK_MESSAGE's for it
+* Remove +showscores/-showscores hooks from input.h
+* Fix cl_util.h
