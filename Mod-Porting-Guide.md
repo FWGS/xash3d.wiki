@@ -33,7 +33,8 @@ Most singleplayer mods does not really use vgui it all. It used in multiplayer o
 First, remove all files and headers, that uses vgui (contains "vgui" in file name).
 * After that, try to build it and remove vgui includes.
 * Remove all gViewPort usings.
-* Redefine all DLLEXPORT defines as empty field (Place it under macro if you want to keep windows compatibility).
+* Redefine all DLLEXPORT defines as empty field (Place it under _WIN32 macro if you want to keep windows compatibility).
+* Remove hud_servers.cpp and Servers_Init/Servers_Shutdown from hud.cpp
 * Fix CAPS filenames in includes (like STDIO.H).
 * Add ctype.h where it is need (tolower, isspace functions)
 * Add string.h where it is need
