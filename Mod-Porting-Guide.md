@@ -1,7 +1,7 @@
 # Server porting
-Original valve's server code was compatible with linux and gcc 2.x
-Never gcc versions made restriction, that breaks build.
-Now, to make it build with gcc 4.x, you need do folowwing:
+Original valve's server code was compatible with linux and gcc 2.x.
+Newer gcc versions have restriction which breaks build.
+Now, to make it building with gcc 4.x, you need do following:
 * Go to cbase.h and redefine macros as following
 ```
 #define SetThink( a ) m_pfnThink = static_cast <void (CBaseEntity::*)(void)> (&a)
@@ -22,15 +22,15 @@ Now, to make it build with gcc 4.x, you need do folowwing:
 
 ##VGUI library
 
-Valve's client uses vgui library that is availiable only on x86 systems and has big amount of mistakes in headers. The best and simpliest way of porting is removing vgui dependency at all.
-Most singleplayer mods does not really use vgui it all. It used in multiplayer only to show score table and MOTD window
+Valve's client uses vgui library which is available only on x86 systems and has big amount of mistakes in headers. The best and simplest way of porting is removing vgui dependency at all.
+Most singleplayer mods does not really use vgui it all. It is used in multiplayer only to show score table and MOTD window
 
 ## Porting 
 
 ###First strategy: full port
 
 #### Basic port
-First, remove all files and headers, that uses vgui (contains "vgui" in file name).
+* First, remove all files and headers which use vgui (contains "vgui" in file name).
 * After that, try to build it and remove vgui includes.
 * Remove all gViewPort usings.
 * Redefine all DLLEXPORT defines as empty field (Place it under _WIN32 macro if you want to keep windows compatibility).
@@ -39,7 +39,7 @@ First, remove all files and headers, that uses vgui (contains "vgui" in file nam
 * Add ctype.h where it is need (tolower, isspace functions)
 * Add string.h where it is need
 * Add scoreboard_stub.cpp and input_stub.cpp from hlsdk-client to fix linking.
-Now you client should build and work correctly. Add input_xash3d.cpp from hlsdk-client project to fix input
+Now your client should be able to build and work correctly. Add input_xash3d.cpp from hlsdk-client project to fix input.
 
 #### Multiplayer fix
 Look at hlsdk-client project.
@@ -52,12 +52,12 @@ Main changes are:
 * Fix cl_util.h
 
 ### Second way: move mod to hlsdk-client
-Look at changes, you made in client.
+Look at changes you made in client.
 
-If it is not too much changes (for example, only some weapons was add) and make this changes in hlsdk-client
+If there is no much changes (for example, only some weapons was add), make these changes in hlsdk-client.
 
-You may use diff with original HLSDK you used and apply it as patch to hlsdk-client
+You may use diff with original HLSDK you used and apply it as patch to hlsdk-client.
 
 Files must have same line endings (use dos2unix on all files).
 
-I recomend to enable ignoring space changes in diff.
+I recommend to enable ignoring space changes in diff.
