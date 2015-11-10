@@ -54,7 +54,7 @@ Main changes are:
 ### Second way: move mod to hlsdk-client
 Look at changes you made in client.
 
-If there is no much changes (for example, only some weapons was add), make these changes in hlsdk-client.
+If there are not much changes (for example, only some weapons was add), add these changes in hlsdk-client.
 
 You may use diff with original HLSDK you used and apply it as patch to hlsdk-client.
 
