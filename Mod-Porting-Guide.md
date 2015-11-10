@@ -23,7 +23,7 @@ Now, to make it building with gcc 4.x, you need do following:
 ##VGUI library
 
 Valve's client uses vgui library which is available only on x86 systems and has big amount of mistakes in headers. The best and simplest way of porting is removing vgui dependency at all.
-Most singleplayer mods does not really use vgui it all. It is used in multiplayer only to show score table and MOTD window
+Most singleplayer mods don't really use vgui at all. It is used in multiplayer only to show score table and MOTD window
 
 ## Porting 
 
