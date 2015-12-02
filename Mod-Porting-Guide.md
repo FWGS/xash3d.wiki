@@ -65,3 +65,8 @@ Files must have same line endings (use dos2unix on all files).
 
 I recommend to enable ignoring space changes in diff.
 ### Writing Makefiles
+
+Use Makefile from hlsdk-client as Makefile example.
+Get .c and .cpp file lists from Visual Studio project and fill SRCS and SRCS_C variables to Makefile.
+Remove all files containing vgui in name from list, add missing include dirs.
+Do same for Android.mk if you are building for android.
