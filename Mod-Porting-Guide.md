@@ -29,19 +29,22 @@ Most singleplayer mods don't really use vgui at all. It is used in multiplayer o
 
 ###First strategy: full port
 
-#### Basic port
+#### Basic port (Stage 1)
 * First, remove all files and headers which use vgui (contains "vgui" in file name).
 * After that, try to build it and remove vgui includes.
 * Remove all gViewPort usings.
+* Remove all CVoiceManager usings (xash3d does not support voice)
 * Redefine all DLLEXPORT defines as empty field (Place it under _WIN32 macro if you want to keep windows compatibility).
 * Remove hud_servers.cpp and Servers_Init/Servers_Shutdown from hud.cpp
-* Fix CAPS filenames in includes (like STDIO.H).
+* Fix CAPS filenames in includes (like STDIO.H, replace by stdio.h).
+* Replace broken macros as DECLARE_MESSAGE, DECLARE_COMMAND by fixed examples from our hlsdk-client port (cl_util.h)
 * Add ctype.h where it is need (tolower, isspace functions)
-* Add string.h where it is need
+* Add string.h where it is need (memcpy, strcpy, etc)
+* Use in_defs.h from hlsdk_client
 * Add scoreboard_stub.cpp and input_stub.cpp from hlsdk-client to fix linking.
 Now your client should be able to build and work correctly. Add input_xash3d.cpp from hlsdk-client project to fix input.
 
-#### Multiplayer fix
+#### Multiplayer fix (Stage 2)
 Look at hlsdk-client project.
 
 Main changes are:
@@ -61,3 +64,4 @@ You may use diff with original HLSDK you used and apply it as patch to hlsdk-cli
 Files must have same line endings (use dos2unix on all files).
 
 I recommend to enable ignoring space changes in diff.
+### Writing Makefiles
