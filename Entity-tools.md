@@ -47,10 +47,12 @@ Print information about entity by identificator
 `ent_info <identificator>`
 
 ### ent_getvars
-Set client cvars containing entity information (for scripting)
+Set client cvars containing entity information (useful for scripting)
 
+`ent_getvars <identificator>`
+
+These cvars are set:
 ```
-ent_getvars <identificator>
 ent_last_name
 ent_last_num
 ent_last_inst
