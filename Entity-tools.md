@@ -136,3 +136,4 @@ if $ent_last_name == my_ent1_$name
 if $ent_last_name == my_ent2_$name
 :(ent2 actions)
 ```
+Note that scripting cannot be blocking. You cannot wait for server answer and continue. But you can use small scripts each calling other from ent_last_cb. The best use is user interaction. You can add touch buttons to screen or call user command menu actions by callbacks.
