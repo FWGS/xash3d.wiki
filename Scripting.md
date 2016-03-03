@@ -10,7 +10,7 @@ This is archive cvar, it will be saved.
 
 Console variables (or CVars) are present in all quake-based games.
 
-By deefault, it is settings, created  by engine, server or client libraries.
+By default, it is settings, created  by engine, server or client libraries.
 
 But you can use `set` command to define variiables even if they are not created by engine.
 
@@ -18,7 +18,7 @@ For example, you can set cvar before it is registered in code.
 
 `set defaultmap crossfire`
 
-This works even in server.cfg before server cvars initialization
+This works even in server.cfg before server cvars initialization, and engine will reuse it's value on cvar creation
 
 ## Aliases
 
@@ -63,4 +63,6 @@ Example:
 if $sv_cheats == 1
 :echo Cheats enabled, adding cheat menu
 :exec cheatmenu.cfg
+else
+:echo Please enable cheats to use this!
 ```
