@@ -54,7 +54,7 @@ Print information about entity by identificator
 `ent_info <identificator>`
 
 ### ent_getvars
-Set client cvars containing entity information (useful for scripting) and call ent_last_cb
+Set client cvars containing entity information (useful for [[Scripting]]) and call ent_last_cb
 
 `ent_getvars <identificator>`
 
