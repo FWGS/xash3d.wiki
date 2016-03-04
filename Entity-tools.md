@@ -77,7 +77,7 @@ Print short information about antities, filtered by pattern
 ### \<identificator\>
 
 * !cross: entity under aim
-* Instance code: !<number>_<serial>
+* Instance code: !\<number\>_\<seria\l>
  * set by ent_getvars command
 * Entity index
 * targetname pattern
