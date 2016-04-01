@@ -1,10 +1,18 @@
-One of the main goals of porting Xash3D -- supporting many operating systems and architectures.
+One of the main goals of Xash3D SDL -- support of many operating systems and architectures.
 
-| OS-es  | Linux     | Windows   | Mac OS X   | Android          |
-| ------ | --------- | --------- | ---------- | ---------------- |
-| Status | **Works** | **Works**  | Nope =(    | **Works, buggy** |
+| OS-es | Status |
+| ----- | ------ |
+| Linux | **Works**  |
+| Windows | **Works** |
+| *BSD  | **Works** |
+| Android | **Works** |
+| Mac OS X | *Buggy* |
+| iOS   | Nope =( |
+| Haiku | Nope =( |
 
+| Arch | Status |
+| ---- | ------ |
+| x86  | **Works** |
+| ARM  | **Works** |
 
-| Arch  | x86       | x86-64  | ARM       |
-| ----- | --------- | ------- | --------- |
-| Status| **Works** | Nope =( | **Works, gcc4.7+* |
+**NOTE**: Xash3D can build and work only on 32-bit.
