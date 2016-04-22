@@ -40,8 +40,10 @@ build Xash3D as:
     cd xash3d
     mkdir -p build
     cd build
-    cmake -DHL_SDK_DIR=../hlsdk -DXASH_SDL=yes -DXASH_VGUI=yes -DCMAKE_OSX_ARCHITECTURES=i386 ../
+    cmake -DHL_SDK_DIR=../hlsdk -DXASH_SDL=yes -DXASH_VGUI=yes ../
     make
+
+See other possible configurations in our wiki: [[Possible-configurations]]
 
 ## Manual build (without CMake)
 
