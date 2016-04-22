@@ -1,26 +1,28 @@
 **Table of Contents**  *generated with [DocToc](http://doctoc.herokuapp.com/)*
 
-- [How to build with CMake (recommended for non-Windows)](#)
-- [Manual build (without CMake)](#)
-	- [Building Engine](#)
-	- [After building engine, build launch binary:](#)
-- [Building on Windows](#)
-	- [Building and running on Windows with Visual Studio 2013 (recommended for Windows)](#)
-	- [Building with Visual Studio 6](#)
-	- [Building with MinGW:](#)
-- [Building mods](#)
-	- [Linux](#)
-		- [microndk](#)
-		- [Other way is using Makefile.linux or valve's makefile for mod, or writing own makefile](#)
-	- [Windows](#)
-- [Running](#)
-	- [Manual running](#)
-	- [Running with GDB](#)
-	- [Using DLL Loader](#)
-        - [MinGW](#)
-                 - [Running under GDB](#)
+- [Building](#building)
+	- [CMake (recommended for non-Windows)](#cmake-recommended-for-non-windows)
+	- [Manual build (without CMake)](#manual-build-without-cmake)
+		- [Building Engine](#building-engine)
+		- [Building launch binary](#building-launch-binary)
+	- [Building on Windows](#building-on-windows)
+		- [Visual Studio 2013 (recommended for Windows)](#visual-studio-2013-recommended-for-windows)
+		- [Visual Studio 6](#visual-studio-6)
+		- [MinGW](#mingw)
+	- [Building Game mods](#building-game-mods)
+		- [Linux](#linux)
+			- [microndk](#microndk)
+			- [Makefile.linux](#makefile-linux)
+		- [Windows](#windows)
+- [Running](#running)
+	- [Manual running](#manual-running)
+	- [Running with GDB](#running-with-gdb)
+	- [Using DLL Loader](#using-dll-loader)
+	- [Running MinGW builds](#running-mingw-builds)
+		- [Running MinGW builds under GDB](#running-mingw-builds-under-gdb)
 
-# How to build with CMake (recommended for non-Windows)
+# Building
+## CMake (recommended for non-Windows)
 
 If you want to enable VGUI support, you need [Half-Life 1 SDK](https://github.com/SDLash3D/halflife)
 to build vgui_support library.
@@ -41,9 +43,9 @@ build Xash3D as:
     cmake -DHL_SDK_DIR=../hlsdk -DXASH_SDL=yes -DXASH_VGUI=yes -DCMAKE_OSX_ARCHITECTURES=i386 ../
     make
 
-# Manual build (without CMake)
+## Manual build (without CMake)
 
-## Building Engine
+### Building engine
 
 If you want to build Xash3D for some embedded device or just do not want to use CMake, 
 use Makefile.linux instead
@@ -69,7 +71,7 @@ or
 
     make -f Makefile.linux XASH_DEDICATED=1 XASH_DLL_LOADER=1
 
-## After building engine, build launch binary:
+### Building launch binary
 
     cd (xash3d)/game_launch
     gcc xash.c -o xash -ldl -lrt -lm
@@ -78,7 +80,9 @@ You may build engine with XASH_SINGLE_BINARY instead:
 
     make -f Makefile.linux XASH_SINGLE_BINARY=1 xash
 
-# Building and running on Windows with Visual Studio 2013 (recommended for Windows)
+## Building on Windows
+
+### Visual Studio 2013 (recommended for Windows)
 
 Download latest prebuilt SDL2 from
 
@@ -104,7 +108,7 @@ Move `vgui_support.dll` into `valve` folder.
 
 Now you good to go, just run `xash.exe`.
 
-# Building with Visual Studio 6
+### Visual Studio 6
 
 This is legacy configuration, but msvc6 seems to generate more stable and more effective code
 
@@ -115,7 +119,7 @@ Setup your msvc6 enviroment, unpack SDL2-2.0.4 to xash3d folder and do:
     cd (xash3d)\game_launch
     ..\msvc6\build_launch.bat
 
-# Building with MinGW:
+### MinGW
 
 The most effective configuration, but maybe unstable.
 Setup your MinGW environment and run:
@@ -125,17 +129,17 @@ Setup your MinGW environment and run:
 
     engine will be built to single exe binary
 
-# Building mods
+## Building mods
 
-## Linux
+### Linux
 
-### microndk
+#### microndk
 
 All mods that ported to android may be build to linux using Android.mk with microndk:
 
 [https://github.com/SDLash3D/microndk]
 
-Clone microndk repo somewhere, change xash3d_cinfig to preffered configuration (change arch to x86 
+Clone microndk repo somewhere, change xash3d_config to preffered configuration (change arch to x86 
 for example)
 
 Go to dlls folder if you are building server or cl_dlls if you are building client and do:
@@ -148,9 +152,9 @@ Do:
 
 every time when you build client after building server
 
-### Other way is using Makefile.linux or valve's makefile for mod, or writing own makefile
+#### Makefile.linux
 
-## Windows
+### Windows
 
 On windows common way is using Visual Studio as many mods does not correctly work with mingw.
 
@@ -205,13 +209,13 @@ Put vgui_support.dll from windows build to your game data folder and run:
 
     LD_LIBRARY_PATH=. ./xash -dev 5 -vguilib vgui.dll -clientlib valve/cl_dlls/client.dll -dll dlls/hl.dll
 
-## MinGW:
+## Running MinGW builds
 
 Put exe file to your game data directory
 
     cd (game)\
     xash_bin -dev 5
 
-### Running under GDB
+### Running MinGW builds under GDB
 
     gdb --args ./xash_bin.exe -dev 5
