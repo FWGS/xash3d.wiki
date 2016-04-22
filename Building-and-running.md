@@ -129,7 +129,7 @@ Setup your MinGW environment and run:
 
     engine will be built to single exe binary
 
-## Building mods
+## Building game mods
 
 ### Linux
 
@@ -199,11 +199,11 @@ Put xash3d binaries and vgui(optionally) to you game data directory and run:
 
     LD_LIBRARY_PATH=. ./xash -dev 5
 
-## Manual running under GDB:
+## Running under GDB
 
     LD_LIBRARY_PATH=. gdb --args ./xash -dev 5
 
-## Using DLL Loader:
+## Using DLL Loader
 
 Put vgui_support.dll from windows build to your game data folder and run:
 
