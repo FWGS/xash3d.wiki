@@ -52,4 +52,10 @@ xashds
 ***
 
 ## Troubleshooting
+### Can't install the package on 64-bit Linux
+
+Execute in console: `dpkg --add-architecture i386` and try again!
+
+''''
+
 ### TODO
