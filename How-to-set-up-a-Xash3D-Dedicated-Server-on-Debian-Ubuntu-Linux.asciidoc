@@ -2,16 +2,22 @@
 
 **1.** Add a repository corresponding to your distro from link:http://software.opensuse.org/download.html?project=home%3Aa1batross&package=xashds[OBS]
 
+''''
+
 **2.** Install XashDS:
 ```
 # aptitude install xashds
 ```
 
-**3.** XashDS is installed in /usr/games directory. So add your user to `games` group. 
+''''
+
+**3.** XashDS is installed in /usr/games directory. So add your user to `games` group. +
 **NOTE**: It will be good, if you will create a separate user for **XashDS**.
 ```
 $ usermod -a -G games ${USER}
 ```
+
+''''
 
 **4.** Create directory for server:
 ```
@@ -19,23 +25,28 @@ $ mkdir -p ${HOME}/xashds
 $ cd ${HOME}/xashds
 ```
 
+''''
+
 **5.** Copy the game files to created directory. 
-For example, for **Half-Life*** it's a `valve` folder. 
-For **Counter-Strike** it will be `valve` and `cstrike` folders.
+For example, for **Half-Life*** it's a `valve` folder. +
+For **Counter-Strike** it will be `valve` and `cstrike` folders. +
 **NOTE**: You can obtain it from Steam. See link:https://developer.valvesoftware.com/wiki/SteamCMD[SteamCMD].
 
+''''
 
-**6.** Set up the server. Open the `server.cfg` with your favourite text editor. 
-It's **recommended** to set `rcon_password`, `port` and `public` cvars.
-**NOTE**: If you want running **Counter-Strike** server, set `sv_skipshield 1` in config. Otherwise all players will have an invisible permanent shield.
-**NOTE**: Set `public 1` if you want your server be **discoverable through Internet Games** section in Xash3D SDL.
+**6.** Set up the server. Open the `server.cfg` with your favourite text editor. +
+**NOTE**: If you want running **Counter-Strike** server, set `sv_skipshield 1` in config. Otherwise all players will have an invisible permanent shield. +
+**NOTE**: Set `public 1` if you want your server be **discoverable through Internet Games** section in Xash3D SDL. +
 **NOTE**: Example from celest.in server on link:https://gist.github.com/a1batross/3ad52e7e335ef03772f5ac5c190a28dc[Gist]
+
+''''
 
 **7.** Run server
 ```
 xashds
 ```
 **NOTE**: Add `-game gamedir` to  arguments, if you want to run a mod. For example, for **Counter-Strike** it will be `xashds -game cstrike`.
+
 **NOTE**: You can run XashDS in `screen`, so server will run after closing SSH session. 
 
 ***
