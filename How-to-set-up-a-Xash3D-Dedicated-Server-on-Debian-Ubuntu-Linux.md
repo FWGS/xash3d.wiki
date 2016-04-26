@@ -1,1 +1,1 @@
-Тут вроде должна была быть инструкция, не?
+[[How-to-set-up-a-Xash3D-Dedicated-Server-on-Debian-or-Ubuntu]]
