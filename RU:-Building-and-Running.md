@@ -29,7 +29,7 @@
 Если вы хотите поддержки VGUI, вам нужен [Half-Life 1 SDK](https://github.com/SDLash3D/halflife)
 для сборки библиотеки vgui_support.
 
-**NOTE**: VGUI работает только на Linux/MacOSX/Windows и только для x86. 
+**Примечание**: VGUI работает только на Linux/MacOSX/Windows и только для x86. 
 Если вам вы не желаете использовать VGUI, либо не в состоянии по описанной причине выше, собирайте Xash3D с аргументом `-DXASH_VGUI=no`.
 
 Склонируйте репозиторий Xash3D через git:
