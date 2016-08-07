@@ -26,7 +26,7 @@
 # Building
 ## CMake (рекомендовано для не-Windows)
 
-Если вы хотите поддержки VGUI, вам нужен [Half-Life 1 SDK](https://github.com/SDLash3D/halflife)
+Если вам требуется поддержка VGUI, вам нужен [Half-Life 1 SDK](https://github.com/SDLash3D/halflife)
 для сборки библиотеки vgui_support.
 
 **Примечание**: VGUI работает только на Linux/MacOSX/Windows и только для x86. 
