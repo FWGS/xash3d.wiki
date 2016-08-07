@@ -30,7 +30,10 @@ to build vgui_support library.
 **NOTE**: VGUI is exists only for Linux/MacOSX/Windows and only for x86. 
 Disable it by `-DXASH_VGUI=no` if you are targetting non-supported architecture.
 
-Clone it with git:
+Clone Xash3D repository using git:
+    git clone https://github.com/FWGS/xash3d
+
+Clone Half Life 1 SDK with git:
 
     git submodule init && git submodule update
 
