@@ -10,9 +10,8 @@ One of the main goals of Xash3D SDL -- support of many operating systems and arc
 | iOS   | Nope =( |
 | Haiku | Nope =( |
 
-| Arch | Status |
-| ---- | ------ |
-| x86  | **Works** |
-| ARM  | **Works** |
-
-**NOTE**: Xash3D can build and work only on 32-bit.
+| Arch  | Status |
+| ----- | ------ |
+| x86   | **Works** |
+| ARM   | **Works** |
+| amd64 | *Buggy* |
