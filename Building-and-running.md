@@ -131,7 +131,7 @@ The most effective configuration, but maybe unstable.
 Setup your MinGW environment and run:
 
     cd (xash3d)\engine\
-    mingw32-make -f Makefile.mingw
+    CC=gcc mingw32-make -f Makefile.mingw
 
     engine will be built to single exe binary
 
