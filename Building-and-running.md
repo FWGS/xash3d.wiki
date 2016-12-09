@@ -176,7 +176,7 @@ You may use microndk to build it. Build process is very similar to linux one.
 
 Copy **valve** folder from Half-Life:
 
-    cp -r $HOME/.steam/steam/SteamApps/common/Half-Life/valve $HOME/Games/Xash3D
+    cp -r $HOME/.steam/steam/steamapps/common/Half-Life/valve $HOME/Games/Xash3D
 
 **NOTE**: If you build with CMake, you can now use `make install`. It will install binaries where 
 they must be located. So just run `xash3d` from command line in directory where is gamedata is located. 
