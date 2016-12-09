@@ -2,7 +2,7 @@ One of the main goals of Xash3D SDL -- support of many operating systems and arc
 
 | OS-es | Status |
 | ----- | ------ |
-| Linux | **Works**  |
+| GNU/Linux | **Works**  |
 | Windows | **Works** |
 | *BSD  | **Works** |
 | Android | **Works** |
