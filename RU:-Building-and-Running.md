@@ -54,27 +54,27 @@ Implying Half Life 1 SDK склонирован в директорию `hlsdk`,
 
 ### Building engine
 
-If you want to build Xash3D for some embedded device or just do not want to use CMake, 
-use Makefile.linux instead
+Если вы хотите собрать Xash3D для встраиваемого устройства или избежать использования CMake, 
+то используйте Makefile.linux
 
     cd (xash3d)/engine
     make -f Makefile.linux XASH_VGUI=1
 
-or
+или
 
     make -f Makefile.linux XASH_DEDICATED=1
 
-To enable dll support on linux, build loader library:
+Чтобы включить поддержку dll на linux, соберите библиотеку загрузчика:
 
     cd (xash3d)/loader
     make -f Makefile.linux libloader.so libloader.a
     cp libloader.so libloader.a ../engine/
 
-And built engine with XASH_DLL_LOADER=1:
+И соберите движок с параметром XASH_DLL_LOADER=1:
 
     make -f Makefile.linux XASH_VGUI=1 XASH_SDL=1 XASH_DLL_LOADER=1
 
-or
+или
 
     make -f Makefile.linux XASH_DEDICATED=1 XASH_DLL_LOADER=1
 
