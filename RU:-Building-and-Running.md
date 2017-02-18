@@ -6,7 +6,7 @@
 	- [CMake (рекомендовано для не-Windows)](#cmake-recommended-for-non-windows)
 	- [Ручная сборка (без CMake)](#manual-build-without-cmake)
 		- [Сборка движка](#building-engine)
-		- [Building launch binary](#building-launch-binary)
+		- [Сборка библиотеки запуска](#building-launch-binary)
 	- [Сборка на Windows](#building-on-windows)
 		- [Visual Studio 2013 (рекомендуется для Windows)](#visual-studio-2013-recommended-for-windows)
 		- [Visual Studio 6](#visual-studio-6)
@@ -30,7 +30,7 @@
 для сборки библиотеки vgui_support.
 
 **Примечание**: VGUI работает только на Linux/MacOSX/Windows и только для x86. 
-Если вам вы не желаете использовать VGUI, либо не в состоянии по описанной причине выше, собирайте Xash3D с аргументом `-DXASH_VGUI=no`.
+Если вы не желаете использовать VGUI, либо не в состоянии по описанной причине выше, собирайте Xash3D с аргументом `-DXASH_VGUI=no`.
 
 Склонируйте репозиторий Xash3D через git:
 
@@ -40,7 +40,7 @@
 
     git submodule init && git submodule update
 
-Implying Half Life 1 SDK склонирован в директорию `hlsdk`, теперь можно собрать Xash3D:
+Half Life 1 SDK склонирован в директорию `hlsdk`, теперь можно собрать Xash3D:
     
     cd xash3d
     mkdir -p build # Создаём директорию build
@@ -50,9 +50,9 @@ Implying Half Life 1 SDK склонирован в директорию `hlsdk`,
 
 Также есть другие конфигурации в нашей вики на английском языке: [[Possible-configurations]]
 
-## Manual build (without CMake)
+## Ручная сборка (без CMake)
 
-### Building engine
+### Сборка движка
 
 Если вы хотите собрать Xash3D для встраиваемого устройства или избежать использования CMake, 
 то используйте Makefile.linux
@@ -78,12 +78,12 @@ Implying Half Life 1 SDK склонирован в директорию `hlsdk`,
 
     make -f Makefile.linux XASH_DEDICATED=1 XASH_DLL_LOADER=1
 
-### Building launch binary
+### Сборка библиотеки запуска
 
     cd (xash3d)/game_launch
     gcc xash.c -o xash -ldl -lrt -lm
 
-You may build engine with XASH_SINGLE_BINARY instead:
+После этого вы можете использовать XASH_SINGLE_BINARY:
 
     make -f Makefile.linux XASH_SINGLE_BINARY=1 xash
 
