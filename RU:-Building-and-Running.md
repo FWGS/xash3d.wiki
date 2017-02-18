@@ -2,8 +2,8 @@
 
 Перевод готов на 5%
 
-- [Сборка](#building)
-	- [CMake (рекомендовано для не-Windows)](#cmake-recommended-for-non-windows)
+- [Сборка](#сборка)
+	- [CMake (рекомендовано для не-Windows)](#cmake-рекомендовано-для-не-windows)
 	- [Ручная сборка (без CMake)](#manual-build-without-cmake)
 		- [Сборка движка](#building-engine)
 		- [Сборка библиотеки запуска](#building-launch-binary)
