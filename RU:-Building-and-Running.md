@@ -23,7 +23,7 @@
 	- [Running MinGW builds](#running-mingw-builds)
 		- [Running MinGW builds under GDB](#running-mingw-builds-under-gdb)
 
-# Building
+# Сборка
 ## CMake (рекомендовано для не-Windows)
 
 Если вам требуется поддержка VGUI, вам нужен [Half-Life 1 SDK](https://github.com/SDLash3D/halflife)
