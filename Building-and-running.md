@@ -34,6 +34,10 @@ Clone Xash3D repository using git:
 
     git clone https://github.com/FWGS/xash3d
 
+Move to the Xash3D folder:
+
+    cd xash3d
+
 Clone Half Life 1 SDK with git:
 
     git submodule init && git submodule update
@@ -41,10 +45,9 @@ Clone Half Life 1 SDK with git:
 Implying Half Life 1 SDK is cloned into `hlsdk` you should be able to
 build Xash3D as:
     
-    cd xash3d
     mkdir -p build
     cd build
-    cmake -DHL_SDK_DIR=../hlsdk -DXASH_SDL=yes -DXASH_VGUI=yes ..
+    cmake -DHL_SDK_DIR=../hlsdk -DXASH_SDL=yes -DXASH_VGUI=yes ../
     make
 
 See other possible configurations in our wiki: [[Possible-configurations]]
