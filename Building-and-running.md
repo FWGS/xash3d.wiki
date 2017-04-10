@@ -49,12 +49,14 @@ build Xash3D as:
     cd build
 
 On 32 bit systems:
+
     cmake -DHL_SDK_DIR=../hlsdk -DXASH_SDL=yes -DXASH_VGUI=yes ../ && make
 
 On 64 bit systems:
+
     cmake -DHL_SDK_DIR=../hlsdk -DXASH_SDL=yes -DXASH_VGUI=yes -DCMAKE_C_FLAGS="-m32" -DCMAKE_CXX_FLAGS="-m32" -DCMAKE_EXE_LINKER_FLAGS="-m32" ../ && make
 
-**NOTE**: Xash3D FWGS itself supports 64-bit build, but due to it's useless, it's forced to disabled by default. If you really know WHY you need 64 bit build of Xash3D FWGS, pass -DXASH_64BIT=yes to cmake.
+**NOTE**: Xash3D FWGS itself supports 64-bit build, but due to it's useless, it's not allowed by default. If you really know WHY you need 64 bit build of Xash3D FWGS, pass -DXASH_64BIT=yes to cmake.
 
 See other possible build configurations in our wiki: [[Possible-configurations]]
 
