@@ -199,7 +199,7 @@ After a successful build, copy the next files to some other directory where you 
 
 If you built it with XASH_VGUI, also copy vgui.so:
 
-    cp ../hlsdk/linux/vgui.so vgui_support/vgui_support.so $HOME/Games/Xash3D
+    cp ../hlsdk/linux/vgui.so vgui_support/libvgui_support.so $HOME/Games/Xash3D
     
 Copy script:
 
