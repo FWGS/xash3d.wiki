@@ -179,9 +179,17 @@ Just open project and build it.
 
 Other is using mingw and microndk, but it was not tested yet.
 
-hlsdk-xash3d seems to work fine with mingw.
+hlsdk-xash3d based mods may work fine with mingw.
 
 You may use microndk to build it. Build process is very similar to linux one.
+
+After setting up MinGW enviroment, do:<br>
+`mingw32-make -f \path\to\microndk\Microndk.mk`
+
+to build 64-bit library, use:<br>
+`mingw32-make -f \path\to\microndk\Microndk.mk 64BIT=1`
+
+Edit xash3d_config.mk to set optimal CFLAGS if you are running server
 
 # Running
 
