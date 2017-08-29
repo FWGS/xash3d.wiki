@@ -115,4 +115,11 @@ execing userconfig.d/autobuy.cfg
 execing userconfig.d/touch_defalias.cfg
 
 
+
+
+
+
+
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+how my settıng
 server appead to be you
