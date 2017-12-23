@@ -20,14 +20,14 @@ Now, to make it building with gcc 4.x, you need do following:
 
 # Client porting
 
-##VGUI library
+## VGUI library
 
 Valve's client uses vgui library which is available only on x86 systems and has big amount of mistakes in headers. The best and simplest way of porting is removing vgui dependency at all.
 Most singleplayer mods don't really use vgui at all. It is used in multiplayer only to show score table and MOTD window
 
 ## Porting 
 
-###First strategy: full port
+### First strategy: full port
 
 #### Basic port (Stage 1)
 * First, remove all files and headers which use vgui (contains "vgui" in file name).
@@ -45,7 +45,7 @@ Most singleplayer mods don't really use vgui at all. It is used in multiplayer o
 Now your client should be able to build and work correctly. Add input_xash3d.cpp from hlsdk-client project to fix input.
 
 #### Multiplayer fix (Stage 2)
-Look at hlsdk-client project.
+Look at hlsdk-xash3d project.
 
 Main changes are:
 * Add MOTD.cpp, scoreboard.cpp and input_xash3d.cpp
@@ -54,7 +54,7 @@ Main changes are:
 * Remove +showscores/-showscores hooks from input.h
 * Fix cl_util.h
 
-### Second way: move mod to hlsdk-client
+### Second way: move mod to hlsdk-xash3d
 Look at changes you made in client.
 
 If there are not much changes (for example, only some weapons was add), add these changes in hlsdk-client.
