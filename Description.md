@@ -2,8 +2,8 @@
 
 _Description for any Android Markets(Aptoide, FDroid, GP, etc)_
 
-Xash3D SDL is a crossplatform fork of Xash3D. Engine originally written by Uncle Mike. 
-Port to Android is made by SDLash3D team. 
+Xash3D FWGS is a crossplatform fork of Xash3D. Engine originally written by Uncle Mike. 
+Port to Android is made by Flying With Gauss team. 
 
 Xash3D is an engine aiming to be compatible with the GoldSrc Engine. GoldSrc powers the legendary game Half-Life and it's expansions as well as mods designed for it. 
 
