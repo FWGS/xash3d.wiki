@@ -5,10 +5,9 @@
 	- [Manual build (without CMake)](#manual-build-without-cmake)
 		- [Building Engine](#building-engine)
 		- [Building launch binary](#building-launch-binary)
-	- [Building on Windows](#building-on-windows)
-		- [Visual Studio 2013 (recommended for Windows)](#visual-studio-2013-recommended-for-windows)
-		- [Visual Studio 6](#visual-studio-6)
-		- [MinGW](#mingw)
+		- [Building on Windows](#building-on-windows)
+			- [Visual Studio 6](#visual-studio-6)
+			- [MinGW](#mingw)
 	- [Building Game mods](#building-game-mods)
 		- [Linux](#linux)
 			- [microndk](#microndk)
@@ -22,10 +21,9 @@
 		- [Running MinGW builds under GDB](#running-mingw-builds-under-gdb)
 
 # Building
-## CMake (recommended for non-Windows)
+## CMake (recommended)
 
-If you want to enable VGUI support, you need [Half-Life 1 SDK](https://github.com/SDLash3D/halflife)
-to build vgui_support library.
+If you want to enable VGUI support, you need [part of Half-Life 1 SDK](https://github.com/FWGS/vgui-dev) to build vgui_support library.
 
 **NOTE**: VGUI is exists only for Linux/MacOSX/Windows and only for x86. 
 Disable it by `-DXASH_VGUI=no` if you are targetting non-supported architecture.
@@ -42,8 +40,7 @@ Clone Half Life 1 SDK with git:
 
     git submodule init && git submodule update
 
-Implying Half Life 1 SDK is cloned into `hlsdk` you should be able to
-build Xash3D as:
+Implying VGUI headers and library is cloned into `hlsdk` you should be able to build Xash3D as:
     
     mkdir -p build
     cd build
@@ -56,11 +53,19 @@ On 64 bit systems:
 
     cmake -DHL_SDK_DIR=../hlsdk -DXASH_SDL=yes -DXASH_VGUI=yes -DCMAKE_C_FLAGS="-m32" -DCMAKE_CXX_FLAGS="-m32" -DCMAKE_EXE_LINKER_FLAGS="-m32" ../ && make
 
+**NOTE**: On Windows you need to pass additional keys to target specific version of Visual Studio and set SDL2 path. For example:
+    
+    -G "Visual Studio 15 2017" -DSDL2_PATH="c:\projects\sdl2\"
+
+to build with Visual Studio 2017. See [CMake documentation](https://cmake.org/cmake/help/latest/manual/cmake-generators.7.html#id10) for more info. You can download SDL2 development files at [official site](https://www.libsdl.org).
+
 **NOTE**: Xash3D FWGS itself supports 64-bit build, but due to it's useless, it's not allowed by default. If you really know WHY you need 64 bit build of Xash3D FWGS, pass -DXASH_64BIT=yes to cmake.
 
 See other possible build configurations in our wiki: [[Possible-configurations]]
 
 ## Manual build (without CMake)
+
+**NOTE**: Makefiles are deprecated and may be outdated. Use CMake if it's possible!
 
 ### Building engine
 
@@ -97,35 +102,9 @@ You may build engine with XASH_SINGLE_BINARY instead:
 
     make -f Makefile.linux XASH_SINGLE_BINARY=1 xash
 
-## Building on Windows
+### Building on Windows
 
-### Visual Studio 2013 (recommended for Windows)
-
-Download latest prebuilt SDL2 from
-
-https://www.libsdl.org/release/SDL2-devel-2.0.4-VC.zip
-
-Unzip and rename `SDL2-2.0.4` folder to `SDL2` and put it next to xash3d project folder.
-
-    ..\xash3d\
-    ..\SDL2\
-    
-Open `xash.sln` with Visual Studio 2013 and make a build. After building, copy contents of `Debug` or 
-`Release` folder to directory you choose. Copy `valve` folder and `vgui.dll` from your Half Life game 
-installation folder and `SDL2.dll` form `\SDL2\lib\x86\` to it. 
-Move `vgui_support.dll` into `valve` folder.
-
-    ..\valve\
-    ..\valve\vgui_support.dll
-    ..\menu.dll
-    ..\SDL2.dll
-    ..\vgui.dll
-    ..\xash.dll
-    ..\xash.exe
-
-Now you good to go, just run `xash.exe`.
-
-### Visual Studio 6
+#### Visual Studio 6
 
 This is legacy configuration, but msvc6 seems to generate more stable and more effective code
 
@@ -136,7 +115,9 @@ Setup your msvc6 enviroment, unpack SDL2-2.0.4 to xash3d folder and do:
     cd (xash3d)\game_launch
     ..\msvc6\build_launch.bat
 
-### MinGW
+#### MinGW
+
+**NOTE**: Makefile.mingw may be outdated, so better use CMake instead.
 
 The most effective configuration, but maybe unstable.
 Setup your MinGW environment and run:
@@ -144,7 +125,7 @@ Setup your MinGW environment and run:
     cd (xash3d)\engine\
     CC=gcc mingw32-make -f Makefile.mingw
 
-    engine will be built to single exe binary
+engine will be built to single exe binary
 
 ## Building game mods
 
