@@ -1,8 +1,9 @@
 One of the main goals of Xash3D SDL -- support of many operating systems and architectures.
 
 Status:
-**Works** -- works and supported by latest release.
-*Buggy* -- works, but not yet ready for specific reasons. For example, 64 bit platforms or platforms with app signing issues(like iOS).
+* **Works** -- works and supported by latest release.
+* *Buggy* -- works, but not yet ready for specific reasons. For example, 64 bit platforms or platforms with app signing issues(like iOS).
+
 
 | OS-es | Status |
 | ----- | ------ |
