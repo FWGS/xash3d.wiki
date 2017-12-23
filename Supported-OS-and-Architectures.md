@@ -15,3 +15,4 @@ One of the main goals of Xash3D SDL -- support of many operating systems and arc
 | x86   | **Works** |
 | ARM   | **Works** (but without VGUI) |
 | amd64 | *Buggy* |
+| MIPS BE | *Buggy* dedicated server only, since 0.19.1 |
