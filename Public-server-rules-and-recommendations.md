@@ -1,8 +1,8 @@
 As online community is growing, we don't want to keep bad or invalid servers on the Internet Games list. It's a common rules for all Xash3D server owners who are using default master server. 
 
-1. Breaking master server or clients is prohibited in any way. If you found a serious bug, contact us at contact@fwgs.ru or post an issue at GitHub.
+1. Breaking master server or clients is prohibited in any way. If you found a serious bug, contact us at contact 'at' fwgs.ru or post an issue at GitHub.
 
-2. Changing settings, exploiting vulnerabilities of clients is prohibited in any way. If you found a serious bug, contact us at contact@fwgs.ru or post an issue at GitHub.
+2. Changing settings, exploiting vulnerabilities of clients is prohibited in any way. If you found a serious bug, contact us at contact 'at' fwgs.ru or post an issue at GitHub.
 
 2. Agressive advertisement and spam on other servers is prohibited in any way.
 
