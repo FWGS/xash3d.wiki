@@ -49,6 +49,8 @@ xashds
 
 **NOTE**: You can run XashDS in `screen`, so server will run after closing SSH session. 
 
+Conguratulations! You now have online server. Don't forget to read our [server rules](https://github.com/FWGS/xash3d/wiki/Server-rules).
+
 ***
 
 ## Troubleshooting
