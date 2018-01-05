@@ -65,67 +65,22 @@ See other possible build configurations in our wiki: [[Possible-configurations]]
 
 ## Manual build (without CMake)
 
-**NOTE**: Makefiles are deprecated and may be outdated. Use CMake if it's possible!
-
-### Building engine
-
-If you want to build Xash3D for some embedded device or just do not want to use CMake, 
-use Makefile.linux instead
-
-    cd (xash3d)/engine
-    make -f Makefile.linux XASH_VGUI=1
-
-or
-
-    make -f Makefile.linux XASH_DEDICATED=1
-
-To enable dll support on linux, build loader library:
-
-    cd (xash3d)/loader
-    make -f Makefile.linux libloader.so libloader.a
-    cp libloader.so libloader.a ../engine/
-
-And built engine with XASH_DLL_LOADER=1:
-
-    make -f Makefile.linux XASH_VGUI=1 XASH_SDL=1 XASH_DLL_LOADER=1
-
-or
-
-    make -f Makefile.linux XASH_DEDICATED=1 XASH_DLL_LOADER=1
-
-### Building launch binary
-
-    cd (xash3d)/game_launch
-    gcc xash.c -o xash -ldl -lrt -lm
-
-You may build engine with XASH_SINGLE_BINARY instead:
-
-    make -f Makefile.linux XASH_SINGLE_BINARY=1 xash
-
 ### Building on Windows
+
+#### Modern Visual Studio
+
+There is a solution for VS2017 in msvc/ dir in the root directory of repository. At least should be.
 
 #### Visual Studio 6
 
-This is legacy configuration, but msvc6 seems to generate more stable and more effective code
+This is legacy configuration, but MSVC6 seems to generate more stable and more effective code
 
-Setup your msvc6 enviroment, unpack SDL2-2.0.4 to xash3d folder and do:
+Setup your msvc6 enviroment, unpack SDL2 to xash3d folder and do:
 
     cd (xash3d)\engine
     ..\msvc6\build.bat
     cd (xash3d)\game_launch
     ..\msvc6\build_launch.bat
-
-#### MinGW
-
-**NOTE**: Makefile.mingw may be outdated, so better use CMake instead.
-
-The most effective configuration, but maybe unstable.
-Setup your MinGW environment and run:
-
-    cd (xash3d)\engine\
-    CC=gcc mingw32-make -f Makefile.mingw
-
-engine will be built to single exe binary
 
 ## Building game mods
 
