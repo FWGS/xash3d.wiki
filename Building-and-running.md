@@ -30,7 +30,7 @@ Disable it by `-DXASH_VGUI=no` if you are targetting non-supported architecture.
 
 Clone Xash3D repository using git:
 
-    git clone https://github.com/FWGS/xash3d
+    git clone --recursive https://github.com/FWGS/xash3d
 
 Move to the Xash3D folder:
 
