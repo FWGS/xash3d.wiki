@@ -38,7 +38,11 @@ Move to the Xash3D folder:
 
 Clone Half Life 1 SDK with git:
 
-    git submodule init && git submodule update
+    git clone https://github.com/ValveSoftware/halflife hlsdk/
+
+**OR** you can use vgui-dev repository with just ripped off VGUI headers and library. Clone it using git:
+
+    git clone https://github.com/FWGS/vgui-dev hlsdk/
 
 Implying VGUI headers and library is cloned into `hlsdk` you should be able to build Xash3D as:
     
