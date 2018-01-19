@@ -23,3 +23,7 @@ Say no more to GL to GLES translators and implement our own native and fast as f
 5. **TTF rendering**
 
 TTF rendering is implemented as a part of mainui_cpp. Any modern game engine should use it everywhere.
+
+6. **Implementing and enhancing customization system**
+
+Xash3D FWGS engine doesn't support ustomization at all. At first, we need to implement it at "GoldSource"-level, which is just custom spraypaints. At second, we need to think how to customize other player data, like custom player model or sounds. And provide a way to ignore player customization to save network data.
