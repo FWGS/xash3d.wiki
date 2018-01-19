@@ -17,6 +17,7 @@ Current Virtual Reality support was ripped off to Solexid/xash3d repository. It 
 At this time engine is stuck with OpenGL 1.x. Frame rendering should be split to standalone library to allow engine or game developers provide new renderers, like Vulkan or just modern OpenGL(ES).
 
 4.1. **Native GLES support**
+
 Say no more to GL to GLES translators and implement our own native and fast as furious GLES renderer, which can be used as alternative to legacy OpenGL 1.x renderer. This is a sub-idea.
 
 5. **TTF rendering**
