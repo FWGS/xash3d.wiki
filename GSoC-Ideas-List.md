@@ -27,3 +27,8 @@ TTF rendering is implemented as a part of mainui_cpp. Any modern game engine sho
 6. **Implementing and enhancing customization system**
 
 Xash3D FWGS engine doesn't support ustomization at all. At first, we need to implement it at "GoldSource"-level, which is just custom spraypaints. At second, we need to think how to customize other player data, like custom player model or sounds. And provide a way to ignore player customization to save network data.
+
+7. **Implementing OGG audio format support**
+
+Needed simple vorbis decoder to make android version of [XDM](http://www.moddb.com/mods/xdm).
+Also, it can be useful for partial compatibility with [Nightfire 007](http://nightfirepc.com/).
