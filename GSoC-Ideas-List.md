@@ -30,5 +30,5 @@ Xash3D FWGS engine doesn't support ustomization at all. At first, we need to imp
 
 7. **Implementing OGG audio format support**
 
-Needed simple vorbis decoder to make android version of [XDM](http://www.moddb.com/mods/xdm).
+Needed simple vorbis decoder for future android version of [XDM](http://www.moddb.com/mods/xdm).
 Also, it can be useful for partial compatibility with [Nightfire 007](http://nightfirepc.com/).
