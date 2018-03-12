@@ -164,6 +164,25 @@ Put xash3d binaries and vgui(optionally) to you game data directory and run:
 
     LD_LIBRARY_PATH=. ./xash -dev 5
 
+## Manual Running on Windows
+
+After the build has completed, copy the following files into a directory of your choice:
+
+```
+# Built by the compile process:
+build/game_launch/[Build Config]/xash.exe
+build/engine/[Build Config]/xash_sdl.dll
+build/mainui/[Build Config]/menu.dll
+build/vgui_support/[Build Config]/vgui_support.dll
+
+# Automatically downloaded dependencies:
+build/SDL2/[SDL version]/lib/x86/SDL2.dll
+build/VGUI/lib/win32_vc6/vgui.dll
+
+# From your Steam games directory:
+Half-Life/valve
+```
+
 ## Running under GDB
 
     LD_LIBRARY_PATH=. gdb --args ./xash -dev 5
