@@ -174,7 +174,7 @@
 169. Return 2
 170. Reviviscence
 171. Road of Destiny
-172 .Rooms: TWHL COOP Project( Rooms Half-Life or TWHL Rooms )
+172. Rooms: TWHL COOP Project( Rooms Half-Life or TWHL Rooms )
 173. Run for Life ( Mad Escape )
 174. S.W.A.T.
 175. Sabotage
