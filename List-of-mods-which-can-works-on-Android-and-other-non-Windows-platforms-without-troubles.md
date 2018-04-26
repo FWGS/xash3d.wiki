@@ -1,8 +1,14 @@
-- [List of mods which can works on Android and other non-Windows platforms without troubles.](#list-of-mods-which-can-works-on-android-and-other-non-windows-platforms-without-troubles)
+- [List of mods which can works on Android and other non-Windows platforms without troubles](#list-of-mods-which-can-works-on-android-and-other-non-windows-platforms-without-troubles)
    - [List of Half-life-based mods](#list-of-half-life-based-mods)
    - [List of Spirit of Half-Life-based mods](#list-of-spirit-of-half-life-based-mods)
    - [List of Opposing Force-based mods](#list-of-opposing-force-based-mods)
+   - [List of XashXT-based mods](#list-of-xashxt-based-mods)
+   - [List of maps for They Hunger](#list-of-maps-for-they-hunger)
+   - [List of mods with custom gamedll](#list-of-mods-with-custom-gamedll)
+
 # List of Half-Life-based mods
+Originally this list was written by Qwertyus(Qortez) 
+## The big singleplayer mods and mappacks
 1. [101 grunts](https://www.runthinkshootlive.com/posts/101-grunts/)
 2. [1986(Black Mesa Circa 1979,1986)](https://www.fileplanet.com/110726/110000/fileinfo/Black-Mesa-Circa-1979,-1986)
 3. [A dream](https://gamebanana.com/maps/162091) [(Map a Dream by Skals)](http://twhl.info/vault.php?map=5529)
@@ -246,66 +252,137 @@
 241. [Zubben](https://www.runthinkshootlive.com/posts/zubben/)
 242. [Half-Life C.A.G.E.D.]()
 
+## Unfinished singleplayer mods and mappacks
+1. [Alpha Research Facility v0.3](http://www.moddb.com/games/half-life/downloads/alpha-research-facility-v-03-steam)
+2. [Back in Future Alpha version](https://www.runthinkshootlive.com/posts/back-in-future/)
+3. [Biohazard 2 (unfinished mod version)](http://www.moddb.com/mods/biohazard-2-outside-of-black-mesa)
+4. [Bloodreign](https://www.runthinkshootlive.com/posts/blood-reign/)
+5. [Boreality: Part 1](https://www.runthinkshootlive.com/posts/boreality/)
+6. [Catacombs: Part 1](https://www.runthinkshootlive.com/posts/catacombs/)
+7. [Cro-man's Office Mappack](http://twhl.info/vault.php?map=5547)
+8. [Half-Life Episode Two Demo Alpha v1.0](http://hl.loess.ru/?mod=451)
+9. [Hazardous-Course (first version of Hazardous-Course 2)](http://www.richmans-maps.ch.vu/) (link dead!)
+10. [High Tech v0.2](http://hl.loess.ru/?mod=499)
+11. [HL Shadows, Part 1](https://www.fileplanet.com/7466/0/fileinfo/'HL-Shadows',-Part-1)
+12. [HLNewEnd](http://twhl.info/vault.php?map=2275)
+13. [Kleiners Adventures Demo](http://www.moddb.com/mods/kleiners-adventures)
+14. [Kleiners Adventures: The White Line Demo](https://www.gamefront.com/files/13595030/Kleiners_Adventure_siemka321_edition) (link dead!)
+15. [LV-426: Episode 1](https://www.runthinkshootlive.com/posts/lv426-version-a/)
+16. [Malevolence(1.3 and older)](http://www.moddb.com/mods/malevolence)
+17. [Meth-Life Demo v1.0](https://www.gamewatcher.com/mods/half-life-mod/meth-life-mod-demo-1-0)
+18. [Night-Fire Demo](http://efreeman1.narod.ru/Index.htm)
+19. [On the Other Side( OTOS )](http://twhl.info/competitions.php?results=14)
+20. [Orion: Part 1( Project Orion )](http://www.moddb.com/mods/orionold)
+21. [Padle Mesto Demo](http://www.moddb.com/games/half-life/addons/padle-mesto-demo)
+22. [Panic at Black Mesa Demo](http://www.moddb.com/mods/half-life-panic-at-black-mesa)
+23. [Plan B v1.1](https://www.fileplanet.com/129198/120000/fileinfo/Plan-B-SP-Mappack)
+24. [Project Focus North v1.6 Demo](https://www.fileplanet.com/84637/80000/fileinfo/Project-Focus-North)
+25. [Qortez( Quortez )](https://www.runthinkshootlive.com/posts/qortez/)
+26. [Return to Lambdacore Demo](http://www.moddb.com/games/half-life/addons/return-to-lamdacore)
+27. [Route City Beta 1](http://www.moddb.com/mods/route-city)
+28. [SHAFT - Part 1](http://hl.loess.ru/?mod=913)
+29. [Shortcut v1.0 Beta](https://www.runthinkshootlive.com/posts/shortcut/)
+30. [Stoka](https://www.ceskemody.cz/mapy.php?lng=1&clanek=222&razeni_hra=1&pn=stoka)
+31. [Striker's Compo 26](http://twhl.info/vault.php?map=5190) (buggy)
+32. [Technology Test 2](http://www.richmans-maps.ch.vu/) (link dead!)
+33. [The Gate Playable Demo](https://www.fileplanet.com/116347/110000/fileinfo/The-Gate-Playable-Demo)
+34. [They are Back](https://www.runthinkshootlive.com/posts/they-are-back/)
+35. [Tiefseelabor( Deep Sea Laboratory )](https://www.runthinkshootlive.com/posts/deep-sea-laboratory/)
+36. [Time-Shift](http://www.richmans-maps.ch.vu/) (link dead!)
+37. [Train Single Beta](https://cs-mapping.com.ua/forum/showthread.php?t=36394) (Remove gfx.wad from TrainSingle folder)
+38. [WAR: The Killer Beta 0.1](http://www.moddb.com/mods/war)
+39. [White Force Beta( Residual Point prototype )](http://www.moddb.com/mods/hl-residual-point/downloads/white-force-beta-2002)
+40. [Your First Mission Demo](http://twhl.info/forums.php?thread=3925)
+41. [Zombieland v1.1](http://www.moddb.com/mods/zombieland)
+
+## Just mappacks
+1. [AvsM 1 v1.2](http://www.moddb.com/mods/avsm-2-project-xen/downloads/avsm-1-v12-full-version-croeng) (link dead!)
+2. [Cook The Headcrab Episodes 1 & 2](http://www.moddb.com/games/half-life/addons/cook-the-headcrab-episode-series)
+3. [Cook The Headcrab Episode 3](http://www.moddb.com/games/half-life/addons/cook-the-headcrab-episode-3)
+4. [Cook The Headcrab Episode 4](http://www.moddb.com/games/half-life/addons/cook-the-headcrab-episode-4)
+5. [DAV HL Pack 1](http://www.moddb.com/games/half-life/addons/dav-level-pack-1-hlarches-and-hlattack)
+6. [Discoman v2.2](https://www.fileplanet.com/117675/110000/fileinfo/Discoman-Mod)
+7. [Dramatic Measures( Surprise! )](http://twhl.info/vault.php?map=5624)
+8. [Funny Map Pack 1](http://www.mediafire.com/file/4iis8uhfj1ct8sa/Funny_Map_Pack_1_by_Richman.zip)
+9. [Half-Life Shorts](http://twhl.info/vault.php?map=2845)
+10. [Half-Starwars](http://www.pcosmos.ca/mods-hl/downloads/?mod=hlstarwars)
+11. [Japanese Episodes](https://www.runthinkshootlive.com/posts/japanese-episodes/)
+12. [K7 Trouble (Remove **secure 1** from liblist.gam)](http://www.moddb.com/games/half-life/addons/k7-trouble)
+13. [Night Shift Beta](https://www.runthinkshootlive.com/posts/night-shift/)
+14. [Pillars of Pain: A Buddy & Kona Saga( PoP-BaKs )](https://www.runthinkshootlive.com/posts/pillars-of-pain/)
+15. [Star Wars Half-Life](http://twhl.info/vault.php?map=274) (second map running via console using **map swpart2** cmd)
+16. [The Crabulator v0.1.9.6.1](https://www.fileplanet.com/148679/140000/fileinfo/Half-Life---The-Crabulator-v0.1.9.6.1) (Rename mod folder to TheCrabulator)
+17. [The Mansion](http://twhl.info/competitions.php?results=14) by Unbreakable
+18. [TS_MF](https://www.runthinkshootlive.com/posts/ts_mf/)
+19. [TWHL Cubicles](http://twhl.info/vault.php?map=5499)
+20. [Valve ERC Contest #1 - The martyred pop machine](https://www.runthinkshootlive.com/posts/contest-1-maps/)
+21. [Valve ERC Contest #2 - Best train-ride sequence](https://www.runthinkshootlive.com/posts/contest-2-maps/)
+22. [VOLCAN Beta 1.3](http://hl.loess.ru/?mods=&search=Volcan)
+23. [Woodpigeon's Map Pack](https://www.fileplanet.com/63729/60000/fileinfo/Woodpigeon's-Map-Pack)
 # List of Spirit of Half-Life-based mods
-1. Accidental Assassin
-2. Big Scientists
-3. Black Silla Assault DEMO v1.2
-4. Blbej Den
-5. Cold Experiment v1
-6. Dead Sector v1.0a
-7. Death Is Dead
-8. Escape from Black Mesa Alpha
-9. ESCAPE: Trainingroom
-10. City Crush v0.1
-11. Invasion 105 v2.0
-12. Issues( Project Quantum Leap 2 )
-13. Mission Impracticable 2
-14. Prison v2.1
-15. Prize v1.1
-16. Radiation Alert: Episode 1 v1.1
-17. Run From Hell v1.1b
-18. Santa's Revenge
-19. Sector 6
-20. Space Prisoner v1.1
-21. Terrorist Attack 2
-22. Timeline III: The Heart of Darkness
-23. Underground 2 Demo
+1. [Accidental Assassin](http://www.moddb.com/mods/accidental-assassin)
+2. [Big Scientists](http://www.moddb.com/mods/big-scientists)
+3. [Black Silla Assault DEMO v1.2](http://www.moddb.com/mods/black-silla-assault)
+4. [Blbej Den](http://www.moddb.com/mods/blbej-den)
+5. [Cold Experiment v1](http://jpmaps.wz.cz/epizody.htm)
+6. [Dead Sector v1.0a](http://www.moddb.com/mods/dead-sector)
+7. [Death Is Dead](http://www.moddb.com/games/half-life/addons/death-is-dead)
+8. [Escape from Black Mesa Alpha](http://www.moddb.com/mods/escape-from-black-mesa)
+9. [ESCAPE: Trainingroom](http://www.moddb.com/mods/half-life-escape)
+10. [City Crush v0.1](http://half-life.ru/forum/showthread.php?threadid=10671)
+11. [Invasion 105 v2.0](http://www.moddb.com/mods/half-life-invasion-105)
+12. [Issues( Project Quantum Leap 2 )](http://www.moddb.com/mods/issues)
+13. [Mission Impracticable 2](http://www.moddb.com/mods/mission-impracticable-2)
+14. [Prison v2.1](http://www.moddb.com/mods/half-life-prison)
+15. [Prize v1.1](http://www.moddb.com/mods/prize)
+16. [Radiation Alert: Episode 1 v1.1](http://www.moddb.com/mods/radiation-alert-episode-1)
+17. [Run From Hell v1.1b](https://www.runthinkshootlive.com/posts/run-from-hell/)
+18. [Santa's Revenge](http://twhl.info/vault.php?map=4332)
+19. [Sector 6](http://www.moddb.com/mods/sector-6x) (link dead!)
+20. [Space Prisoner v1.1](http://www.moddb.com/games/half-life/addons/space-prisoner-v11)
+21. [Terrorist Attack 2](http://terroristattack.wz.cz/mody.html) (link dead!)
+22. [Timeline III: The Heart of Darkness](http://www.moddb.com/mods/timeline-series)
+23. [Underground 2 Demo](http://www.isolated-design.de/half-life-mods/underground-2/)
 # List of Opposing Force-based mods
-1. Aron
-2. A Soldiers Tale
-3. Black Bag Operations
-4. Black Op Mission
-5. Bootleg Squadrog
-6. Camp Aign
-7. Campaign: Part 1
-8. Dark Operations
-9. Double Helix
-10. Fallback, Fire, and Ice
-11. Fallen Chopper
-12. Focalpoint
-13 Foothold
-14. Ground Zero
-15. Ground Zero 2: Fallout
-16. Intolerable Threat
-17. Little Skyscraper of Horrors
-18. Mechanized Death: An Army of None
-19. Mission Impossible
-20. Nuclear Winter
-21. Opposing Force Aliens Addon
-23. Opposing Life2Life
-24. Poisonheadcrab Nightmare Mappack
-25. Realms
-26. Retaliation
-27. Return to Black Mesa
-28. Shepard's Adventures
-29. Snowy Rock
-30. Space Disaster
-31. The Alpha Unit
-32. The Bounty Hunter
-33. The Evasion
-34. The Tower
-35. The Xen Campaigns
-36. Ultimate Attack
-37. Under the Blackmoon
-38. Warzone
-39. Xen Assault
+1. [Aron]()
+2. [A Soldiers Tale]()
+3. [Black Bag Operations]()
+4. [Black Op Mission]()
+5. [Bootleg Squadrog]()
+6. [Camp Aign]()
+7. [Campaign: Part 1]()
+8. [Dark Operations]()
+9. [Double Helix]()
+10. [Fallback, Fire, and Ice]()
+11. [Fallen Chopper]()
+12. [Focalpoint]()
+13. [Foothold]()
+14. [Ground Zero]()
+15. [Ground Zero 2: Fallout]()
+16. [Intolerable Threat]()
+17. [Little Skyscraper of Horrors]()
+18. [Mechanized Death: An Army of None]()
+19. [Mission Impossible]()
+20. [Nuclear Winter]()
+21. [Opposing Force Aliens Addon]()
+22. [Opposing Life2Life]()
+23. [Poisonheadcrab Nightmare Mappack]()
+24. [Realms]()
+25. [Retaliation]()
+26. [Return to Black Mesa]()
+27. [Shepard's Adventures]()
+28. [Snowy Rock]
+29. [Space Disaster]()
+30. [The Alpha Unit]()
+31. [The Bounty Hunter]
+32. [The Evasion]()
+33. [The Tower]()
+34. [The Xen Campaigns]()
+35. [Ultimate Attack]()
+36. [Under the Blackmoon]()
+37. [Warzone]()
+38. [Xen Assault]()
+
+# List of XashXT-based mods
+# List of maps for They Hunger
+# List of mods with custom gamedll
