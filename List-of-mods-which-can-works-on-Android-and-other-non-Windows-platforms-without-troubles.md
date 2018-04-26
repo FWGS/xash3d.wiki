@@ -343,6 +343,297 @@ Originally this list was written by Qwertyus(Qortez)
 21. [Terrorist Attack 2](http://terroristattack.wz.cz/mody.html) (link dead!)
 22. [Timeline III: The Heart of Darkness](http://www.moddb.com/mods/timeline-series)
 23. [Underground 2 Demo](http://www.isolated-design.de/half-life-mods/underground-2/)
+
+## Singleplayer mods with one map or single maps
+1. 3rd505th
+2. 5 More Ways to Die
+3. 5 Ways to Die
+4. 5 Worse Ways to Die
+5. A Bad Day
+6. A Disgruntled Christmas
+7. Accidental Life Demo
+8. Aftermath
+9. Ali Meyer
+10. Alien (map by Nicolas Gadenne)
+11. Alien Blast
+12. Alien Survival
+13. American Training Facility
+14. An Escape
+15. Area Assault
+16. Assassination
+17. Atom's Mini Compo by Tetsu0
+18. Atom's Mini Compo by zeeba-G
+19. B.O.G( Black.Orange.Grenade )
+20. Barney's Dream Demo( B-dream Beta )
+21. Barrel of Grunts
+22. Beach Party
+23. Beastie
+24. Black Mesa South
+25. Black Mesa Storage Facility - Bay A2
+26. Black Mesa Xmas(A Black Mesa Christmas)
+27. Blood and Guts
+28. Blood1
+29. Bhop
+30. Breakout
+31. Breakout (map by Mediocre MapGuy)
+32. Bullsuid Will Survive
+33. C2
+34. C3
+35. C5
+36. Caged
+37. Camera Puzzle
+38. CataXen
+39. Cause of Death
+40. Challenge (map by tnkqwe)
+41. CHALLENGE(Can You Live )
+42. Choices
+43. Chuck - Texas Rangers
+44. Coach
+45. Cook The Headcrab
+46. Core01
+47. Crawler
+48. Crysis 3
+49. CUBE (map by Jobabob)
+50. danger1
+51. Data-base
+52. de_dust2_azabetfeN
+53. De-railed
+54. Dead Shift Beta - Demo 1 & Demo 2
+55. Deep
+56. Desert Attack
+57. Desert Combat Demo
+58. Desert Strike
+59. Devil Mesa
+60. Disco Party v1.1
+61. dissolution
+62. Doomed Demo
+63. Dream1_ver3, Dream1_ver2, Dream1
+64. Dressed to Kill
+65. Dying at Sea( Signs )
+66. eif coloseum
+67. eif_room
+68. eif_school
+69. Emissary
+70. En Route 66
+71. Enclosed Space
+72. Endlevel Boss
+73. ES (карта на конкурс Single Mapping Competition от Flash)
+74. escape от killer1102
+75. Escape from Black Mesa v1.44 (map from TWHL by Satchmo)
+76. Escape Off
+77. Evasion
+78. Evil Space
+79. Experimental Problems
+80. Extinct Lifeform Hunt
+81. Facility
+82. Facility Escape
+83. Fallout (map by simb)
+84. Final Assault
+85. Flat
+86. Freeman's Allegiance
+87. Freeman's Escape (map by Dave Crabb)
+88. Freeman's Suicide( Kill Yourself )
+89. Funhouse
+90. Func_breakable - The Invasion (map from TWHL by Archie aka The Hunter)
+91. Genetic Research Facility
+92. Gladiator
+93. Go to Xen Awalk(Xen Walk/SP-Offyxen)
+94. goldsource
+95. Govnomod
+96. Govnomod: Mysterious Force
+97. GruntMatch
+98. Grunts Domain( archiveSP01 )
+99. Gunship v1
+100. Half-Life 1: Traptown E3 2003
+101. Half-Life 2 Tech Demo Parody( Half-Life 2 Physics Test Level )
+102. Hard Way
+103. Headcrab Revenge
+104. Headcrab-BOSS
+105. HL Dance( Half-Dance )
+106. hl_egzekucja
+107. HLywood
+108. Hnaii - Office Komplex
+109. Hospital
+110. Hostage
+111. House
+112. Impulse 101 Fun - The Train (map from TWHL by Archie aka The Hunter)
+113. In America
+114. In the Kitchen
+115. Infiltration
+116. Interactivity & Lots of Entities
+117. Interior
+118. Into the Frying Pan
+119. Island Bombing
+120. Ivy
+121. Jump Program
+122. Killer on the Run
+123. Killing House для Half-Life
+124. Kosovo 2000
+125. Kosovo II – The Second Day
+126. KotiteolliSuus
+127. Kyo Half-Strike
+128. l33t Test 1: Conclusive Analysis
+129. Lab
+130. Lambda Station
+131. LC
+132. LDSF( Laser Deployed Security Force )
+133. Locked Up
+134. Looping Stage
+135. Lord's Lair
+136. Losspower
+137. Lost-World
+138. Lounge
+139. MatrixTrainstation
+140. Maze01a
+141. Meat, Blood, Gun
+142. Merry Christmas to hlife_hotdog(Happy Holidays)
+143. Museum Lockdown
+144. My Backyard
+145. My Black Mesa
+146. Nameless
+147. Need for Energy, др. название - SP-Energy
+148. Nightmare: A horror map
+149. Nightshift_FsC
+150. No Chance
+151. No Regret
+152. Nuclear Aftermath (map 48h_map1_pre by Bluthund)
+153. Nuke (map tmdnuke by the-middleman)
+154. Observatory
+155. Ominous Reality: Part 1
+156. Operation Rainbow
+157. Operation Randomosity
+158. Orb
+159. Osprey Chopper Competition (map by Andy)
+160. Otage Beta v0.05
+161. Outpost
+162. Oxidum
+163. Pac-Man
+164. Parallax Beta
+165. Postal
+166. Problems in Building 2
+167. Pulse: Demo #1
+168. Quake
+169. Quilted Thought Organ
+170. Radix
+171. Rat Hunt: Quarters
+172. Remember All
+173. Rescue
+174. Rescue 2 (map by SaCo)
+175. Revamp
+176. Rogat
+177. Rooms (map by ghost2)
+178. Ruled by Insanity
+179. Rube Goldberg( Entity Challenge 2, map by Captain Terror)
+180. Rube Goldberg Machine (map by TJB)
+181. Rum
+182. Rumble
+183. Run, Run, Run!
+184. Runaway
+185. Runder
+186. s_3_LumbdaCore
+187. Saving Santa( Secret Santa 2011 for Rimrook by Urby )
+188. sand_01
+189. SciMaker 1.1 (With Kill Func)
+190. Scientist Killing
+191. Scientists Hideout (map 48h_m01 by ToTac)
+192. Scramble
+193. Seek and Destroy
+194. SelfKill
+195. SEMTEX (map by kol)
+196. Sepulcher
+197. Shootout Alpha 3
+198. Small Battle
+199. Small Battle 2
+200. Smash Half-Life
+201. Snatch
+202. Soft Boiled
+203. Someplace Else
+204. Somewhere( Kasperg: Unique Map )
+205. Southeastern Lan Party
+206. sp_valley
+207. Space_Lasercore
+208. Spearhead
+209. Spellbinder - The Summoning Tower v1.2
+210. Sproutch Mod!!! (Bullsquids Pet)
+211. Star
+212. Stacja
+213. Station17
+214. Storage Facility (map by T.J Brosnan)
+215. Strange Findings Part 1
+216. Subway - The Longest Fall
+217. Surfacerun
+218. SwirusMap (call it "Dream")
+219. Target Practice
+220. Technical Problems
+221. Teh Hammre
+222. Test Lab 16
+223. Test Map ( map by NinjaBlack1337 aka Guillermo_SPY)
+224. Test of Destruction
+225. The Abandon
+226. The Arena - Room 1
+227. The Crab Lab
+228. The Cupboard of Doom
+229. The Desert of Doom
+230. The Gloom
+231. The History Can Be Changed
+232. The House Beta 0.1
+233. The Innocent Eternity
+234. The Interview, Stage 1
+235. The Last Survivor
+236. The Leech Pits
+237. The Origin of Symmetry
+238. The Plague
+239. The Playtest
+240. The Poseidon Incident( USCM: Infestation Demo )
+241. The Run
+242. The Secret Mission
+243. The Silo Station
+244. The Stupendous Quest of the Annoying Microwave
+245. The Swimmingpool
+246. The Transporter( Xen Transportation )
+247. The_Work_Area v1.0
+248. Torching the Light
+249. Torture a Friendly NPC
+250. Torture That Alien
+251. Total Evasion
+252. Tower
+253. TriggerHappy
+254. TriggerHappy2
+255. TriggerHappy2.5
+256. Trouble
+257. Tunnels
+258. Twisted Hazard Course
+259. Two Towers
+260. Underground Facility
+261. Unnamed от rowleybob
+262. Urb's Challenge
+263. USAF
+264. USS Gaspra
+265. USSL Blue Mesa
+266. Valve Pressure Beta v2
+267. Vassy Compo
+268. Vilcabamba
+269. Vital Signs
+270. Wake Up and Stay Alive
+271. war_coop1
+272. Warehouse Firefight
+273. We Got Work to Do!
+274. Weird Dreams
+275. When the Army Came to the Office
+276. WTF
+277. WWE Bullsquid Royal Rumble
+278. Wybuchowka
+279. X-treme Violence
+280. XargoL's Entry for Vassy's Compo
+281. Xen Again
+282. Xen World
+283. XUnil
+284. Zeeba-G's TWHL Compo 26 Entry
+285. Zombies!
+286. Zone: Map 1 (Intro)
+287. Zone: Map 2 (Part 1)
+288. Zone: Map 3 (Part 2)
+
 # List of Opposing Force-based mods
 1. [Aron]()
 2. [A Soldiers Tale]()
