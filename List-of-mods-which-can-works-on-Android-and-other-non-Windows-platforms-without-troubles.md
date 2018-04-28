@@ -321,294 +321,294 @@ Originally this list was written by Qwertyus(Qortez)
 23. [Woodpigeon's Map Pack](https://www.fileplanet.com/63729/60000/fileinfo/Woodpigeon's-Map-Pack)
 
 ## Singleplayer mods with one map or single maps
-1. 3rd505th
-2. 5 More Ways to Die
-3. 5 Ways to Die
-4. 5 Worse Ways to Die
-5. A Bad Day
-6. A Disgruntled Christmas
-7. Accidental Life Demo
-8. Aftermath
-9. Ali Meyer
-10. Alien (map by Nicolas Gadenne)
-11. Alien Blast
-12. Alien Survival
-13. American Training Facility
-14. An Escape
-15. Area Assault
-16. Assassination
-17. Atom's Mini Compo by Tetsu0
-18. Atom's Mini Compo by zeeba-G
-19. B.O.G( Black.Orange.Grenade )
-20. Barney's Dream Demo( B-dream Beta )
-21. Barrel of Grunts
-22. Beach Party
-23. Beastie
-24. Black Mesa South
-25. Black Mesa Storage Facility - Bay A2
-26. Black Mesa Xmas(A Black Mesa Christmas)
-27. Blood and Guts
-28. Blood1
-29. Bhop
-30. Breakout
-31. Breakout (map by Mediocre MapGuy)
-32. Bullsuid Will Survive
-33. C2
-34. C3
-35. C5
-36. Caged
-37. Camera Puzzle
-38. CataXen
-39. Cause of Death
-40. Challenge (map by tnkqwe)
-41. CHALLENGE(Can You Live )
-42. Choices
-43. Chuck - Texas Rangers
-44. Coach
-45. Cook The Headcrab
-46. Core01
-47. Crawler
-48. Crysis 3
-49. CUBE (map by Jobabob)
-50. danger1
-51. Data-base
-52. de_dust2_azabetfeN
-53. De-railed
-54. Dead Shift Beta - Demo 1 & Demo 2
-55. Deep
-56. Desert Attack
-57. Desert Combat Demo
-58. Desert Strike
-59. Devil Mesa
-60. Disco Party v1.1
-61. dissolution
-62. Doomed Demo
-63. Dream1_ver3, Dream1_ver2, Dream1
-64. Dressed to Kill
-65. Dying at Sea( Signs )
-66. eif coloseum
-67. eif_room
-68. eif_school
-69. Emissary
-70. En Route 66
-71. Enclosed Space
-72. Endlevel Boss
-73. ES (карта на конкурс Single Mapping Competition от Flash)
-74. escape от killer1102
-75. Escape from Black Mesa v1.44 (map from TWHL by Satchmo)
-76. Escape Off
-77. Evasion
-78. Evil Space
-79. Experimental Problems
-80. Extinct Lifeform Hunt
-81. Facility
-82. Facility Escape
-83. Fallout (map by simb)
-84. Final Assault
-85. Flat
-86. Freeman's Allegiance
-87. Freeman's Escape (map by Dave Crabb)
-88. Freeman's Suicide( Kill Yourself )
-89. Funhouse
-90. Func_breakable - The Invasion (map from TWHL by Archie aka The Hunter)
-91. Genetic Research Facility
-92. Gladiator
-93. Go to Xen Awalk(Xen Walk/SP-Offyxen)
-94. goldsource
-95. Govnomod
-96. Govnomod: Mysterious Force
-97. GruntMatch
-98. Grunts Domain( archiveSP01 )
-99. Gunship v1
-100. Half-Life 1: Traptown E3 2003
-101. Half-Life 2 Tech Demo Parody( Half-Life 2 Physics Test Level )
-102. Hard Way
-103. Headcrab Revenge
-104. Headcrab-BOSS
-105. HL Dance( Half-Dance )
-106. hl_egzekucja
-107. HLywood
-108. Hnaii - Office Komplex
-109. Hospital
-110. Hostage
-111. House
-112. Impulse 101 Fun - The Train (map from TWHL by Archie aka The Hunter)
-113. In America
-114. In the Kitchen
-115. Infiltration
-116. Interactivity & Lots of Entities
-117. Interior
-118. Into the Frying Pan
-119. Island Bombing
-120. Ivy
-121. Jump Program
-122. Killer on the Run
-123. Killing House для Half-Life
-124. Kosovo 2000
-125. Kosovo II – The Second Day
-126. KotiteolliSuus
-127. Kyo Half-Strike
-128. l33t Test 1: Conclusive Analysis
-129. Lab
-130. Lambda Station
-131. LC
-132. LDSF( Laser Deployed Security Force )
-133. Locked Up
-134. Looping Stage
-135. Lord's Lair
-136. Losspower
-137. Lost-World
-138. Lounge
-139. MatrixTrainstation
-140. Maze01a
-141. Meat, Blood, Gun
-142. Merry Christmas to hlife_hotdog(Happy Holidays)
-143. Museum Lockdown
-144. My Backyard
-145. My Black Mesa
-146. Nameless
-147. Need for Energy, др. название - SP-Energy
-148. Nightmare: A horror map
-149. Nightshift_FsC
-150. No Chance
-151. No Regret
-152. Nuclear Aftermath (map 48h_map1_pre by Bluthund)
-153. Nuke (map tmdnuke by the-middleman)
-154. Observatory
-155. Ominous Reality: Part 1
-156. Operation Rainbow
-157. Operation Randomosity
-158. Orb
-159. Osprey Chopper Competition (map by Andy)
-160. Otage Beta v0.05
-161. Outpost
-162. Oxidum
-163. Pac-Man
-164. Parallax Beta
-165. Postal
-166. Problems in Building 2
-167. Pulse: Demo #1
-168. Quake
-169. Quilted Thought Organ
-170. Radix
-171. Rat Hunt: Quarters
-172. Remember All
-173. Rescue
-174. Rescue 2 (map by SaCo)
-175. Revamp
-176. Rogat
-177. Rooms (map by ghost2)
-178. Ruled by Insanity
-179. Rube Goldberg( Entity Challenge 2, map by Captain Terror)
-180. Rube Goldberg Machine (map by TJB)
-181. Rum
-182. Rumble
-183. Run, Run, Run!
-184. Runaway
-185. Runder
-186. s_3_LumbdaCore
-187. Saving Santa( Secret Santa 2011 for Rimrook by Urby )
-188. sand_01
-189. SciMaker 1.1 (With Kill Func)
-190. Scientist Killing
-191. Scientists Hideout (map 48h_m01 by ToTac)
-192. Scramble
-193. Seek and Destroy
-194. SelfKill
-195. SEMTEX (map by kol)
-196. Sepulcher
-197. Shootout Alpha 3
-198. Small Battle
-199. Small Battle 2
-200. Smash Half-Life
-201. Snatch
-202. Soft Boiled
-203. Someplace Else
-204. Somewhere( Kasperg: Unique Map )
-205. Southeastern Lan Party
-206. sp_valley
-207. Space_Lasercore
-208. Spearhead
-209. Spellbinder - The Summoning Tower v1.2
-210. Sproutch Mod!!! (Bullsquids Pet)
-211. Star
-212. Stacja
-213. Station17
-214. Storage Facility (map by T.J Brosnan)
-215. Strange Findings Part 1
-216. Subway - The Longest Fall
-217. Surfacerun
-218. SwirusMap (call it "Dream")
-219. Target Practice
-220. Technical Problems
-221. Teh Hammre
-222. Test Lab 16
-223. Test Map ( map by NinjaBlack1337 aka Guillermo_SPY)
-224. Test of Destruction
-225. The Abandon
-226. The Arena - Room 1
-227. The Crab Lab
-228. The Cupboard of Doom
-229. The Desert of Doom
-230. The Gloom
-231. The History Can Be Changed
-232. The House Beta 0.1
-233. The Innocent Eternity
-234. The Interview, Stage 1
-235. The Last Survivor
-236. The Leech Pits
-237. The Origin of Symmetry
-238. The Plague
-239. The Playtest
-240. The Poseidon Incident( USCM: Infestation Demo )
-241. The Run
-242. The Secret Mission
-243. The Silo Station
-244. The Stupendous Quest of the Annoying Microwave
-245. The Swimmingpool
-246. The Transporter( Xen Transportation )
-247. The_Work_Area v1.0
-248. Torching the Light
-249. Torture a Friendly NPC
-250. Torture That Alien
-251. Total Evasion
-252. Tower
-253. TriggerHappy
-254. TriggerHappy2
-255. TriggerHappy2.5
-256. Trouble
-257. Tunnels
-258. Twisted Hazard Course
-259. Two Towers
-260. Underground Facility
-261. Unnamed от rowleybob
-262. Urb's Challenge
-263. USAF
-264. USS Gaspra
-265. USSL Blue Mesa
-266. Valve Pressure Beta v2
-267. Vassy Compo
-268. Vilcabamba
-269. Vital Signs
-270. Wake Up and Stay Alive
-271. war_coop1
-272. Warehouse Firefight
-273. We Got Work to Do!
-274. Weird Dreams
-275. When the Army Came to the Office
-276. WTF
-277. WWE Bullsquid Royal Rumble
-278. Wybuchowka
-279. X-treme Violence
-280. XargoL's Entry for Vassy's Compo
-281. Xen Again
-282. Xen World
-283. XUnil
-284. Zeeba-G's TWHL Compo 26 Entry
-285. Zombies!
-286. Zone: Map 1 (Intro)
-287. Zone: Map 2 (Part 1)
-288. Zone: Map 3 (Part 2)
+1. [3rd505th](http://hl.loess.ru/?mod=5)
+2. [5 More Ways to Die](http://twhl.info/vault.php?map=3575)
+3. [5 Ways to Die](http://twhl.info/vault.php?map=2984)
+4. [5 Worse Ways to Die](http://twhl.info/vault.php?map=4029)
+5. [A Bad Day](http://twhl.info/competitions.php?results=6)
+6. [A Disgruntled Christmas](https://www.fileplanet.com/7882/0/fileinfo/A-Disgruntled-Christmas)
+7. [Accidental Life Demo](https://www.runthinkshootlive.com/posts/accidental-life/)
+8. [Aftermath](https://www.fileplanet.com/112021/110000/fileinfo/Aftermath)
+9. [Ali Meyer](https://gamebanana.com/maps/178855)
+10. [Alien](http://hl.loess.ru/?mods=&search=alien) (map by Nicolas Gadenne)
+11. [Alien Blast](https://www.fileplanet.com/136194/130000/fileinfo/Alien-Blast)
+12. [Alien Survival](http://www.moddb.com/games/half-life/addons/alien-survival-map)
+13. [American Training Facility](https://gamebanana.com/maps/146598)
+14. [An Escape](https://gamebanana.com/maps/167506)
+15. [Area Assault](https://www.fileplanet.com/7462/0/fileinfo/Area-Assault)
+16. [Assassination](https://www.runthinkshootlive.com/posts/assassination/)
+17. [Atom's Mini Compo by Tetsu0](http://twhl.info/vault.php?map=5983)
+18. [Atom's Mini Compo by zeeba-G](http://twhl.info/vault.php?map=5985)
+19. [B.O.G( Black.Orange.Grenade )](http://twhl.info/vault.php?map=3411)
+20. [Barney's Dream Demo( B-dream Beta )](https://www.fileplanet.com/112446/110000/fileinfo/B-dream-Beta)
+21. [Barrel of Grunts](http://twhl.info/vault.php?map=3390)
+22. [Beach Party](http://twhl.info/vault.php?map=5572)
+23. [Beastie](https://www.runthinkshootlive.com/posts/beastie/)
+24. [Black Mesa South](http://twhl.info/vault.php?map=5309)
+25. [Black Mesa Storage Facility - Bay A2](https://www.fileplanet.com/7479/0/fileinfo/Black-Mesa-Storage-Facility---Bay-A2)
+26. [Black Mesa Xmas(A Black Mesa Christmas)](http://twhl.info/vault.php?map=4918)
+27. [Blood and Guts](https://www.runthinkshootlive.com/posts/blood-and-guts/)
+28. [Blood1](http://www.richmans-maps.ch.vu/) (link dead!)
+29. [Bhop](http://twhl.info/vault.php?map=5065)
+30. [Breakout](https://www.runthinkshootlive.com/posts/breakout-by-benny-blanco/)
+31. [Breakout](http://hl.loess.ru/?mods=&search=Breakout) (map by Mediocre MapGuy)
+32. [Bullsuid Will Survive](http://www.moddb.com/games/half-life/addons/bullsuid-will-survive)
+33. [C2](https://www.runthinkshootlive.com/posts/c2/)
+34. [C3](https://www.runthinkshootlive.com/posts/c3/)
+35. [C5](https://www.runthinkshootlive.com/posts/c5/)
+36. [Caged](http://www.caylegeorge.com/ld_history/cg_maps.htm) (link dead!)
+37. [Camera Puzzle](http://twhl.info/vault.php?map=740)
+38. [CataXen](http://twhl.info/vault.php?map=3429)
+39. [Cause of Death](http://twhl.info/competitions.php?results=7)
+40. [Challenge](http://www.snarkpit.net/index.php?s=maps&map=3266) (map by tnkqwe)
+41. [CHALLENGE(Can You Live)](http://twhl.info/vault.php?map=2229)
+42. [Choices](https://www.runthinkshootlive.com/posts/choices/)
+43. [Chuck - Texas Rangers](http://twhl.info/vault.php?map=4253)
+44. [Coach](https://www.runthinkshootlive.com/posts/coach/)
+45. [Cook The Headcrab](http://www.moddb.com/games/half-life/addons/cook-the-headcrab)
+46. [Core01](http://hlfx.ru/forum/showthread.php?threadid=2433)
+47. [Crawler](https://www.runthinkshootlive.com/posts/crawler/)
+48. [Crysis 3](http://hl.loess.ru/?mod=215)
+49. [CUBE](http://twhl.info/competitions.php?results=7) (map by Jobabob)
+50. [danger1](http://twhl.info/vault.php?map=2302)
+51. [Data-base](https://www.runthinkshootlive.com/posts/database/)
+52. [de_dust2_azabetfeN](https://cs-mapping.com.ua/forum/showthread.php?t=36394)
+53. [De-railed](http://twhl.info/competitions.php?results=7)
+54. [Dead Shift Beta](http://www.moddb.com/mods/dead-shift) - [Demo 1](https://www.gamewatcher.com/mods/half-life-mod/dead-shift-1-0-beta) & [Demo 2](https://www.gamefront.com/files/13532512) (3rd link dead!)
+55. [Deep](http://twhl.info/vault.php?map=1669)
+56. [Desert Attack](http://fyzzer.narod.ru/index.html)
+57. [Desert Combat Demo](https://www.fileplanet.com/190487/190000/fileinfo/Half-Life---Desert-Combat-Mod)
+58. [Desert Strike](http://hl.loess.ru/?mod=267)
+59. [Devil Mesa](http://hosting.cecak.cz/forum-modifikace/hl1/index.php?text=mod&modifikace=dm)
+60. [Disco Party v1.1](http://twhl.info/vault.php?map=1004)
+61. [dissolution](http://twhl.info/vault.php?map=5494)
+62. [Doomed Demo](http://www.snarkpit.net/index.php?s=maps&map=3351)
+63. [Dream1_ver3](http://twhl.info/vault.php?map=579), [Dream1_ver2](http://twhl.info/vault.php?map=371), [Dream1](http://twhl.info/vault.php?map=359)
+64. [Dressed to Kill](https://www.fileplanet.com/48578/40000/fileinfo/Dressed-to-kill)
+65. [Dying at Sea( Signs )](http://twhl.info/vault.php?map=5379)
+66. [eif coloseum](https://www.runthinkshootlive.com/posts/eif-coloseum/)
+67. [eif_room](https://www.runthinkshootlive.com/posts/eif-room/)
+68. [eif_school](https://www.runthinkshootlive.com/posts/eif-school/)
+69. [Emissary](http://twhl.info/competitions.php?results=15)
+70. [En Route 66](http://www.moddb.com/mods/en-route-66)
+71. [Enclosed Space](http://twhl.info/vault.php?map=4496)
+72. [Endlevel Boss](http://twhl.info/vault.php?map=786)
+73. [ES](https://cs-mapping.com.ua/forum/showthread.php?t=29017)
+74. [escape](http://twhl.info/vault.php?map=3632) by killer1102
+75. [Escape from Black Mesa v1.44](http://twhl.info/vault.php?map=) (map from TWHL by Satchmo) (wrong link!)
+76. [Escape Off](http://hl.loess.ru/?mod=324)
+77. [Evasion](https://www.fileplanet.com/53430/50000/fileinfo/Half-life-:-Evasion)
+78. [Evil Space](https://www.runthinkshootlive.com/posts/evil-space/)
+79. [Experimental Problems](https://www.runthinkshootlive.com/posts/experimental-problems/)
+80. [Extinct Lifeform Hunt](https://www.fileplanet.com/13501/10000/fileinfo/Extinct-Lifeform-Hunt)
+81. [Facility](http://twhl.info/vault.php?map=5482)
+82. [Facility Escape](http://twhl.info/vault.php?map=3673)
+83. [Fallout](http://www.thewall.de/forum/thread/hl1-sp-48h-mapping-contest/64975.4.html) (map by simb)
+84. [Final Assault](http://twhl.info/vault.php?map=4500)
+85. [Flat](http://hl.loess.ru/?mods=&search=Flat)
+86. [Freeman's Allegiance](https://www.runthinkshootlive.com/posts/freemans-allegiance/)
+87. [Freeman's Escape](https://www.runthinkshootlive.com/posts/freemans-escape/) (map by Dave Crabb)
+88. [Freeman's Suicide( Kill Yourself )](https://www.runthinkshootlive.com/posts/kill-yourself/)
+89. [Funhouse](http://twhl.info/competitions.php?results=11)
+90. [Func_breakable - The Invasion](http://hl.loess.ru/?mod=384) (map from TWHL by Archie aka The Hunter)
+91. [Genetic Research Facility](http://twhl.info/vault.php?map=4775)
+92. [Gladiator](https://cs-mapping.com.ua/forum/showthread.php?t=36140)
+93. [Go to Xen Awalk(Xen Walk/SP-Offyxen)](http://www.moddb.com/mods/go-to-xen-awalk-half-life-map)
+94. [goldsource](http://twhl.info/vault.php?map=5737) (link dead!)
+95. [Govnomod](http://half-life.ru/forum/showthread.php?threadid=12118)
+96. [Govnomod: Mysterious Force](http://forums.playground.ru/half-life/g_vnomod-640221/)
+97. [GruntMatch](https://www.runthinkshootlive.com/posts/grunt-match/)
+98. [Grunts Domain( archiveSP01 )](https://www.runthinkshootlive.com/posts/grunts-domain/)
+99. [Gunship v1](https://www.runthinkshootlive.com/posts/gunship/)
+100. [Half-Life 1: Traptown E3 2003](https://gamebanana.com/maps/168032)
+101. [Half-Life 2 Tech Demo Parody( Half-Life 2 Physics Test Level )](https://www.fileplanet.com/124837/120000/fileinfo/Half-Life-2-Techdemo-HL1-Map-v.2)
+102. [Hard Way](http://hl.loess.ru/?mod=480)
+103. [Headcrab Revenge](http://twhl.info/vault.php?map=3519)
+104. [Headcrab-BOSS](http://www.moddb.com/games/half-life/downloads/headcrab-boss)
+105. [HL Dance( Half-Dance )](http://twhl.info/vault.php?map=2991)
+106. [hl_egzekucja](https://gamebanana.com/maps/50132)
+107. [HLywood](http://twhl.info/vault.php?map=455)
+108. [Hnaii - Office Komplex](https://www.fileplanet.com/113757/110000/fileinfo/Hnaii---Office-Komplex)
+109. [Hospital](https://gamebanana.com/maps/167446)
+110. [Hostage](https://www.runthinkshootlive.com/posts/hostage-2/)
+111. [House](http://www.artpeter.net/Data/HalfLife/Hl.php)
+112. [Impulse 101 Fun - The Train](http://web.archive.org/web/20070305075816/http://www.twhl.co.za/mapvault/2817.zip) (map from TWHL by Archie aka The Hunter)
+113. [In America](http://www.lambda-force.org/load/half_life/karty/half_life_in_america/18-1-0-476)
+114. [In the Kitchen](http://twhl.info/vault.php?map=4314)
+115. [Infiltration](https://www.fileplanet.com/7467/0/fileinfo/Infiltration)
+116. [Interactivity & Lots of Entities](http://twhl.info/vault.php?map=5744) (link dead!)
+117. [Interior](https://www.runthinkshootlive.com/posts/interior/)
+118. [Into the Frying Pan](https://www.runthinkshootlive.com/posts/into-the-frying-pan/)
+119. [Island Bombing](http://twhl.info/competitions.php?results=13)
+120. [Ivy](http://twhl.info/vault.php?map=4869)
+121. [Jump Program](http://hl.loess.ru/?mod=575)
+122. [Killer on the Run](https://www.runthinkshootlive.com/posts/killer-on-the-run/)
+123. [Killing House for Half-Life](https://www.runthinkshootlive.com/posts/killing-house/)
+124. [Kosovo 2000](http://www.moddb.com/games/half-life/addons/kosovo-2000)
+125. [Kosovo II – The Second Day](http://www.moddb.com/games/half-life/addons/kosovo-2)
+126. [KotiteolliSuus](http://twhl.info/vault.php?map=533)
+127. [Kyo Half-Strike](https://cs-mapping.com.ua/forum/showthread.php?t=36394)
+128. [l33t Test 1: Conclusive Analysis](http://twhl.info/vault.php?map=3023)
+129. [Lab](http://twhl.info/vault.php?map=1797)
+130. [Lambda Station](https://www.runthinkshootlive.com/posts/lambda-station/)
+131. [LC](https://www.runthinkshootlive.com/posts/lc-by-sluxe/)
+132. [LDSF( Laser Deployed Security Force )](http://twhl.info/competitions.php?results=4)
+133. [Locked Up](https://www.fileplanet.com/8842/0/fileinfo/Locked-Up)
+134. [Looping Stage](http://web.archive.org/web/20041104030218/http://cariad.co.za/twhl/mapvault_map.php?id=1250)
+135. [Lord's Lair](https://www.fileplanet.com/7471/0/fileinfo/Lords-Lair)
+136. [Losspower](http://twhl.info/vault.php?map=3919)
+137. [Lost-World](https://gamebanana.com/maps/156214)
+138. [Lounge](https://www.fileplanet.com/7461/0/fileinfo/The-Lounge)
+139. [MatrixTrainstation](http://twhl.info/vault.php?map=2531)
+140. [Maze01a](http://www.richmans-maps.ch.vu/) (link dead!)
+141. [Meat, Blood, Gun](http://www.moddb.com/games/half-life/addons/meat-blood-gun)
+142. [Merry Christmas to hlife_hotdog(Happy Holidays)](http://twhl.info/vault.php?map=5717)
+143. [Museum Lockdown](http://twhl.info/vault.php?map=2211)
+144. [My Backyard](http://twhl.info/vault.php?map=1796)
+145. [My Black Mesa](https://www.runthinkshootlive.com/posts/my-black-mesa/)
+146. [Nameless](https://www.runthinkshootlive.com/posts/nameless/)
+147. [Need for Energy(SP-Energy)](http://scrama.3dn.ru/load/2-1-0-2)
+148. [Nightmare: A horror map](http://twhl.info/vault.php?map=2106)
+149. [Nightshift_FsC](http://twhl.info/vault.php?map=2561)
+150. [No Chance](https://gamebanana.com/maps/160536)
+151. [No Regret](https://www.runthinkshootlive.com/posts/no-regret/)
+152. [Nuclear Aftermath](http://www.thewall.de/forum/thread/hl1-sp-48h-mapping-contest/64975.4.html) (map **48h_map1_pre** by Bluthund)
+153. [Nuke](http://www.thewall.de/forum/thread/hl1-sp-48h-mapping-contest/64975.4.html) (map **tmdnuke** by the-middleman)
+154. [Observatory](https://www.runthinkshootlive.com/posts/observatory/)
+155. [Ominous Reality: Part 1](http://twhl.info/vault.php?map=1328)
+156. [Operation Rainbow](http://twhl.info/vault.php?map=3068)
+157. [Operation Randomosity](http://www.moddb.com/games/half-life/addons/operation-randomosity)
+158. [Orb](http://twhl.info/competitions.php?results=20)
+159. [Osprey Chopper Competition](http://twhl.info/competitions.php?results=1) (map by Andy)
+160. [Otage Beta v0.05](http://hl.loess.ru/?mods=&search=Otage)
+161. [Outpost](https://www.fileplanet.com/81860/80000/fileinfo/Outpost)
+162. [Oxidum](https://gamebanana.com/maps/162722)
+163. [Pac-Man](http://twhl.info/competitions.php?results=29)
+164. [Parallax Beta](https://www.runthinkshootlive.com/posts/parallax/)
+165. [Postal](https://www.runthinkshootlive.com/posts/postal/)
+166. [Problems in Building 2](https://gamebanana.com/maps/166032)
+167. [Pulse: Demo #1](http://www.moddb.com/mods/pulse/downloads/pulse-demo-1)
+168. [Quake](https://www.runthinkshootlive.com/posts/quake/)
+169. [Quilted Thought Organ](https://www.runthinkshootlive.com/posts/quilited-thought-organ/)
+170. [Radix](http://unquenque.com/radix.html)
+171. [Rat Hunt: Quarters](http://twhl.info/vault.php?map=5990)
+172. [Remember All](https://cs-mapping.com.ua/forum/showthread.php?t=29029)
+173. [Rescue](http://hl.loess.ru/?mods=&search=Rescue)
+174. [Rescue 2](http://www.moddb.com/games/half-life/addons/rescue-2) (map by SaCo)
+175. [Revamp](https://www.runthinkshootlive.com/posts/revamp/)
+176. [Rogat](https://www.runthinkshootlive.com/posts/rogat/)
+177. [Rooms](http://twhl.info/vault.php?map=24) (map by ghost2)
+178. [Ruled by Insanity](http://twhl.info/vault.php?map=3580)
+179. [Rube Goldberg( Entity Challenge 2, map by Captain Terror)](http://twhl.info/vault.php?map=5014)
+180. [Rube Goldberg Machine](http://twhl.info/vault.php?map=5006) (map by TJB)
+181. [Rum](https://www.runthinkshootlive.com/posts/rum/)
+182. [Rumble](http://hl.loess.ru/?mods=&search=Rumble)
+183. [Run, Run, Run!](http://www.moddb.com/games/half-life/addons/run-run-run)
+184. [Runaway](http://hl.loess.ru/?mods=&search=Runaway)
+185. [Runder](https://www.runthinkshootlive.com/posts/runder/)
+186. [s_3_LumbdaCore](http://hlfx.ru/forum/showthread.php?threadid=2433)
+187. [Saving Santa( Secret Santa 2011 for Rimrook by Urby )](http://twhl.info/vault.php?map=5726)
+188. [sand_01](http://twhl.info/vault.php?map=3166)
+189. [SciMaker 1.1 (With Kill Func)](http://twhl.info/vault.php?map=1845)
+190. [Scientist Killing](http://twhl.info/vault.php?map=1969)
+191. [Scientists Hideout](http://www.isolated-design.de/half-life-mods/thewall-48h-contest/) (map 48h_m01 by ToTac)
+192. [Scramble](http://www.moddb.com/mods/scramble)
+193. [Seek and Destroy](https://www.fileplanet.com/13006/10000/fileinfo/Seek-and-Destroy)
+194. [SelfKill](http://www.moddb.com/games/half-life/addons/selfkill)
+195. [SEMTEX](http://twhl.info/competitions.php?results=7) (map by kol)
+196. [Sepulcher](https://www.fileplanet.com/7478/0/fileinfo/Sepulcher)
+197. [Shootout Alpha 3](https://www.fileplanet.com/111687/110000/fileinfo/Shootout-ALPHA-3)
+198. [Small Battle](http://twhl.info/vault.php?map=2337)
+199. [Small Battle 2](http://twhl.info/vault.php?map=2393)
+200. [Smash Half-Life](https://www.runthinkshootlive.com/posts/smash/)
+201. [Snatch](http://jqbros.3dn.ru/load/1-1-0-9)
+202. [Soft Boiled](https://www.fileplanet.com/7475/0/fileinfo/Soft-Boiled)
+203. [Someplace Else](https://hylobatidae.org/minerva/parallax/someplace-else.html)
+204. [Somewhere( Kasperg: Unique Map )](http://twhl.info/competitions.php?results=13)
+205. [Southeastern Lan Party](https://www.fileplanet.com/7476/0/fileinfo/Southeastern-Lan-Party)
+206. [sp_valley](https://gamebanana.com/maps/61099)
+207. [Space_Lasercore](http://twhl.info/vault.php?map=1938)
+208. [Spearhead](http://twhl.info/vault.php?map=1018)
+209. [Spellbinder - The Summoning Tower v1.2](http://twhl.info/vault.php?map=1502)
+210. [Sproutch Mod!!!](https://www.runthinkshootlive.com/posts/sproutch/) ([Bullsquids Pet](https://www.fileplanet.com/126221/120000/fileinfo/Bullsquids-Pet))
+211. [Star](https://www.ceskemody.cz/mapy.php?lng=1&clanek=36&razeni_hra=1&pn=star)
+212. [Stacja](https://www.runthinkshootlive.com/posts/stacja/)
+213. [Station17](https://gamebanana.com/maps/161063)
+214. [Storage Facility](http://hl.loess.ru/?mods=&search=Storage+Facility) (map by T.J Brosnan)
+215. [Strange Findings Part 1](http://twhl.info/vault.php?map=3617)
+216. [Subway - The Longest Fall](http://twhl.info/vault.php?map=3926)
+217. [Surfacerun](https://gamebanana.com/maps/156304)
+218. [SwirusMap (call it "Dream")](http://twhl.info/vault.php?map=1588)
+219. [Target Practice](http://twhl.info/vault.php?map=5460)
+220. [Technical Problems](https://www.runthinkshootlive.com/posts/technical-problems/)
+221. [Teh Hammre](https://www.runthinkshootlive.com/posts/teh-hammre/)
+222. [Test Lab 16](http://twhl.info/competitions.php?results=17)
+223. [Test Map](http://www.moddb.com/games/half-life/addons/test-map-update) (map by NinjaBlack1337 aka Guillermo_SPY)
+224. [Test of Destruction](http://twhl.info/vault.php?map=3892)
+225. [The Abandon](http://half-life.ru/forum/showthread.php?threadid=14267)
+226. [The Arena - Room 1](http://twhl.info/vault.php?map=3523)
+227. [The Crab Lab](http://twhl.info/vault.php?map=4105)
+228. [The Cupboard of Doom](http://www.moddb.com/mods/the-cupboard-of-doom)
+229. [The Desert of Doom](http://hl.loess.ru/?mod=265)
+230. [The Gloom](http://www.moddb.com/mods/the-gloom)
+231. [The History Can Be Changed](https://www.runthinkshootlive.com/posts/history-can-be-changed/)
+232. [The House Beta 0.1](https://gamebanana.com/maps/138258)
+233. [The Innocent Eternity](https://www.fileplanet.com/10027/10000/fileinfo/The-Innocent-Eternity)
+234. [The Interview, Stage 1](https://www.fileplanet.com/7468/0/fileinfo/The-Interview,-stage-1)
+235. [The Last Survivor](http://www.moddb.com/games/half-life/addons/the-last-survivor)
+236. [The Leech Pits](https://www.runthinkshootlive.com/posts/the-leech-pit/)
+237. [The Origin of Symmetry](https://gamebanana.com/maps/56796)
+238. [The Plague](http://scrama.3dn.ru/load/2-1-0-31)
+239. [The Playtest](https://www.runthinkshootlive.com/posts/the-playtest/)
+240. [The Poseidon Incident( USCM: Infestation Demo )](https://www.runthinkshootlive.com/posts/the-poseidon-incident/)
+241. [The Run](http://twhl.info/vault.php?map=4890)
+242. [The Secret Mission](http://www.geocities.ws/rawrguilds/maps.html)
+243. [The Silo Station](https://www.fileplanet.com/7480/0/fileinfo/The-Silo-Station)
+244. [The Stupendous Quest of the Annoying Microwave](http://twhl.info/vault.php?map=5937)
+245. [The Swimmingpool](https://www.fileplanet.com/54276/50000/fileinfo/The-swimmingpool)
+246. [The Transporter( Xen Transportation )](http://twhl.info/vault.php?map=3408)
+247. [The_Work_Area v1.0](http://twhl.info/vault.php?map=2420)
+248. [Torching the Light](http://www.moddb.com/mods/torching-the-light)
+249. [Torture a Friendly NPC](http://twhl.info/vault.php?map=3672)
+250. [Torture That Alien](http://twhl.info/vault.php?map=3248)
+251. [Total Evasion](http://www.moddb.com/mods/total-evasion)
+252. [Tower](http://twhl.info/vault.php?map=250)
+253. [TriggerHappy](https://www.fileplanet.com/8929/0/fileinfo/TriggerHappy)
+254. [TriggerHappy2](https://www.fileplanet.com/13503/10000/fileinfo/TriggerHappy2)
+255. [TriggerHappy2.5](http://www.atomicgamer.com/files/14120/trhappy25-zip) (link dead!)
+256. [Trouble](https://gamebanana.com/maps/166033)
+257. [Tunnels](http://twhl.info/vault.php?map=5350)
+258. [Twisted Hazard Course](https://www.fileplanet.com/52919/50000/fileinfo/Twisted-Hazard-Course)
+259. [Two Towers](http://twhl.info/vault.php?map=2327)
+260. [Underground Facility](http://twhl.info/vault.php?map=1762)
+261. [Unnamed](http://twhl.info/competitions.php?results=20) by rowleybob
+262. [Urb's Challenge](http://twhl.info/vault.php?map=2677)
+263. [USAF](http://hl.loess.ru/?mod=1085)
+264. [USS Gaspra](http://biomech.itstudios.ru/gallery/uss_gaspra.htm)
+265. [USSL Blue Mesa](http://web.archive.org/web/20041109135949/http://cariad.co.za/twhl/mapvault_map.php?id=1402)
+266. [Valve Pressure Beta v2](https://www.fileplanet.com/87528/80000/fileinfo/Valve-Pressure---Single-Player-Map)
+267. [Vassy Compo](http://twhl.info/vault.php?map=771)
+268. [Vilcabamba](http://www.moddb.com/games/half-life/addons/vilcabamba)
+269. [Vital Signs](http://twhl.info/vault.php?map=3908)
+270. [Wake Up and Stay Alive](http://half-life.ru/forum/showthread.php?threadid=11956)
+271. [war_coop1](http://twhl.info/vault.php?map=4991)
+272. [Warehouse Firefight](http://twhl.info/vault.php?map=2279)
+273. [We Got Work to Do!](http://twhl.info/vault.php?map=3107)
+274. [Weird Dreams](http://twhl.info/vault.php?map=1473)
+275. [When the Army Came to the Office](https://www.runthinkshootlive.com/posts/when-the-army-came-to-the-office/)
+276. [WTF]()
+277. [WWE Bullsquid Royal Rumble]()
+278. [Wybuchowka]()
+279. [X-treme Violence]()
+280. [XargoL's Entry for Vassy's Compo]()
+281. [Xen Again]()
+282. [Xen World]()
+283. [XUnil]()
+284. [Zeeba-G's TWHL Compo 26 Entry]
+285. [Zombies!]
+286. [Zone: Map 1 (Intro)]
+287. [Zone: Map 2 (Part 1)]
+288. [Zone: Map 3 (Part 2)]
 
 # List of Spirit of Half-Life-based mods
 1. [Accidental Assassin](http://www.moddb.com/mods/accidental-assassin)
