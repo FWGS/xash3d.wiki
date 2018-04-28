@@ -758,4 +758,32 @@ Originally this list was written by Qwertyus(Qortez)
 # List of XashXT-based mods
 # List of Paranoia-based mods
 # List of maps for They Hunger
-# List of mods with custom gamedll
+# List of games and mods with custom gamedll
+1. Adrenaline Gamer
+2. Afraid of Monsters: Directors's Cut
+3. Black OPS
+4. Bubblemod
+5. Cleaner's Adventures
+6. Counter Strike 1.6
+7. Crack-Life: Campaign Mode
+8. Deathmatch Classic
+9. Escape from the Darkness
+10. Half-Life: Blue Shift
+11. Half-Life: Gravgun
+12. Half-Life: Opposing Force
+13. Half-Life: Visitors
+14. Half-Screwed: Death and Rebirth
+15. Night At The Office
+16. Paranoia
+17. Poke646
+18. Poke646: Vendetta
+19. Quake Remake
+20. Rebellion
+21. Residual Life
+22. Residual Point
+23. Swiss Cheese Halloween
+24. The Gate
+25. They Hunger: Trilogy
+26. Times of Troubles
+27. Spirit of Half-Life 1.2
+28. Zombie-X
