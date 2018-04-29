@@ -844,8 +844,7 @@ Android launcher: Play Market, [ModDB](http://www.moddb.com/mods/poke646/downloa
 
 18. [Poke646: Vendetta](http://poke646.com/)
 
-Android launcher: Play Market, [ModDB](http://www.moddb.com/mods/poke646-vendetta/downloads/poke646-vendetta-android-
-port), Github
+Android launcher: Play Market, [ModDB](http://www.moddb.com/mods/poke646-vendetta/downloads/poke646-vendetta-android-port), Github
 
 19. [Quake Remake](http://www.moddb.com/games/quake-remake)
 
