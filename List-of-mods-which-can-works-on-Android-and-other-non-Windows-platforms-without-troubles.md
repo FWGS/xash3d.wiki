@@ -8,6 +8,8 @@
 
 # List of Half-Life-based mods
 Originally this list was written by Qwertyus(Qortez) 
+To run mods from this category - place mod folder to folder where is **valve** folder located and launch xash3d fwgs with command-line parameter -game <modfolder>.
+For mappacks - place *.bsp files to **valve/maps** folder, *.wad files to **valve** and type **map <mapname>** cmd.
 ## The big singleplayer mods and mappacks
 1. [101 grunts](https://www.runthinkshootlive.com/posts/101-grunts/)
 2. [1986(Black Mesa Circa 1979,1986)](https://www.fileplanet.com/110726/110000/fileinfo/Black-Mesa-Circa-1979,-1986)
@@ -645,7 +647,7 @@ Originally this list was written by Qwertyus(Qortez)
 
 # List of Spirit of Half-Life-based mods
 Originally this list was written by Qwertyus(Qortez)
-## Mods which based on Vanilla Spirit of Half-Life 1.2 or older(Fully playable with SoHL 1.2 libraries)
+## Mods which based on vanilla Spirit of Half-Life 1.2 or older(Fully playable with SoHL 1.2 libraries)
 1. [Accidental Assassin](http://www.moddb.com/mods/accidental-assassin)
 2. [Big Scientists](http://www.moddb.com/mods/big-scientists)
 3. [Black Silla Assault DEMO v1.2](http://www.moddb.com/mods/black-silla-assault)
@@ -689,7 +691,7 @@ Originally this list was written by Qwertyus(Qortez)
 16. [The Lost Hell](https://www.runthinkshootlive.com/posts/the-lost-hell/)
 17. [The Trap v1.50](http://www.moddb.com/mods/the-trap)
 18. [Ispitatel 4: Classic](http://www.moddb.com/mods/ispitatel-4-classic)
-19. [Half-Life2: Classic Demo](http://www.moddb.com/mods/half-life-2-classic)
+19. [Half-Life 2: Classic Demo](http://www.moddb.com/mods/half-life-2-classic)
 
 ## Mods which based on Spirit of Half-Life 1.4/1.5/1.8(Fully playable with SoHL 1.8 libraries, partially playable with SoHL 1.2 libraries or not playable at all)
 1. [Before v1.0](http://www.moddb.com/mods/half-life-before)
@@ -756,40 +758,81 @@ Originally this list was written by Qwertyus(Qortez)
 2. [Retaliation](http://www.moddb.com/mods/op-retaliation/downloads/retaliation1)
 
 # List of XashXT-based mods
-# List of Paranoia-based mods
+1. [Meanwile in Russia demo(MIR)](http://www.moddb.com/games/mir)
+2. Monorail Quest
 # List of maps for They Hunger
 # List of games and mods with custom gamedll
+For mods from this category - first of all place mod folder to folder where is **valve** folder located.
+On **android** needed install separate launcher with custom game libraries
+On **iOS** needed run the game from Xash3D FWGS app with command-line parameter -game <modfolder> and special library suffix(if it needed).
+On Linux and OS X needed special build for this OSes.
+Package for FreeBSD already has libraries for some mods from this list.
+NOTE: Many mods from this list ported only on android, but you can use source code to build this mods manually for your platform.
 1. [Adrenaline Gamer](http://www.moddb.com/mods/adrenaline-gamer)
+Android launcher: [Play Market](), [ModDB](http://www.moddb.com/mods/adrenaline-gamer/downloads/adrenaline-gamer-66-android-port), [Github](https://github.com/nekonomicon/AdrenalineGamer-android/releases)
 2. [Afraid of Monsters: Director's Cut](http://www.moddb.com/mods/afraid-of-monsters-dc)
+Android launcher: Play Market, [ModDB](http://www.moddb.com/mods/afraid-of-monsters-dc-remod/downloads/afraid-of-monsters-directors-cut-android-port), [Github](https://github.com/nekonomicon/AoMDC-android/releases)
 3. [Black OPS](http://www.moddb.com/mods/black-ops)
+Android launcher: Play Market, [ModDB](http://www.moddb.com/games/xash3d-android/downloads/black-ops-android-port), [Github]()
 4. [Bubblemod](http://www.bubblemod.org/dl_default.php)
+Android launcher: Play Market, [ModDB](http://www.moddb.com/games/xash3d-android/downloads/bubblemod-android-port), Github
 5. [Cleaner's Adventures](http://www.moddb.com/mods/cleaners-adventures)
+Android launcher: Play Market, [ModDB](http://www.moddb.com/mods/cleaners-adventures/downloads/cleaners-adventures-android-port), Github
 6. [Counter Strike 1.6](https://store.steampowered.com/app/10/CounterStrike/)
+Android launcher: Play Market
 7. [Crack-Life: Campaign Mode](http://www.moddb.com/mods/crack-life)
+Android launcher: [ModDB](http://www.moddb.com/games/xash3d-android/downloads/crack-life-campaign-mode-android-port-v11), Github
 8. [Deathmatch Classic](https://store.steampowered.com/app/40/Deathmatch_Classic/)
+Android launcher: Play Market, [ModDB](http://www.moddb.com/games/deathmatch-classic/downloads/deathmatch-classic-android-port), Github
 9. [Escape from the Darkness](http://www.moddb.com/mods/escape-from-the-darkness)
+Android launcher: Play Market, [ModDB](http://www.moddb.com/mods/escape-from-the-darkness/downloads/escape-from-the-darkness-android-port), Github
 10. [Half-Life: Blue Shift](https://www.yandex.ru/search/?text=steam%20blue%20shift&lr=54)
+Android launcher: Play Market, [ModDB](http://www.moddb.com/games/half-life-blue-shift/downloads/half-life-blue-shift-android-port-v10), Github
 11. Half-Life: Gravgun (unfinished) by @mittorn, @a1batross and @Solexid
+
 *Support temporary abandoned*
+
 12. [Half-Life: Opposing Force](https://www.yandex.ru/search/?text=steam%20opposing%20force&lr=54)
+Android launcher: [ModDB](), VK
 13. [Half-Life: Visitors](http://www.moddb.com/mods/half-life-visitors)
+Android launcher: Play Market, [ModDB](http://www.moddb.com/mods/half-life-visitors/downloads/half-life-visitors-android-port), Github
 14. [Half-Screwed: Death and Rebirth](http://www.moddb.com/mods/half-screwed)
+Android launcher: Play Market, [ModDB](http://www.moddb.com/games/half-life/downloads/half-screwed-death-and-rebirth-android-port), Github
 15. [Night at the Office](http://www.moddb.com/mods/night-at-the-office)
+Android launcher: Play Market, [ModDB](http://www.moddb.com/mods/night-at-the-office/downloads/night-at-the-office-android-port), Github
 16. [Paranoia](http://www.moddb.com/mods/paranoia)
+
 *Support temporary abandoned*
+
 17. [Poke646](http://poke646.com/)
+Android launcher: Play Market, [ModDB](http://www.moddb.com/mods/poke646/downloads/poke646-android-port), Github
 18. [Poke646: Vendetta](http://poke646.com/)
+Android launcher: Play Market, [ModDB](http://www.moddb.com/mods/poke646-vendetta/downloads/poke646-vendetta-android-port), Github
 19. [Quake Remake](http://www.moddb.com/games/quake-remake)
+
 *Support temporary abandoned*
+
 20. [Rebellion](http://www.moddb.com/mods/rebellion1)
+Android launcher: Play Market, [ModDB](http://www.moddb.com/mods/rebellion1/downloads/rebellion-10-android-port), Github
 21. [Residual Life](http://www.moddb.com/mods/hl-residual-life)
+Android launcher: Play Market, [ModDB](http://www.moddb.com/mods/hl-residual-life/downloads/residual-pointresidual-life-android-port), Github
 22. [Residual Point](http://www.moddb.com/mods/hl-residual-point/downloads/half-life-residual-point-crossplatform)
+Android launcher: Play Market, [ModDB](http://www.moddb.com/mods/hl-residual-life/downloads/residual-pointresidual-life-android-port), Github
 23. [Spirit of Half-Life 1.2](http://www.moddb.com/mods/spirit-of-half-life)
+Android launcher: Play Market, [ModDB](http://www.moddb.com/mods/spirit-of-half-life/downloads/spirit-of-half-life-v12-android-port-v10), Github
 24. [Swiss Cheese Halloween](http://www.moddb.com/mods/half-life-halloween-mod)
+Android launcher: Play Market, [ModDB](http://www.moddb.com/mods/half-life-halloween-mod/downloads/swiss-cheese-halloween-2002-android-port), Github
 25. [The Gate](http://www.moddb.com/mods/the-gate)
+Android launcher: [ModDB](http://www.moddb.com/mods/the-gate/downloads/the-gate-android-port), Github
 26. [They Hunger: Trilogy](http://www.moddb.com/mods/they-hunger)
+Android launcher: Play Market, [ModDB](http://www.moddb.com/mods/they-hunger/downloads/they-hunger-android-port), Github
 27. [Times of Troubles](http://www.moddb.com/mods/times-of-troubles)
+Android launcher: Play Market, [ModDB](http://www.moddb.com/mods/times-of-troubles/downloads/times-of-troubles-12-crossplatform), Github
 28. [XashXT](https://cs-mapping.com.ua/forum/showthread.php?t=38319)
+
 *Support temporary abandoned*
+
 29. [Xen-Warrior](http://www.moddb.com/mods/xen-warrior)
+Android launcher: Play Market, [ModDB](http://www.moddb.com/mods/xen-warrior/downloads/xen-warrior-android-port), Github
 30. [Zombie-X](http://www.moddb.com/mods/zombie-x-10-final)
+Android launcher: Play Market, [ModDB](http://www.moddb.com/games/xash3d-android/downloads/zombie-x-android-port), Github
