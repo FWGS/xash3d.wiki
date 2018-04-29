@@ -759,31 +759,37 @@ Originally this list was written by Qwertyus(Qortez)
 # List of Paranoia-based mods
 # List of maps for They Hunger
 # List of games and mods with custom gamedll
-1. Adrenaline Gamer
-2. Afraid of Monsters: Directors's Cut
-3. Black OPS
-4. Bubblemod
-5. Cleaner's Adventures
-6. Counter Strike 1.6
-7. Crack-Life: Campaign Mode
-8. Deathmatch Classic
-9. Escape from the Darkness
-10. Half-Life: Blue Shift
-11. Half-Life: Gravgun
-12. Half-Life: Opposing Force
-13. Half-Life: Visitors
-14. Half-Screwed: Death and Rebirth
-15. Night At The Office
-16. Paranoia
-17. Poke646
-18. Poke646: Vendetta
-19. Quake Remake
-20. Rebellion
-21. Residual Life
-22. Residual Point
-23. Swiss Cheese Halloween
-24. The Gate
-25. They Hunger: Trilogy
-26. Times of Troubles
-27. Spirit of Half-Life 1.2
-28. Zombie-X
+1. [Adrenaline Gamer](http://www.moddb.com/mods/adrenaline-gamer)
+2. [Afraid of Monsters: Director's Cut](http://www.moddb.com/mods/afraid-of-monsters-dc)
+3. [Black OPS](http://www.moddb.com/mods/black-ops)
+4. [Bubblemod](http://www.bubblemod.org/dl_default.php)
+5. [Cleaner's Adventures](http://www.moddb.com/mods/cleaners-adventures)
+6. [Counter Strike 1.6](https://store.steampowered.com/app/10/CounterStrike/)
+7. [Crack-Life: Campaign Mode](http://www.moddb.com/mods/crack-life)
+8. [Deathmatch Classic](https://store.steampowered.com/app/40/Deathmatch_Classic/)
+9. [Escape from the Darkness](http://www.moddb.com/mods/escape-from-the-darkness)
+10. [Half-Life: Blue Shift](https://www.yandex.ru/search/?text=steam%20blue%20shift&lr=54)
+11. Half-Life: Gravgun (unfinished) by @mittorn, @a1batross and @Solexid
+*Support temporary abandoned*
+12. [Half-Life: Opposing Force](https://www.yandex.ru/search/?text=steam%20opposing%20force&lr=54)
+13. [Half-Life: Visitors](http://www.moddb.com/mods/half-life-visitors)
+14. [Half-Screwed: Death and Rebirth](http://www.moddb.com/mods/half-screwed)
+15. [Night at the Office](http://www.moddb.com/mods/night-at-the-office)
+16. [Paranoia](http://www.moddb.com/mods/paranoia)
+*Support temporary abandoned*
+17. [Poke646](http://poke646.com/)
+18. [Poke646: Vendetta](http://poke646.com/)
+19. [Quake Remake](http://www.moddb.com/games/quake-remake)
+*Support temporary abandoned*
+20. [Rebellion](http://www.moddb.com/mods/rebellion1)
+21. [Residual Life](http://www.moddb.com/mods/hl-residual-life)
+22. [Residual Point](http://www.moddb.com/mods/hl-residual-point/downloads/half-life-residual-point-crossplatform)
+23. [Spirit of Half-Life 1.2](http://www.moddb.com/mods/spirit-of-half-life)
+24. [Swiss Cheese Halloween](http://www.moddb.com/mods/half-life-halloween-mod)
+25. [The Gate](http://www.moddb.com/mods/the-gate)
+26. [They Hunger: Trilogy](http://www.moddb.com/mods/they-hunger)
+27. [Times of Troubles](http://www.moddb.com/mods/times-of-troubles)
+28. [XashXT](https://cs-mapping.com.ua/forum/showthread.php?t=38319)
+*Support temporary abandoned*
+29. [Xen-Warrior](http://www.moddb.com/mods/xen-warrior)
+30. [Zombie-X](http://www.moddb.com/mods/zombie-x-10-final)
