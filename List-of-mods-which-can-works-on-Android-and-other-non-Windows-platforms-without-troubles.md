@@ -759,9 +759,35 @@ Originally this list was written by Qwertyus(Qortez)
 1. [Dark Operations](http://www.moddb.com/mods/op-dark-operations)
 2. [Retaliation](http://www.moddb.com/mods/op-retaliation/downloads/retaliation1)
 
+## Singleplayer mods with one map or single maps
+1. [Alternate Points](http://twhl.info/vault.php?map=4499)
+2. [Battle](https://www.runthinkshootlive.com/posts/battle/)
+3. [Bomb Squad](http://www.snarkpit.net/index.php?s=maps&map=3471)
+4. [Corruption](http://www.snarkpit.net/index.php?s=maps&map=3154)
+5. [Critical Mass](http://www.moddb.com/mods/half-life-critical-mass) [C3M1 Build 1 Demo](https://www.fileplanet.com/125746/120000/fileinfo/C3M1-Build-1)
+6. [EPRST!](http://www.planetphillip.com/posts/ep-rst-opposing-force/) (link dead!)
+7. [Firing Range](https://www.runthinkshootlive.com/posts/firing-range/)
+8. [Friendly Fire](https://www.runthinkshootlive.com/posts/friendly-fire/)
+9. [Guitar Star Pre-Alpha](http://hl-lab.ru/eng/mods_goldsrc/Guitar_Star_(Prealpha)) (link dead!)
+10. [J2000](https://www.runthinkshootlive.com/posts/j2000/)
+11. [Killing House for OF](https://www.runthinkshootlive.com/posts/scientist-rescue-aka-cqb/)
+12. [Klabautermann](https://www.runthinkshootlive.com/posts/klabautermann/)
+13. [Little Escape](https://www.runthinkshootlive.com/posts/little-escape/)
+14. [Madness 2](http://twhl.info/vault.php?map=1758)
+15. [Operation: Sandblast](http://unquenque.com/sandblast.html)
+16. [OpFor Postal](https://www.runthinkshootlive.com/posts/opfor-postal/)
+17. [Super Nova Space Station](https://www.runthinkshootlive.com/posts/supernova-space-station/)
+18. [The Red Area](https://www.runthinkshootlive.com/posts/the-red-area/)
+19. [Underhalls](http://twhl.info/vault.php?map=4070)
+20. [Without Doubts Beta](https://www.runthinkshootlive.com/posts/without-doubts/)
+21. [X-Abaddon](http://www.moddb.com/mods/red-alert-half-life-x-pantion/addons/x-abaddon)
+22. [You Die v2](https://www.runthinkshootlive.com/posts/you-die/)
+23. [Zombies](https://www.runthinkshootlive.com/posts/zombies/)
+
 # List of XashXT-based mods
 1. [Meanwile in Russia demo(MIR)](http://www.moddb.com/games/mir)
 2. Monorail Quest
+
 # List of maps for They Hunger
 # List of games and mods with custom gamedll
 For mods from this category - first of all place mod folder to folder where is **valve** folder located.
