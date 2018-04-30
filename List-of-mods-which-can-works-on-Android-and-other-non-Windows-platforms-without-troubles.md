@@ -764,7 +764,11 @@ To overcome the bug, follow these steps:
 
 2) step back to activate a level transition to the previous map
 
-3) type restart into console, 4) play with working transition!
+3) type restart into console
+
+4) play with working transition!
+
+Mods:
 
 1. [Dark Operations](http://www.moddb.com/mods/op-dark-operations)
 2. [Retaliation](http://www.moddb.com/mods/op-retaliation/downloads/retaliation1)
