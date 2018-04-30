@@ -715,20 +715,20 @@ Originally this list was written by Qwertyus(Qortez)
 
 # List of Opposing Force-based mods
 Originally this list was written by Qwertyus(Qortez)
-## The Big singleplayer mods or mappacks
+## The big singleplayer mods or mappacks
 1. [Aron](https://cs-mapping.com.ua/forum/showthread.php?t=37791)
 2. [A Soldiers Tale](http://www.moddb.com/mods/a-soldiers-tale)
 3. [Black Bag Operations](https://www.runthinkshootlive.com/posts/black-bag-operations/)
-4. [Bootleg Squadrog](http://www.moddb.com/mods/bootleg-squadrog)
+4. [Bootleg Squadrog](http://www.moddb.com/mods/bootleg-squadrog) (there is an inner bug - don't save/load your game at the second map of the mod, otherwise a script that giving you weapons in the armory will not work)
 5. [Camp Aign](http://twhl.info/vault.php?map=621)
 6. [Campaign: Part 1](https://www.runthinkshootlive.com/posts/campaign-part-1/)
 7. [Double Helix](https://www.runthinkshootlive.com/posts/double-helix/)
-8. [Fallback, Fire, and Ice](https://www.runthinkshootlive.com/posts/fallback-fire-and-ice/)
+8. [Fallback, Fire, and Ice](https://www.runthinkshootlive.com/posts/fallback-fire-and-ice/), plus simply Fallback (initial version of the mod with 5 maps)
 9. [Fallen Chopper](https://www.runthinkshootlive.com/posts/fallen-chopper/)
 10. [Focalpoint](http://www.moddb.com/mods/focalpoint)
 11. [Foothold](http://www.moddb.com/mods/foothold)
-12. [Ground Zero](http://www.snarkpit.net/index.php?s=maps&map=3423)
-13. [Ground Zero 2: Fallout](http://www.moddb.com/mods/ground-zero-2-fallout)
+12. [Ground Zero](http://www.snarkpit.net/index.php?s=maps&map=3423) by *Necromancer*
+13. [Ground Zero 2: Fallout](http://www.moddb.com/mods/ground-zero-2-fallout) by *Derek 'Hellfire' McBurney* (there is a potential inner bug with unmovable barrel at the second map; you can break that barrel, but it very durable and has 9000 health points)
 14. [Intolerable Threat](http://www.moddb.com/mods/intolerable-threat)
 15. [Little Skyscraper of Horrors](http://www.moddb.com/mods/little-sky-scraper-of-horrors)
 16. [Mechanized Death: An Army of None](http://www.moddb.com/games/half-life-opposing-force/addons/mechanized-death-army-of-none)
@@ -749,13 +749,23 @@ Originally this list was written by Qwertyus(Qortez)
 
 ## Unfinished mods
 1. [Black Op Mission](http://www.moddb.com/mods/black-op-mission)
-2. [Mission Impossible](https://www.runthinkshootlive.com/posts/mission-impossible/)
-3. [Poisonheadcrab Nightmare Mappack](http://www.moddb.com/mods/poisonheadcrab-nightmare-mappack-for-half-life)
+2. [Mission Impossible](https://www.runthinkshootlive.com/posts/mission-impossible/) (the mod is not fully finished and changelevel to the last map doesn't work)
+3. [Poisonheadcrab Nightmare Mappack](http://www.moddb.com/mods/poisonheadcrab-nightmare-mappack-for-half-life)Demo+Update (there are some bugs, but they are inner bugs of the mod)
 4. [Return to Black Mesa](http://www.hl-rtbm.wbs.cz/) (link dead!)
 5. [The Bounty Hunter](http://www.moddb.com/mods/half-life-the-bounty-hunter)
-6. [Xen Assault](http://www.moddb.com/mods/xen-assault)
+6. [Xen Assault](http://www.moddb.com/mods/xen-assault) (there are inner bugs, which interfere with level change in introductury maps **p1vs1** and **xenmp**; you can just skip them and begin to play directly from the map **p1v1**)
 
 ## Mods with a little incompatibilities
+There is a same critical issue in these mods - an unworking level transition from a first map to a second one
+
+To overcome the bug, follow these steps:
+
+1) start a second map of a mod - op2 / ret2 - manually via console
+
+2) step back to activate a level transition to the previous map
+
+3) type restart into console, 4) play with working transition!
+
 1. [Dark Operations](http://www.moddb.com/mods/op-dark-operations)
 2. [Retaliation](http://www.moddb.com/mods/op-retaliation/downloads/retaliation1)
 
@@ -771,7 +781,7 @@ Originally this list was written by Qwertyus(Qortez)
 9. [Guitar Star Pre-Alpha](http://hl-lab.ru/eng/mods_goldsrc/Guitar_Star_(Prealpha)) (link dead!)
 10. [J2000](https://www.runthinkshootlive.com/posts/j2000/)
 11. [Killing House for OF](https://www.runthinkshootlive.com/posts/scientist-rescue-aka-cqb/)
-12. [Klabautermann](https://www.runthinkshootlive.com/posts/klabautermann/)
+12. [Klabautermann](https://www.runthinkshootlive.com/posts/klabautermann/) (though the map has some inner issues, it can be properly finished, just don't let the welder soldier die and don't press the fifth button until you mount a special gun in its' place)
 13. [Little Escape](https://www.runthinkshootlive.com/posts/little-escape/)
 14. [Madness 2](http://twhl.info/vault.php?map=1758)
 15. [Operation: Sandblast](http://unquenque.com/sandblast.html)
