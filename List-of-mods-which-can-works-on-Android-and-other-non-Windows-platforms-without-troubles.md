@@ -7,13 +7,15 @@
    - [List of mods with custom gamedll](#list-of-mods-with-custom-gamedll)
 
 # List of Half-Life-based mods
-Originally this list was written by Qwertyus(Qortez) 
-To run mods from this category - place mod folder to folder where is **valve** folder located and launch xash3d fwgs with command-line parameter -game <modfolder>.
-For mappacks - place *.bsp files to **valve/maps** folder, *.wad files to **valve** and type **map <mapname>** cmd.
+Originally this list was written by Qwertyus(Qortez)
+
+To run mods from this category - place mod folder to folder where is **valve** folder located and launch xash3d fwgs with command-line parameter -game '<modfolder>'.
+
+For mappacks - place *.bsp files to **valve/maps** folder, *.wad files to **valve** and type **map '<mapname>'** cmd.
 ## The big singleplayer mods and mappacks
 1. [101 grunts](https://www.runthinkshootlive.com/posts/101-grunts/)
 2. [1986(Black Mesa Circa 1979,1986)](https://www.fileplanet.com/110726/110000/fileinfo/Black-Mesa-Circa-1979,-1986)
-3. [A dream](https://gamebanana.com/maps/162091) aka [Map a Dream by Skals](http://twhl.info/vault.php?map=5529) (set fps_max to 60 to prevent a possible sticking of the box in the elevator at the map comp28m2)
+3. [A dream](https://gamebanana.com/maps/162091) aka [Map a Dream by Skals](http://twhl.info/vault.php?map=5529) (set **fps_max** to **60** to prevent a possible sticking of the box in the elevator at the map comp28m2)
 4. [Adam](http://www.moddb.com/mods/adam)
 5. [Affliction](http://www.moddb.com/mods/affliction)
 6. [Afraid of Monsters](http://www.moddb.com/mods/afraid-of-monsters)
@@ -26,7 +28,7 @@ For mappacks - place *.bsp files to **valve/maps** folder, *.wad files to **valv
 13. [Back to Xen 2](https://www.runthinkshootlive.com/posts/back-to-xen-2/)
 14. [Be Careful!](https://www.fileplanet.com/110304/110000/fileinfo/Be-Careful!)
 15. [Beginnings](https://www.runthinkshootlive.com/posts/beginnings/)
-16. [Betrayal](http://www.moddb.com/mods/betrayal) (the mod has inner bugs; set **gl_allow_mirrors** to 0 to prevent drops of game's perfomance in some areas)
+16. [Betrayal](http://www.moddb.com/mods/betrayal) (the mod has inner bugs; set **gl_allow_mirrors** to **0** to prevent drops of game's perfomance in some areas)
 17. [Between Two Worlds](https://www.runthinkshootlive.com/posts/between-two-worlds/)
 18. [Black Mesa Energy Testing Chamber](http://twhl.info/competitions.php?results=17)
 19. [Black Mesa Sideline](http://www.isolated-design.de/half-life-mods/black-mesa-sideline/) (set **gl_allow_mirrors** to 0 to prevent drops of game's perfomance in some areas)
@@ -67,7 +69,7 @@ For mappacks - place *.bsp files to **valve/maps** folder, *.wad files to **valv
 54. [Dwell](https://www.runthinkshootlive.com/posts/dwell/)
 55. [E. T. C. ( Earthquake Testing Centre )](http://www.moddb.com/mods/etc2)
 56. [E. T. F.](http://www.moddb.com/mods/e-t-f)
-57. [E7: Black Star](http://www.moddb.com/mods/e7-black-star) (set fps_max to 50 for the map an_ele to prevent a possible sticking of boxes on a big elevator's platform; or you can try to push a box down from the platrofm before the elevator stops)
+57. [E7: Black Star](http://www.moddb.com/mods/e7-black-star) (set **fps_max** to **50** for the map an_ele to prevent a possible sticking of boxes on a big elevator's platform; or you can try to push a box down from the platrofm before the elevator stops)
 58. [Edge of Darkness](http://www.moddb.com/mods/hl-edge-of-darkness)
 59. [Edge of Death - Series 1](http://twhl.info/vault.php?map=5088)
 60. [Engineering Mankind](http://twhl.info/competitions.php?results=13)
@@ -104,7 +106,7 @@ For mappacks - place *.bsp files to **valve/maps** folder, *.wad files to **valv
 91. [Half-Life: OPS](http://www.dcfan.net.ru/forum/f109/half-life-ops-3791/) (link dead!)
 92. [Half-Quake](http://www.moddb.com/mods/halfquake-amen)
 93. [Half-Quake 2: Amen](http://www.moddb.com/mods/halfquake-amen)
-94. [Hard 2](https://www.runthinkshootlive.com/posts/hard-2/) (set fps_max to 60 to prevent a possible sticking of Barney on an elevator in the beginning of the mod)
+94. [Hard 2](https://www.runthinkshootlive.com/posts/hard-2/) (set **fps_max** to **60** to prevent a possible sticking of Barney on an elevator in the beginning of the mod)
 95. [Hardman - In the City](https://www.runthinkshootlive.com/posts/hardman-in-the-city/) (the updated version of the mod has been tested)
 96. [Haunted](https://www.runthinkshootlive.com/posts/haunted/) (set **sv_validate_changelevel** to **0** to avoid a problem with level change between maps **pagan7** and **pagan8**)
 97. [Hazardous Materials: Episode 1 & 2](http://www.moddb.com/mods/half-life-hazardous-materials)
@@ -126,7 +128,7 @@ For mappacks - place *.bsp files to **valve/maps** folder, *.wad files to **valv
 113. [Ispitatel](http://www.moddb.com/mods/ispitatel)
 114. [Kill All Greenpeace](http://www.moddb.com/mods/kill-all-greenpeace)
 115. [Krypton](https://www.runthinkshootlive.com/posts/krypton/) (there is one inner bug on the map with a rocket pad - the rocket can get stuck when you try to launch it)
-116. [Lands of Lore v2](http://www.moddb.com/mods/half-life-lands-of-lore) (set gl_allow_mirrors to 0 to avoid performance problems with last 2 maps)
+116. [Lands of Lore v2](http://www.moddb.com/mods/half-life-lands-of-lore) (set **gl_allow_mirrors** to **0** to avoid performance problems with last 2 maps)
 117. [Last-life](https://www.vossey.com/jeu/Last-Life--i586.htm)
 118. [Life's End](http://www.moddb.com/mods/lifes-end2)
 119. [Macky's Adventure](http://www.moddb.com/mods/mackys-adventure-expansion-set)
@@ -201,7 +203,7 @@ For mappacks - place *.bsp files to **valve/maps** folder, *.wad files to **valv
 188. [Sooper 2](http://www.k-saz.freeserve.co.uk/projects.htm) (link dead!)
 189. [Split-Second](http://twhl.info/vault.php?map=4343)
 190. [Subhumanity](https://www.runthinkshootlive.com/posts/sub-humanity/)
-191. [Terror Side](https://www.runthinkshootlive.com/posts/terror-side/) (set **sv_validate_changelevel** to 0 to avoid problem with level change between some maps)
+191. [Terror Side](https://www.runthinkshootlive.com/posts/terror-side/) (set **sv_validate_changelevel** to **0** to avoid problem with level change between some maps)
 192. [Test Your Skill](http://www.tys-mod.de.vu/&e=40455876) (link dead!)
 193. [The Challenger Deep](https://www.runthinkshootlive.com/posts/challenger-deep/)
 194. [The Challenger Deep 2](http://www.moddb.com/mods/the-challenger-deep-2)
