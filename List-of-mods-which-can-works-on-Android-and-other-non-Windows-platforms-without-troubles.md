@@ -803,6 +803,13 @@ Mods:
 2. Monorail Quest
 
 # List of maps for They Hunger
+1. [Awful changes](https://yadi.sk/d/OE6SDqbkoLy6o)
+2. [Dark Rock](https://yadi.sk/d/Lc4ahljfoigcQ)
+3. [Hospital](https://yadi.sk/d/AAXjfvwLodkPG)
+4. [They Hunger: Escape](https://yadi.sk/d/f0lcjCycoT5t5)
+5. [They Hunger: Lab of Horrors](https://yadi.sk/d/V_us_m78pFaMK)
+6. [They Hunger: Route666 Demo](https://yadi.sk/d/XKWCseAPohkG6)
+
 # List of games and mods with custom gamedll
 For mods from this category - first of all place mod folder to folder where is **valve** folder located.
 
