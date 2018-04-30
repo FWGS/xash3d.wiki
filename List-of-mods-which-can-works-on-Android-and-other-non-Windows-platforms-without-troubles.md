@@ -254,7 +254,7 @@ For mappacks - place *.bsp files to **valve/maps** folder, *.wad files to **valv
 239. [Xen](https://www.runthinkshootlive.com/posts/half-life-xen-2/)
 240. [You Are in Army Now](http://www.pcosmos.ca/mods-hl/downloads/?mod=armynow)
 241. [Zubben](https://www.runthinkshootlive.com/posts/zubben/)
-242. [Half-Life C.A.G.E.D.](https://store.steampowered.com/app/679990/HalfLife_Caged/)
+242. [Half-Life C.A.G.E.D.](https://store.steampowered.com/app/679990/HalfLife_Caged/) (set **-num edicts 4096** in command-line parameters for successful start)
 
 ## Unfinished singleplayer mods and mappacks
 1. [Alpha Research Facility v0.3](http://www.moddb.com/games/half-life/downloads/alpha-research-facility-v-03-steam)
@@ -427,7 +427,7 @@ For mappacks - place *.bsp files to **valve/maps** folder, *.wad files to **valv
 67. [eif_room](https://www.runthinkshootlive.com/posts/eif-room/)
 68. [eif_school](https://www.runthinkshootlive.com/posts/eif-school/)
 69. [Emissary](http://twhl.info/competitions.php?results=15)
-70. [En Route 66](http://www.moddb.com/mods/en-route-66) (set **-num edicts 4096** in a shortcut's properties of **hl.exe** for successful start)
+70. [En Route 66](http://www.moddb.com/mods/en-route-66) (set **-num edicts 4096** in command-line parameters for successful start)
 71. [Enclosed Space](http://twhl.info/vault.php?map=4496)
 72. [Endlevel Boss](http://twhl.info/vault.php?map=786)
 73. [ES](https://cs-mapping.com.ua/forum/showthread.php?t=29017) (map for *Single Mapping Competition* by *Flash*)
