@@ -15,7 +15,7 @@ For mappacks - place *.bsp files to **valve/maps** folder, *.wad files to **valv
 ## The big singleplayer mods and mappacks
 1. [101 grunts](https://www.runthinkshootlive.com/posts/101-grunts/)
 2. [1986(Black Mesa Circa 1979,1986)](https://www.fileplanet.com/110726/110000/fileinfo/Black-Mesa-Circa-1979,-1986)
-3. [A dream](https://gamebanana.com/maps/162091) aka [Map a Dream by Skals](http://twhl.info/vault.php?map=5529) (set **fps_max** to **60** to prevent a possible sticking of the box in the elevator at the map comp28m2)
+3. [A dream](https://gamebanana.com/maps/162091) aka [Map a Dream](http://twhl.info/vault.php?map=5529)by *Skals* (set **fps_max** to **60** to prevent a possible sticking of the box in the elevator at the map **comp28m2**)
 4. [Adam](http://www.moddb.com/mods/adam)
 5. [Affliction](http://www.moddb.com/mods/affliction)
 6. [Afraid of Monsters](http://www.moddb.com/mods/afraid-of-monsters)
@@ -31,7 +31,7 @@ For mappacks - place *.bsp files to **valve/maps** folder, *.wad files to **valv
 16. [Betrayal](http://www.moddb.com/mods/betrayal) (the mod has inner bugs; set **gl_allow_mirrors** to **0** to prevent drops of game's perfomance in some areas)
 17. [Between Two Worlds](https://www.runthinkshootlive.com/posts/between-two-worlds/)
 18. [Black Mesa Energy Testing Chamber](http://twhl.info/competitions.php?results=17)
-19. [Black Mesa Sideline](http://www.isolated-design.de/half-life-mods/black-mesa-sideline/) (set **gl_allow_mirrors** to 0 to prevent drops of game's perfomance in some areas)
+19. [Black Mesa Sideline](http://www.isolated-design.de/half-life-mods/black-mesa-sideline/) (set **gl_allow_mirrors** to **0** to prevent drops of game's perfomance in some areas)
 20. [BlackMesa 2007( Black Mesa Missions 2007 )](http://www.moddb.com/addons/blackmesa-2007)
 21. [Blood and Bones](https://www.runthinkshootlive.com/posts/blood-and-bones/)
 22. Boom (Huknenn) v1.0 & [HL Boom: Gold Edition v1.1](http://www.moddb.com/mods/boom)
@@ -315,7 +315,7 @@ For mappacks - place *.bsp files to **valve/maps** folder, *.wad files to **valv
 13. [Night Shift Beta](https://www.runthinkshootlive.com/posts/night-shift/)
 14. [Pillars of Pain: A Buddy & Kona Saga( PoP-BaKs )](https://www.runthinkshootlive.com/posts/pillars-of-pain/)
 15. [Star Wars Half-Life](http://twhl.info/vault.php?map=274) (second map running via console using **map swpart2** cmd)
-16. [The Crabulator v0.1.9.6.1](https://www.fileplanet.com/148679/140000/fileinfo/Half-Life---The-Crabulator-v0.1.9.6.1) (Rename mod folder to TheCrabulator)
+16. [The Crabulator v0.1.9.6.1](https://www.fileplanet.com/148679/140000/fileinfo/Half-Life---The-Crabulator-v0.1.9.6.1) (Rename mod folder to **TheCrabulator**)
 17. [The Mansion](http://twhl.info/competitions.php?results=14) by Unbreakable
 18. [TS_MF](https://www.runthinkshootlive.com/posts/ts_mf/)
 19. [TWHL Cubicles](http://twhl.info/vault.php?map=5499)
@@ -488,7 +488,7 @@ For mappacks - place *.bsp files to **valve/maps** folder, *.wad files to **valv
 128. [l33t Test 1: Conclusive Analysis](http://twhl.info/vault.php?map=3023)
 129. [Lab](http://twhl.info/vault.php?map=1797)
 130. [Lambda Station](https://www.runthinkshootlive.com/posts/lambda-station/)
-131. [LC](https://www.runthinkshootlive.com/posts/lc-by-sluxe/) (map for *Fast Level Design competition* by *Slux*)
+131. [LC](https://www.runthinkshootlive.com/posts/lc-by-sluxe/) (map for *Fast Level Design* competition by *Slux*)
 132. [LDSF( Laser Deployed Security Force )](http://twhl.info/competitions.php?results=4)
 133. [Locked Up](https://www.fileplanet.com/8842/0/fileinfo/Locked-Up)
 134. [Looping Stage](http://web.archive.org/web/20041104030218/http://cariad.co.za/twhl/mapvault_map.php?id=1250)
@@ -499,7 +499,7 @@ For mappacks - place *.bsp files to **valve/maps** folder, *.wad files to **valv
 139. [MatrixTrainstation](http://twhl.info/vault.php?map=2531)
 140. [Maze01a](http://www.richmans-maps.ch.vu/) (link dead!)
 141. [Meat, Blood, Gun](http://www.moddb.com/games/half-life/addons/meat-blood-gun) (there are 2 maps, but only first map is playable, in fact)
-142. [Merry Christmas to hlife_hotdog aka *Happy Holidays*](http://twhl.info/vault.php?map=5717) (to play the right map, enter **map happyholidays** into console, or edit *startmap* parameter in **liblist.gam** file inside mod's folder)
+142. [Merry Christmas to hlife_hotdog aka *Happy Holidays*](http://twhl.info/vault.php?map=5717) (to play the right map, enter map **happyholidays** into console, or edit *startmap* parameter in **liblist.gam** file inside mod's folder)
 143. [Museum Lockdown](http://twhl.info/vault.php?map=2211)
 144. [My Backyard](http://twhl.info/vault.php?map=1796)
 145. [My Black Mesa](https://www.runthinkshootlive.com/posts/my-black-mesa/) (map for *Single Mapping Competition* by *Zanzer*)
@@ -618,7 +618,7 @@ For mappacks - place *.bsp files to **valve/maps** folder, *.wad files to **valv
 258. [Twisted Hazard Course](https://www.fileplanet.com/52919/50000/fileinfo/Twisted-Hazard-Course)
 259. [Two Towers](http://twhl.info/vault.php?map=2327)
 260. [Underground Facility](http://twhl.info/vault.php?map=1762)
-261. [Unnamed](http://twhl.info/competitions.php?results=20) by rowleybob
+261. [Unnamed](http://twhl.info/competitions.php?results=20) by *rowleybob*
 262. [Urb's Challenge](http://twhl.info/vault.php?map=2677)
 263. [USAF](http://hl.loess.ru/?mod=1085)
 264. [USS Gaspra](http://biomech.itstudios.ru/gallery/uss_gaspra.htm)
@@ -760,7 +760,7 @@ There is a same critical issue in these mods - an unworking level transition fro
 
 To overcome the bug, follow these steps:
 
-1) start a second map of a mod - op2 / ret2 - manually via console
+1) start a second map of a mod - **op2** / **ret2** - manually via console
 
 2) step back to activate a level transition to the previous map
 
