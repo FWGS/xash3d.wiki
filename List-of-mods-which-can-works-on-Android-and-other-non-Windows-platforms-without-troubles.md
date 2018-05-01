@@ -325,6 +325,18 @@ For mappacks - place *.bsp files to **valve/maps** folder, *.wad files to **valv
 23. [Woodpigeon's Map Pack](https://www.fileplanet.com/63729/60000/fileinfo/Woodpigeon's-Map-Pack)
 
 ## Singleplayer mods or mappacks with a little incompatibilities
+there is a same critical issue in first 9 mods - an unworking level transition from a first map to a second one; to overcome the bug, follow these steps:
+
+1) start a second map of a mod - **2009eb_map2** / **HLRE2** / **deth2** / **paranormal2** / **jail2** / **map2** / **ward** / **mistake2** / **SAJ2A** - manually via console
+
+2) step back to activate a level transition to the previous map
+
+3) type restart into console
+
+4) play with working transition!
+
+Mods:
+
 1. [2009EB](http://hldm.ucoz.ru/forum/5-185-1)
 2. [A Day in the Life of a Coward](https://www.runthinkshootlive.com/posts/a-day-in-the-life-of-a-coward/)
 3. [Deth](https://www.runthinkshootlive.com/posts/deth/)
@@ -334,13 +346,13 @@ For mappacks - place *.bsp files to **valve/maps** folder, *.wad files to **valv
 7. [Mistaken Identity](https://www.runthinkshootlive.com/posts/mistaken-identity/)
 8. [Mistaken Identity 2](https://www.runthinkshootlive.com/posts/mistaken-identity-part-2/)
 9. [The Returning](http://www.moddb.com/games/half-life/addons/the-returning)
-10. [Alternate Path](https://www.runthinkshootlive.com/posts/alternate-path/)
+10. [Alternate Path](https://www.runthinkshootlive.com/posts/alternate-path/) (there is an issue with deep sticking in elevator, when you return from map **out3** to map **out2**, so you'll be forced to use **noclip** as solution; also you need to set **sv_validate_changelevel** to **0**, because of unstable level transition between map outside and map **out2**)
 11. [Final Run](https://www.runthinkshootlive.com/posts/final-run/)
-12. [Hard](https://www.runthinkshootlive.com/posts/hard/)
-13. [Office Commando](https://www.runthinkshootlive.com/posts/office-commando/)
-14. [Preview of the "Paradox"](https://www.runthinkshootlive.com/posts/half-life-preview-of-the-paradox/)
-15. [The Hill](https://www.runthinkshootlive.com/posts/the-hill/)
-16. [Threatening Skies Pre-Demo(Half-Life 1.5)](http://twhl.info/vault.php?map=3372)
+12. [Hard](https://www.runthinkshootlive.com/posts/hard/) (you can get stuck inside boxes in a moving truck on the second map of the mod - type **restart** command in the console to fix your position when the next map is loaded and truck is stopped)
+13. [Office Commando](https://www.runthinkshootlive.com/posts/office-commando/) (changelevel bug between 1st, 2nd and 3rd maps)
+14. [Preview of the "Paradox"](https://www.runthinkshootlive.com/posts/half-life-preview-of-the-paradox/) (changelevel bug between 1st, 2nd and 3rd maps)
+15. [The Hill](https://www.runthinkshootlive.com/posts/the-hill/) (there is a mapper's flaw in changelevel settings between maps **thehill & thesequel**, it can be corrected only manually by editing of entpatches for these maps - you need to rename **"bottom rung"** value to **"bottomrung"**; after editing you new to start new game)
+16. [Threatening Skies](http://twhl.info/vault.php?map=3372) *Pre-Demo* (aka *Half-Life 1.5*; you can get stuck in a roof of a train on level change between maps **game010c** and **game010d**; use **noclip** or **restart** command to fix this)
 
 ## Singleplayer mods which has custom gamedll with minor changes and fully playable with vanilla Half-Life libraries
 1. [Big Lolly](http://www.moddb.com/mods/big-lolly)
