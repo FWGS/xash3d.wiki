@@ -15,7 +15,7 @@ For mappacks - place *.bsp files to **valve/maps** folder, *.wad files to **valv
 ## The big singleplayer mods and mappacks
 1. [101 grunts](https://www.runthinkshootlive.com/posts/101-grunts/)
 2. [1986(Black Mesa Circa 1979,1986)](https://www.fileplanet.com/110726/110000/fileinfo/Black-Mesa-Circa-1979,-1986)
-3. [A dream](https://gamebanana.com/maps/162091) aka [Map a Dream](http://twhl.info/vault.php?map=5529)by *Skals* (set **fps_max** to **60** to prevent a possible sticking of the box in the elevator at the map **comp28m2**)
+3. [A dream](https://gamebanana.com/maps/162091) aka [Map a Dream](http://twhl.info/vault.php?map=5529) by *Skals* (set **fps_max** to **60** to prevent a possible sticking of the box in the elevator at the map **comp28m2**)
 4. [Adam](http://www.moddb.com/mods/adam)
 5. [Affliction](http://www.moddb.com/mods/affliction)
 6. [Afraid of Monsters](http://www.moddb.com/mods/afraid-of-monsters)
@@ -311,7 +311,7 @@ For mappacks - place *.bsp files to **valve/maps** folder, *.wad files to **valv
 9. [Half-Life Shorts](http://twhl.info/vault.php?map=2845)
 10. [Half-Starwars](http://www.pcosmos.ca/mods-hl/downloads/?mod=hlstarwars)
 11. [Japanese Episodes](https://www.runthinkshootlive.com/posts/japanese-episodes/)
-12. [K7 Trouble (Remove **secure 1** from liblist.gam)](http://www.moddb.com/games/half-life/addons/k7-trouble)
+12. [K7 Trouble](http://www.moddb.com/games/half-life/addons/k7-trouble) (Remove string **secure 1** from **liblist.gam**)
 13. [Night Shift Beta](https://www.runthinkshootlive.com/posts/night-shift/)
 14. [Pillars of Pain: A Buddy & Kona Saga( PoP-BaKs )](https://www.runthinkshootlive.com/posts/pillars-of-pain/)
 15. [Star Wars Half-Life](http://twhl.info/vault.php?map=274) (second map running via console using **map swpart2** cmd)
