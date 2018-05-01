@@ -356,17 +356,17 @@ Mods:
 
 ## Singleplayer mods which has custom gamedll with minor changes and fully playable with vanilla Half-Life libraries
 1. [Big Lolly](http://www.moddb.com/mods/big-lolly)
-2. [Citizen Arms Demo 2](http://www.moddb.com/mods/citizen-arms)
-3. [DALEK unbidden](http://www.moddb.com/mods/dalek-unbidden)
+2. [Citizen Arms Demo 2](http://www.moddb.com/mods/citizen-arms) there are few inner bugs in the mod, but it still playable)
+3. [DALEK unbidden](http://www.moddb.com/mods/dalek-unbidden) 
 4. [Fight for Life](http://www.moddb.com/mods/fight-for-life)
-5. [Half-Life Baby v1.4](http://www.moddb.com/games/half-life/addons/half-life-baby)
+5. [Half-Life Baby v1.4](http://www.moddb.com/games/half-life/addons/half-life-baby) (it's an unfinished but playable mod; after installing of the mod open **liblist.gam** or **gameinfo.txt** file in the mod's folder and correct the line **gamedll "..\hlbaby\dlls\hl.dll"** for **gamedll "dlls\hl.dll"**, otherwise you'll not be able to start a game)
 6. [Half-Secret](http://www.moddb.com/mods/half-secret)
 7. [Induction](http://www.moddb.com/mods/half-life-induction)
 8. [Lost in Black Mesa(first version without HLFX)](http://half-life.ru/forum/showthread.php?threadid=13959)
 9. [Soldier](http://www.moddb.com/mods/half-life-soldier)
 10. [Solo Operations](http://www.moddb.com/mods/solo-operations)
-11. [The Blood v1.1](http://hl.loess.ru/?mods=&search=The+Blood)
-12. [The Escape](http://www.moddb.com/mods/neophus)
+11. [The Blood v1.1](http://hl.loess.ru/?mods=&search=The+Blood) (there are some inner bugs in the mod, but they don't interfere with a game progress)
+12. [The Escape](http://www.moddb.com/mods/neophus) (there is a couple of strange glitches on a map **evasion7**, but they are not interrupting a gameplay, just don't forget to download and install all of presented fixes for the mod)
 13. [Wilson Chronicles: The Unfinished Edition](https://www.gamewatcher.com/mods/half-life-mod/half-life-wilson-chronicles)
 
 ## Singleplayer mods with one map or single maps
