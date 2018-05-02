@@ -907,7 +907,7 @@ Android launcher: [Play Market](https://play.google.com/store/apps/details?id=su
 
 Source code:
 
-Original source code:
+Original source code: https://github.com/ValveSoftware/halflife/tree/master/dmc
 
 nekonomicon's branch: https://github.com/nekonomicon/hlsdk-xash3d/tree/dmc
 
@@ -933,7 +933,7 @@ nekonomicon's branch: https://github.com/nekonomicon/hlsdk-xash3d/tree/bshift
 
 12. [Half-Life: Opposing Force](https://www.yandex.ru/search/?text=steam%20opposing%20force&lr=54)
 
-Android launcher: [ModDB](), [VK]()
+Android launcher: [ModDB](http://www.moddb.com/games/xash3d-android/downloads/half-life-opposing-force-androidbeta), [VK](https://vk.com/androidopfor)
 
 13. [Half-Life: Visitors](http://www.moddb.com/mods/half-life-visitors)
 
@@ -1069,8 +1069,18 @@ nekonomicon's branch: https://github.com/nekonomicon/hlsdk-xash3d/tree/tot
 
 Android launcher: [Play Market](https://play.google.com/store/apps/details?id=in.celest.xash3d.xenwar), [ModDB](http://www.moddb.com/mods/xen-warrior/downloads/xen-warrior-android-port), [Github](https://github.com/nekonomicon/XenWarrior-android/releases)
 
+Source code:
+
+Just compile SoHL 1.0-1.2 with -DXENWARRIOR flag.
+
+nekonomicon's branch: https://github.com/nekonomicon/hlsdk-xash3d/tree/sohl1.2
+
 30. [Zombie-X](http://www.moddb.com/mods/zombie-x-10-final)
 
 Android launcher: [Play Market](https://play.google.com/store/apps/details?id=su.xash.xash3d.zx), [ModDB](http://www.moddb.com/games/xash3d-android/downloads/zombie-x-android-port), [Github](https://github.com/nekonomicon/ZombieX-android/releases)
 
 library suffix for iOS: **Zombie-X-DLE**
+
+Source code:
+
+nekonomicon's branch: https://github.com/nekonomicon/SoHL-1.2/tree/zombie-x
