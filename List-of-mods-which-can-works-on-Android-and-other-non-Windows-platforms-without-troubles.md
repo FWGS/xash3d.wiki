@@ -853,7 +853,7 @@ Android launcher: [Play Market](https://play.google.com/store/apps/details?id=in
 
 5. [Cleaner's Adventures](http://www.moddb.com/mods/cleaners-adventures)
 
-Android launcher: [Play Market](https://play.google.com/store/apps/details?id=su.xash.xash3d.cad), [ModDB](http://www.moddb.com/mods/cleaners-adventures/downloads/cleaners-adventures-android-port), Github
+Android launcher: [Play Market](https://play.google.com/store/apps/details?id=su.xash.xash3d.cad), [ModDB](http://www.moddb.com/mods/cleaners-adventures/downloads/cleaners-adventures-android-port), [Github](https://github.com/nekonomicon/CleanersAdventures-android/releases)
 
 6. [Counter Strike 1.6](https://store.steampowered.com/app/10/CounterStrike/)
 
