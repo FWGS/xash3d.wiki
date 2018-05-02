@@ -839,13 +839,29 @@ NOTE: Many mods from this list was ported only on android, but you can use sourc
 
 Android launcher: [Play Market](https://play.google.com/store/apps/details?id=su.xash.xash3d.ag), [ModDB](http://www.moddb.com/mods/adrenaline-gamer/downloads/adrenaline-gamer-66-android-port), [Github](https://github.com/nekonomicon/AdrenalineGamer-android/releases)
 
+On Linux you can use OpenAG client by YalTeR
+
+Source code:
+
+Original source code: https://github.com/martinwebrant/agmod
+
+nekonomicon's branch: https://github.com/nekonomicon/hlsdk-xash3d/tree/aghl
+
 2. [Afraid of Monsters: Director's Cut](http://www.moddb.com/mods/afraid-of-monsters-dc)
 
 Android launcher: [Play Market](https://play.google.com/store/apps/details?id=su.xash.xash3d.aomdc), [ModDB](http://www.moddb.com/mods/afraid-of-monsters-dc-remod/downloads/afraid-of-monsters-directors-cut-android-port), [Github](https://github.com/nekonomicon/AoMDC-android/releases)
 
+Source code:
+
+nekonomicon's branch: https://github.com/nekonomicon/hlsdk-xash3d/commits/aomdc
+
 3. [Black OPS](http://www.moddb.com/mods/black-ops)
 
 Android launcher: [Play Market](https://play.google.com/store/apps/details?id=in.celest.xash3d.blackops), [ModDB](http://www.moddb.com/games/xash3d-android/downloads/black-ops-android-port), [Github](https://github.com/nekonomicon/BlackOps-android/releases)
+
+Source code:
+
+nekonomicon's branch: https://github.com/nekonomicon/hlsdk-xash3d/commits/blackops
 
 4. [Bubblemod](http://www.bubblemod.org/dl_default.php)
 
@@ -853,17 +869,34 @@ Android launcher: [Play Market](https://play.google.com/store/apps/details?id=in
 
 library suffix for iOS: **bubblemod**
 
+Source code:
+
+You can find original source code into archive from **downloads** section on **bubblemod.org**
+
+nekonomicon's branch: https://github.com/nekonomicon/hlsdk-xash3d/commits/bubblemod
+
 5. [Cleaner's Adventures](http://www.moddb.com/mods/cleaners-adventures)
 
 Android launcher: [Play Market](https://play.google.com/store/apps/details?id=su.xash.xash3d.cad), [ModDB](http://www.moddb.com/mods/cleaners-adventures/downloads/cleaners-adventures-android-port), [Github](https://github.com/nekonomicon/CleanersAdventures-android/releases)
+
+nekonomicon's branch: https://github.com/nekonomicon/hlsdk-xash3d/commits/CAd
 
 6. [Counter Strike 1.6](https://store.steampowered.com/app/10/CounterStrike/)
 
 Android launcher: [Play Market](https://play.google.com/store/apps/details?id=in.celest.xash3d.cs16client)
 
+Source code:
+
+Client: https://github.com/FWGS/cs16-client/tree/v1.32 
+Server: https://github.com/FWGS/regamedll
+
 7. [Crack-Life: Campaign Mode](http://www.moddb.com/mods/crack-life)
 
-Android launcher: [ModDB](http://www.moddb.com/games/xash3d-android/downloads/crack-life-campaign-mode-android-port-v11), [Github]()
+Android launcher: [ModDB](http://www.moddb.com/games/xash3d-android/downloads/crack-life-campaign-mode-android-port-v11), [Github](https://github.com/LostGamerHL/crack_life/releases)
+
+Source code:
+
+lostgamer's branch: https://github.com/LostGamerHL/crack_life
 
 8. [Deathmatch Classic](https://store.steampowered.com/app/40/Deathmatch_Classic/)
 
@@ -939,7 +972,7 @@ library suffix for iOS: **sohl** / **Spirit**
 
 Android launcher: [Play Market](https://play.google.com/store/apps/details?id=su.xash.xash3d.shall), [ModDB](http://www.moddb.com/mods/half-life-halloween-mod/downloads/swiss-cheese-halloween-2002-android-port), [Github](https://github.com/nekonomicon/SHALL2002-android/releases)
 
-library suffix for iOS: **sohl** / **Spirit**
+library suffix for iOS: **shall**
 
 25. [The Gate](http://www.moddb.com/mods/the-gate)
 
