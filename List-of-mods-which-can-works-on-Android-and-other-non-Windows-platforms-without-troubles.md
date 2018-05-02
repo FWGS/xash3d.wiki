@@ -879,6 +879,8 @@ nekonomicon's branch: https://github.com/nekonomicon/hlsdk-xash3d/commits/bubble
 
 Android launcher: [Play Market](https://play.google.com/store/apps/details?id=su.xash.xash3d.cad), [ModDB](http://www.moddb.com/mods/cleaners-adventures/downloads/cleaners-adventures-android-port), [Github](https://github.com/nekonomicon/CleanersAdventures-android/releases)
 
+Source code:
+
 nekonomicon's branch: https://github.com/nekonomicon/hlsdk-xash3d/commits/CAd
 
 6. [Counter Strike 1.6](https://store.steampowered.com/app/10/CounterStrike/)
@@ -888,6 +890,7 @@ Android launcher: [Play Market](https://play.google.com/store/apps/details?id=in
 Source code:
 
 Client: https://github.com/FWGS/cs16-client/tree/v1.32 
+
 Server: https://github.com/FWGS/regamedll
 
 7. [Crack-Life: Campaign Mode](http://www.moddb.com/mods/crack-life)
@@ -902,13 +905,27 @@ lostgamer's branch: https://github.com/LostGamerHL/crack_life
 
 Android launcher: [Play Market](https://play.google.com/store/apps/details?id=su.xash.xash3d.dmc), [ModDB](http://www.moddb.com/games/deathmatch-classic/downloads/deathmatch-classic-android-port), [Github](https://github.com/nekonomicon/DMC-android)
 
+Source code:
+
+Original source code:
+
+nekonomicon's branch: https://github.com/nekonomicon/hlsdk-xash3d/tree/dmc
+
 9. [Escape from the Darkness](http://www.moddb.com/mods/escape-from-the-darkness)
 
 Android launcher: [Play Market](https://play.google.com/store/apps/details?id=in.celest.xash3d.eftd), [ModDB](http://www.moddb.com/mods/escape-from-the-darkness/downloads/escape-from-the-darkness-android-port), [Github](https://github.com/nekonomicon/EscapeFromTheDarkness-android/releases)
 
+Source code:
+
+nekonomicon's branch: https://github.com/nekonomicon/hlsdk-xash3d/tree/eftd
+
 10. [Half-Life: Blue Shift](https://www.yandex.ru/search/?text=steam%20blue%20shift&lr=54)
 
 Android launcher: [Play Market](https://play.google.com/store/apps/details?id=in.celest.xash3d.bshift), [ModDB](http://www.moddb.com/games/half-life-blue-shift/downloads/half-life-blue-shift-android-port-v10), [Github](https://github.com/nekonomicon/BS-android/releases)
+
+Source code:
+
+nekonomicon's branch: https://github.com/nekonomicon/hlsdk-xash3d/tree/bshift
 
 11. Half-Life: Gravgun (unfinished) by mittorn, a1batross and Solexid
 
@@ -922,13 +939,27 @@ Android launcher: [ModDB](), [VK]()
 
 Android launcher: [Play Market](https://play.google.com/store/apps/details?id=in.celest.xash3d.visitors), [ModDB](http://www.moddb.com/mods/half-life-visitors/downloads/half-life-visitors-android-port), [Github](https://github.com/nekonomicon/HalfLife_Visitors-android/releases)
 
+Source code:
+
+nekonomicon's branch: https://github.com/nekonomicon/hlsdk-xash3d/tree/visitors
+
 14. [Half-Screwed: Death and Rebirth](http://www.moddb.com/mods/half-screwed) 
 
 Android launcher: [Play Market](https://play.google.com/store/apps/details?id=su.xash.xash3d.hscrewed), [ModDB](http://www.moddb.com/games/half-life/downloads/half-screwed-death-and-rebirth-android-port), [Github](https://github.com/nekonomicon/HalfScrewed-android/releases)
 
+Source code:
+
+Original source code: https://github.com/desukuran/half-screwed
+
+nekonomicon's branch: https://github.com/nekonomicon/hlsdk-xash3d/tree/half-screwed
+
 15. [Night at the Office](http://www.moddb.com/mods/night-at-the-office)
 
 Android launcher: [Play Market](https://play.google.com/store/apps/details?id=in.celest.xash3d.noffice), [ModDB](http://www.moddb.com/mods/night-at-the-office/downloads/night-at-the-office-android-port), [Github](https://github.com/nekonomicon/NightAtTheOffice-android/releases)
+
+Source code:
+
+nekonomicon's branch: https://github.com/nekonomicon/hlsdk-xash3d/tree/noffice
 
 16. [Paranoia](http://www.moddb.com/mods/paranoia)
 
@@ -938,9 +969,17 @@ Android launcher: [Play Market](https://play.google.com/store/apps/details?id=in
 
 Android launcher: [Play Market](https://play.google.com/store/apps/details?id=in.celest.xash3d.poke646), [ModDB](http://www.moddb.com/mods/poke646/downloads/poke646-android-port), [Github](https://github.com/nekonomicon/Poke646-android/releases)
 
+Source code:
+
+nekonomicon's branch: https://github.com/nekonomicon/hlsdk-xash3d/tree/poke646
+
 18. [Poke646: Vendetta](http://poke646.com/)
 
 Android launcher: [Play Market](https://play.google.com/store/apps/details?id=in.celest.xash3d.vendetta), [ModDB](http://www.moddb.com/mods/poke646-vendetta/downloads/poke646-vendetta-android-port), [Github](https://github.com/nekonomicon/Poke646_Vendetta-android/releases)
+
+Source code:
+
+nekonomicon's branch: https://github.com/nekonomicon/hlsdk-xash3d/tree/poke646_vendetta
 
 19. [Quake Remake](http://www.moddb.com/games/quake-remake)
 
@@ -950,11 +989,19 @@ Android launcher: [Play Market](https://play.google.com/store/apps/details?id=in
 
 Android launcher: [ModDB](http://www.moddb.com/mods/rebellion1/downloads/rebellion-10-android-port), [Github](https://github.com/nekonomicon/Rebellion-android/releases)
 
+Source code:
+
+nekonomicon's branch: https://github.com/nekonomicon/hlsdk-xash3d/tree/rebellion
+
 21. [Residual Life](http://www.moddb.com/mods/hl-residual-life)
 
 Android launcher: [Play Market](https://play.google.com/store/apps/details?id=su.xash.xash3d.rpoint), [ModDB](http://www.moddb.com/mods/hl-residual-life/downloads/residual-pointresidual-life-android-port), [Github](https://github.com/nekonomicon/ResidualPoint-android/releases)
 
 library suffix for iOS: **rp**
+
+Source code:
+
+nekonomicon's branch: https://github.com/nekonomicon/hlsdk-xash3d/tree/residual_point
 
 22. [Residual Point](http://www.moddb.com/mods/hl-residual-point/downloads/half-life-residual-point-crossplatform)
 
@@ -962,11 +1009,19 @@ Android launcher: [Play Market](https://play.google.com/store/apps/details?id=su
 
 library suffix for iOS: **rp**
 
+Source code:
+
+nekonomicon's branch: https://github.com/nekonomicon/hlsdk-xash3d/tree/residual_point
+
 23. [Spirit of Half-Life 1.2](http://www.moddb.com/mods/spirit-of-half-life)
 
 Android launcher: [ModDB](http://www.moddb.com/mods/spirit-of-half-life/downloads/spirit-of-half-life-v12-android-port-v10), [Github](https://github.com/nekonomicon/SOHL-1.2-android/releases)
 
 library suffix for iOS: **sohl** / **Spirit**
+
+Source code:
+
+nekonomicon's branch: https://github.com/nekonomicon/hlsdk-xash3d/tree/sohl1.2
 
 24. [Swiss Cheese Halloween](http://www.moddb.com/mods/half-life-halloween-mod)
 
@@ -974,11 +1029,19 @@ Android launcher: [Play Market](https://play.google.com/store/apps/details?id=su
 
 library suffix for iOS: **shall**
 
+Source code:
+
+nekonomicon's branch: https://github.com/nekonomicon/SoHL-1.2/tree/halloween
+
 25. [The Gate](http://www.moddb.com/mods/the-gate)
 
 Android launcher: [ModDB](http://www.moddb.com/mods/the-gate/downloads/the-gate-android-port), [Github](https://github.com/nekonomicon/TheGate-android/releases)
 
 library suffix for iOS: **thegate** / **TheGate**
+
+Source code:
+
+nekonomicon's branch: https://github.com/nekonomicon/hlsdk-xash3d/tree/thegate
 
 26. [They Hunger: Trilogy](http://www.moddb.com/mods/they-hunger)
 
@@ -986,9 +1049,17 @@ Android launcher: [Play Market](https://play.google.com/store/apps/details?id=in
 
 library suffix for iOS: **hunger** / **Hunger**
 
+Source code:
+
+nekonomicon's branch: https://github.com/nekonomicon/hlsdk-xash3d/tree/theyhunger
+
 27. [Times of Troubles](http://www.moddb.com/mods/times-of-troubles)
 
 Android launcher: [Play Market](https://play.google.com/store/apps/details?id=in.celest.xash3d.tot), [ModDB](http://www.moddb.com/mods/times-of-troubles/downloads/times-of-troubles-12-crossplatform), [Github](https://github.com/nekonomicon/TimesOfTroubles-android/releases)
+
+Source code:
+
+nekonomicon's branch: https://github.com/nekonomicon/hlsdk-xash3d/tree/tot
 
 28. [XashXT](https://cs-mapping.com.ua/forum/showthread.php?t=38319)
 
