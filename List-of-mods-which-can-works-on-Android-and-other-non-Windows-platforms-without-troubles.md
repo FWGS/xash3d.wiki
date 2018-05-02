@@ -965,6 +965,10 @@ nekonomicon's branch: https://github.com/nekonomicon/hlsdk-xash3d/tree/noffice
 
 *Support temporary abandoned*
 
+Test version for android you can find [here](https://vk.com/fwgs.testing?w=wall-134898471_275) (Rename paranoia.bin to paranoia.apk)
+
+Source code: https://github.com/FWGS/paranoia_toolkit
+
 17. [Poke646](http://poke646.com/)
 
 Android launcher: [Play Market](https://play.google.com/store/apps/details?id=in.celest.xash3d.poke646), [ModDB](http://www.moddb.com/mods/poke646/downloads/poke646-android-port), [Github](https://github.com/nekonomicon/Poke646-android/releases)
@@ -984,6 +988,10 @@ nekonomicon's branch: https://github.com/nekonomicon/hlsdk-xash3d/tree/poke646_v
 19. [Quake Remake](http://www.moddb.com/games/quake-remake)
 
 *Support temporary abandoned*
+
+Old launcher for android you can find [here](http://www.moddb.com/games/xash3d-android/downloads/quake-remake-android-port)
+
+Source code: https://github.com/FWGS/QuakeRemakeDevkit
 
 20. [Rebellion](http://www.moddb.com/mods/rebellion1)
 
@@ -1064,6 +1072,8 @@ nekonomicon's branch: https://github.com/nekonomicon/hlsdk-xash3d/tree/tot
 28. [XashXT](https://cs-mapping.com.ua/forum/showthread.php?t=38319)
 
 *Support temporary abandoned*
+
+Test version for android and linux you can find [here](https://github.com/FWGS/XashXT/releases)
 
 29. [Xen-Warrior](http://www.moddb.com/mods/xen-warrior)
 
