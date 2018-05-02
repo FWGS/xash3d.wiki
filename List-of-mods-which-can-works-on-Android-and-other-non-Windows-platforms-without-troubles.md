@@ -833,7 +833,7 @@ On Linux and OS X needed special build for this OSes.
 
 Package for FreeBSD already has libraries for some mods from this list.
 
-NOTE: Many mods from this list ported only on android, but you can use source code to build this mods manually for your platform.
+NOTE: Many mods from this list was ported only on android, but you can use source code to build this mods manually for your platform.
 
 1. [Adrenaline Gamer](http://www.moddb.com/mods/adrenaline-gamer)
 
@@ -850,6 +850,8 @@ Android launcher: [Play Market](https://play.google.com/store/apps/details?id=in
 4. [Bubblemod](http://www.bubblemod.org/dl_default.php)
 
 Android launcher: [Play Market](https://play.google.com/store/apps/details?id=in.celest.xash3d.blackops), [ModDB](http://www.moddb.com/games/xash3d-android/downloads/bubblemod-android-port), [Github](https://github.com/nekonomicon/Bubblemod-android/releases)
+
+library suffix for iOS: **bubblemod**
 
 5. [Cleaner's Adventures](http://www.moddb.com/mods/cleaners-adventures)
 
@@ -919,25 +921,37 @@ Android launcher: [ModDB](http://www.moddb.com/mods/rebellion1/downloads/rebelli
 
 Android launcher: [Play Market](https://play.google.com/store/apps/details?id=su.xash.xash3d.rpoint), [ModDB](http://www.moddb.com/mods/hl-residual-life/downloads/residual-pointresidual-life-android-port), [Github](https://github.com/nekonomicon/ResidualPoint-android/releases)
 
+library suffix for iOS: **rp**
+
 22. [Residual Point](http://www.moddb.com/mods/hl-residual-point/downloads/half-life-residual-point-crossplatform)
 
 Android launcher: [Play Market](https://play.google.com/store/apps/details?id=su.xash.xash3d.rpoint), [ModDB](http://www.moddb.com/mods/hl-residual-life/downloads/residual-pointresidual-life-android-port), [Github](https://github.com/nekonomicon/ResidualPoint-android/releases)
+
+library suffix for iOS: **rp**
 
 23. [Spirit of Half-Life 1.2](http://www.moddb.com/mods/spirit-of-half-life)
 
 Android launcher: [ModDB](http://www.moddb.com/mods/spirit-of-half-life/downloads/spirit-of-half-life-v12-android-port-v10), [Github](https://github.com/nekonomicon/SOHL-1.2-android/releases)
 
+library suffix for iOS: **sohl** / **Spirit**
+
 24. [Swiss Cheese Halloween](http://www.moddb.com/mods/half-life-halloween-mod)
 
 Android launcher: [Play Market](https://play.google.com/store/apps/details?id=su.xash.xash3d.shall), [ModDB](http://www.moddb.com/mods/half-life-halloween-mod/downloads/swiss-cheese-halloween-2002-android-port), [Github](https://github.com/nekonomicon/SHALL2002-android/releases)
+
+library suffix for iOS: **sohl** / **Spirit**
 
 25. [The Gate](http://www.moddb.com/mods/the-gate)
 
 Android launcher: [ModDB](http://www.moddb.com/mods/the-gate/downloads/the-gate-android-port), [Github](https://github.com/nekonomicon/TheGate-android/releases)
 
+library suffix for iOS: **thegate** / **TheGate**
+
 26. [They Hunger: Trilogy](http://www.moddb.com/mods/they-hunger)
 
 Android launcher: [Play Market](https://play.google.com/store/apps/details?id=in.celest.xash3d.hunger), [ModDB](http://www.moddb.com/mods/they-hunger/downloads/they-hunger-android-port), [Github](https://github.com/nekonomicon/TheyHunger-android/releases)
+
+library suffix for iOS: **hunger** / **Hunger**
 
 27. [Times of Troubles](http://www.moddb.com/mods/times-of-troubles)
 
@@ -954,3 +968,5 @@ Android launcher: [Play Market](https://play.google.com/store/apps/details?id=in
 30. [Zombie-X](http://www.moddb.com/mods/zombie-x-10-final)
 
 Android launcher: [Play Market](https://play.google.com/store/apps/details?id=su.xash.xash3d.zx), [ModDB](http://www.moddb.com/games/xash3d-android/downloads/zombie-x-android-port), [Github](https://github.com/nekonomicon/ZombieX-android/releases)
+
+library suffix for iOS: **Zombie-X-DLE**
