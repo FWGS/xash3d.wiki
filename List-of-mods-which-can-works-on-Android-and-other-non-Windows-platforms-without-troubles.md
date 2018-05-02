@@ -837,27 +837,27 @@ NOTE: Many mods from this list ported only on android, but you can use source co
 
 1. [Adrenaline Gamer](http://www.moddb.com/mods/adrenaline-gamer)
 
-Android launcher: [Play Market](), [ModDB](http://www.moddb.com/mods/adrenaline-gamer/downloads/adrenaline-gamer-66-android-port), [Github](https://github.com/nekonomicon/AdrenalineGamer-android/releases)
+Android launcher: [Play Market](https://play.google.com/store/apps/details?id=su.xash.xash3d.ag), [ModDB](http://www.moddb.com/mods/adrenaline-gamer/downloads/adrenaline-gamer-66-android-port), [Github](https://github.com/nekonomicon/AdrenalineGamer-android/releases)
 
 2. [Afraid of Monsters: Director's Cut](http://www.moddb.com/mods/afraid-of-monsters-dc)
 
-Android launcher: Play Market, [ModDB](http://www.moddb.com/mods/afraid-of-monsters-dc-remod/downloads/afraid-of-monsters-directors-cut-android-port), [Github](https://github.com/nekonomicon/AoMDC-android/releases)
+Android launcher: [Play Market](https://play.google.com/store/apps/details?id=su.xash.xash3d.aomdc), [ModDB](http://www.moddb.com/mods/afraid-of-monsters-dc-remod/downloads/afraid-of-monsters-directors-cut-android-port), [Github](https://github.com/nekonomicon/AoMDC-android/releases)
 
 3. [Black OPS](http://www.moddb.com/mods/black-ops)
 
-Android launcher: Play Market, [ModDB](http://www.moddb.com/games/xash3d-android/downloads/black-ops-android-port), [Github](https://github.com/nekonomicon/BlackOps-android/releases)
+Android launcher: [Play Market](https://play.google.com/store/apps/details?id=in.celest.xash3d.blackops), [ModDB](http://www.moddb.com/games/xash3d-android/downloads/black-ops-android-port), [Github](https://github.com/nekonomicon/BlackOps-android/releases)
 
 4. [Bubblemod](http://www.bubblemod.org/dl_default.php)
 
-Android launcher: Play Market, [ModDB](http://www.moddb.com/games/xash3d-android/downloads/bubblemod-android-port), [Github](https://github.com/nekonomicon/Bubblemod-android/releases)
+Android launcher: [Play Market](https://play.google.com/store/apps/details?id=in.celest.xash3d.blackops), [ModDB](http://www.moddb.com/games/xash3d-android/downloads/bubblemod-android-port), [Github](https://github.com/nekonomicon/Bubblemod-android/releases)
 
 5. [Cleaner's Adventures](http://www.moddb.com/mods/cleaners-adventures)
 
-Android launcher: Play Market, [ModDB](http://www.moddb.com/mods/cleaners-adventures/downloads/cleaners-adventures-android-port), Github
+Android launcher: [Play Market](https://play.google.com/store/apps/details?id=su.xash.xash3d.cad), [ModDB](http://www.moddb.com/mods/cleaners-adventures/downloads/cleaners-adventures-android-port), Github
 
 6. [Counter Strike 1.6](https://store.steampowered.com/app/10/CounterStrike/)
 
-Android launcher: Play Market
+Android launcher: [Play Market](https://play.google.com/store/apps/details?id=in.celest.xash3d.cs16client)
 
 7. [Crack-Life: Campaign Mode](http://www.moddb.com/mods/crack-life)
 
@@ -865,15 +865,15 @@ Android launcher: [ModDB](http://www.moddb.com/games/xash3d-android/downloads/cr
 
 8. [Deathmatch Classic](https://store.steampowered.com/app/40/Deathmatch_Classic/)
 
-Android launcher: Play Market, [ModDB](http://www.moddb.com/games/deathmatch-classic/downloads/deathmatch-classic-android-port), [Github](https://github.com/nekonomicon/DMC-android)
+Android launcher: [Play Market](https://play.google.com/store/apps/details?id=su.xash.xash3d.dmc), [ModDB](http://www.moddb.com/games/deathmatch-classic/downloads/deathmatch-classic-android-port), [Github](https://github.com/nekonomicon/DMC-android)
 
 9. [Escape from the Darkness](http://www.moddb.com/mods/escape-from-the-darkness)
 
-Android launcher: Play Market, [ModDB](http://www.moddb.com/mods/escape-from-the-darkness/downloads/escape-from-the-darkness-android-port), [Github](https://github.com/nekonomicon/EscapeFromTheDarkness-android/releases)
+Android launcher: [Play Market](https://play.google.com/store/apps/details?id=in.celest.xash3d.eftd), [ModDB](http://www.moddb.com/mods/escape-from-the-darkness/downloads/escape-from-the-darkness-android-port), [Github](https://github.com/nekonomicon/EscapeFromTheDarkness-android/releases)
 
 10. [Half-Life: Blue Shift](https://www.yandex.ru/search/?text=steam%20blue%20shift&lr=54)
 
-Android launcher: Play Market, [ModDB](http://www.moddb.com/games/half-life-blue-shift/downloads/half-life-blue-shift-android-port-v10), [Github](https://github.com/nekonomicon/BS-android/releases)
+Android launcher: [Play Market](https://play.google.com/store/apps/details?id=in.celest.xash3d.bshift), [ModDB](http://www.moddb.com/games/half-life-blue-shift/downloads/half-life-blue-shift-android-port-v10), [Github](https://github.com/nekonomicon/BS-android/releases)
 
 11. Half-Life: Gravgun (unfinished) by mittorn, a1batross and Solexid
 
@@ -881,19 +881,19 @@ Android launcher: Play Market, [ModDB](http://www.moddb.com/games/half-life-blue
 
 12. [Half-Life: Opposing Force](https://www.yandex.ru/search/?text=steam%20opposing%20force&lr=54)
 
-Android launcher: [ModDB](), VK
+Android launcher: [ModDB](), [VK]()
 
 13. [Half-Life: Visitors](http://www.moddb.com/mods/half-life-visitors)
 
-Android launcher: Play Market, [ModDB](http://www.moddb.com/mods/half-life-visitors/downloads/half-life-visitors-android-port), [Github](https://github.com/nekonomicon/HalfLife_Visitors-android/releases)
+Android launcher: [Play Market](https://play.google.com/store/apps/details?id=in.celest.xash3d.visitors), [ModDB](http://www.moddb.com/mods/half-life-visitors/downloads/half-life-visitors-android-port), [Github](https://github.com/nekonomicon/HalfLife_Visitors-android/releases)
 
-14. [Half-Screwed: Death and Rebirth](http://www.moddb.com/mods/half-screwed)
+14. [Half-Screwed: Death and Rebirth](http://www.moddb.com/mods/half-screwed) 
 
-Android launcher: Play Market, [ModDB](http://www.moddb.com/games/half-life/downloads/half-screwed-death-and-rebirth-android-port), [Github](https://github.com/nekonomicon/HalfScrewed-android/releases)
+Android launcher: [Play Market](https://play.google.com/store/apps/details?id=su.xash.xash3d.hscrewed), [ModDB](http://www.moddb.com/games/half-life/downloads/half-screwed-death-and-rebirth-android-port), [Github](https://github.com/nekonomicon/HalfScrewed-android/releases)
 
 15. [Night at the Office](http://www.moddb.com/mods/night-at-the-office)
 
-Android launcher: Play Market, [ModDB](http://www.moddb.com/mods/night-at-the-office/downloads/night-at-the-office-android-port), [Github](https://github.com/nekonomicon/NightAtTheOffice-android/releases)
+Android launcher: [Play Market](https://play.google.com/store/apps/details?id=in.celest.xash3d.noffice), [ModDB](http://www.moddb.com/mods/night-at-the-office/downloads/night-at-the-office-android-port), [Github](https://github.com/nekonomicon/NightAtTheOffice-android/releases)
 
 16. [Paranoia](http://www.moddb.com/mods/paranoia)
 
@@ -901,11 +901,11 @@ Android launcher: Play Market, [ModDB](http://www.moddb.com/mods/night-at-the-of
 
 17. [Poke646](http://poke646.com/)
 
-Android launcher: Play Market, [ModDB](http://www.moddb.com/mods/poke646/downloads/poke646-android-port), [Github](https://github.com/nekonomicon/Poke646-android/releases)
+Android launcher: [Play Market](https://play.google.com/store/apps/details?id=in.celest.xash3d.poke646), [ModDB](http://www.moddb.com/mods/poke646/downloads/poke646-android-port), [Github](https://github.com/nekonomicon/Poke646-android/releases)
 
 18. [Poke646: Vendetta](http://poke646.com/)
 
-Android launcher: Play Market, [ModDB](http://www.moddb.com/mods/poke646-vendetta/downloads/poke646-vendetta-android-port), [Github](https://github.com/nekonomicon/Poke646_Vendetta-android/releases)
+Android launcher: [Play Market](https://play.google.com/store/apps/details?id=in.celest.xash3d.vendetta), [ModDB](http://www.moddb.com/mods/poke646-vendetta/downloads/poke646-vendetta-android-port), [Github](https://github.com/nekonomicon/Poke646_Vendetta-android/releases)
 
 19. [Quake Remake](http://www.moddb.com/games/quake-remake)
 
@@ -913,23 +913,23 @@ Android launcher: Play Market, [ModDB](http://www.moddb.com/mods/poke646-vendett
 
 20. [Rebellion](http://www.moddb.com/mods/rebellion1)
 
-Android launcher: Play Market, [ModDB](http://www.moddb.com/mods/rebellion1/downloads/rebellion-10-android-port), [Github](https://github.com/nekonomicon/Rebellion-android/releases)
+Android launcher: [ModDB](http://www.moddb.com/mods/rebellion1/downloads/rebellion-10-android-port), [Github](https://github.com/nekonomicon/Rebellion-android/releases)
 
 21. [Residual Life](http://www.moddb.com/mods/hl-residual-life)
 
-Android launcher: Play Market, [ModDB](http://www.moddb.com/mods/hl-residual-life/downloads/residual-pointresidual-life-android-port), [Github](https://github.com/nekonomicon/ResidualPoint-android/releases)
+Android launcher: [Play Market](https://play.google.com/store/apps/details?id=su.xash.xash3d.rpoint), [ModDB](http://www.moddb.com/mods/hl-residual-life/downloads/residual-pointresidual-life-android-port), [Github](https://github.com/nekonomicon/ResidualPoint-android/releases)
 
 22. [Residual Point](http://www.moddb.com/mods/hl-residual-point/downloads/half-life-residual-point-crossplatform)
 
-Android launcher: Play Market, [ModDB](http://www.moddb.com/mods/hl-residual-life/downloads/residual-pointresidual-life-android-port), [Github](https://github.com/nekonomicon/ResidualPoint-android/releases)
+Android launcher: [Play Market](https://play.google.com/store/apps/details?id=su.xash.xash3d.rpoint), [ModDB](http://www.moddb.com/mods/hl-residual-life/downloads/residual-pointresidual-life-android-port), [Github](https://github.com/nekonomicon/ResidualPoint-android/releases)
 
 23. [Spirit of Half-Life 1.2](http://www.moddb.com/mods/spirit-of-half-life)
 
-Android launcher: Play Market, [ModDB](http://www.moddb.com/mods/spirit-of-half-life/downloads/spirit-of-half-life-v12-android-port-v10), [Github](https://github.com/nekonomicon/SOHL-1.2-android/releases)
+Android launcher: [ModDB](http://www.moddb.com/mods/spirit-of-half-life/downloads/spirit-of-half-life-v12-android-port-v10), [Github](https://github.com/nekonomicon/SOHL-1.2-android/releases)
 
 24. [Swiss Cheese Halloween](http://www.moddb.com/mods/half-life-halloween-mod)
 
-Android launcher: Play Market, [ModDB](http://www.moddb.com/mods/half-life-halloween-mod/downloads/swiss-cheese-halloween-2002-android-port), [Github](https://github.com/nekonomicon/SHALL2002-android/releases)
+Android launcher: [Play Market](https://play.google.com/store/apps/details?id=su.xash.xash3d.shall), [ModDB](http://www.moddb.com/mods/half-life-halloween-mod/downloads/swiss-cheese-halloween-2002-android-port), [Github](https://github.com/nekonomicon/SHALL2002-android/releases)
 
 25. [The Gate](http://www.moddb.com/mods/the-gate)
 
@@ -937,11 +937,11 @@ Android launcher: [ModDB](http://www.moddb.com/mods/the-gate/downloads/the-gate-
 
 26. [They Hunger: Trilogy](http://www.moddb.com/mods/they-hunger)
 
-Android launcher: Play Market, [ModDB](http://www.moddb.com/mods/they-hunger/downloads/they-hunger-android-port), [Github](https://github.com/nekonomicon/TheyHunger-android/releases)
+Android launcher: [Play Market](https://play.google.com/store/apps/details?id=in.celest.xash3d.hunger), [ModDB](http://www.moddb.com/mods/they-hunger/downloads/they-hunger-android-port), [Github](https://github.com/nekonomicon/TheyHunger-android/releases)
 
 27. [Times of Troubles](http://www.moddb.com/mods/times-of-troubles)
 
-Android launcher: Play Market, [ModDB](http://www.moddb.com/mods/times-of-troubles/downloads/times-of-troubles-12-crossplatform), [Github](https://github.com/nekonomicon/TimesOfTroubles-android/releases)
+Android launcher: [Play Market](https://play.google.com/store/apps/details?id=in.celest.xash3d.tot), [ModDB](http://www.moddb.com/mods/times-of-troubles/downloads/times-of-troubles-12-crossplatform), [Github](https://github.com/nekonomicon/TimesOfTroubles-android/releases)
 
 28. [XashXT](https://cs-mapping.com.ua/forum/showthread.php?t=38319)
 
@@ -949,8 +949,8 @@ Android launcher: Play Market, [ModDB](http://www.moddb.com/mods/times-of-troubl
 
 29. [Xen-Warrior](http://www.moddb.com/mods/xen-warrior)
 
-Android launcher: Play Market, [ModDB](http://www.moddb.com/mods/xen-warrior/downloads/xen-warrior-android-port), [Github](https://github.com/nekonomicon/XenWarrior-android/releases)
+Android launcher: [Play Market](https://play.google.com/store/apps/details?id=in.celest.xash3d.xenwar), [ModDB](http://www.moddb.com/mods/xen-warrior/downloads/xen-warrior-android-port), [Github](https://github.com/nekonomicon/XenWarrior-android/releases)
 
 30. [Zombie-X](http://www.moddb.com/mods/zombie-x-10-final)
 
-Android launcher: Play Market, [ModDB](http://www.moddb.com/games/xash3d-android/downloads/zombie-x-android-port), [Github](https://github.com/nekonomicon/ZombieX-android/releases)
+Android launcher: [Play Market](https://play.google.com/store/apps/details?id=su.xash.xash3d.zx), [ModDB](http://www.moddb.com/games/xash3d-android/downloads/zombie-x-android-port), [Github](https://github.com/nekonomicon/ZombieX-android/releases)
