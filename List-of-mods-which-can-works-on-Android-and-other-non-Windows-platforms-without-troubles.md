@@ -676,6 +676,8 @@ Mods:
 # List of Spirit of Half-Life-based mods
 Originally this list was written by Qwertyus(Qortez)
 
+Spirit of Half-Life - extended toolkit for HL1 mappers by *Laurie Cheers*.
+ 
 To run mods from this category - first of all place mod folder to folder where is **valve** folder located.
 
 On android install launcher from [here](http://www.moddb.com/mods/spirit-of-half-life/downloads/spirit-of-half-life-v12-android-port-v10) and run it with command-line parameter `-game modfolder`
@@ -840,6 +842,8 @@ Mods:
 23. [Zombies](https://www.runthinkshootlive.com/posts/zombies/)
 
 # List of XashXT-based mods
+XashXT - SoHL-based extended toolkit for Xash3D mappers by *Unkle Mike*.
+
 To run mods from this category - first of all place mod folder to folder where is **valve** folder located.
 
 On **android** install launcher from [here](https://github.com/FWGS/XashXT/releases) and run it with command-line parameter `-game <modfolder>`.
