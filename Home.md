@@ -10,4 +10,4 @@ This is main wiki for Xash3D FWGS version.
 * [[Input interface draft]]
 * [[Mod Porting Guide]]
 * [[Scripting]]
-* [[List of mods which can works on Android and other non-Windows platforms without troubles]]
+* [[List of mods which work on Android and other non-Windows platforms without troubles]]
