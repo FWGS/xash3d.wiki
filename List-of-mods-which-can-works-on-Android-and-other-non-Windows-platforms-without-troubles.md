@@ -688,7 +688,7 @@ On iOS use library suffix **sohl** or **Spirit**
 For Linux and OS X you must download crossbuild from [here](http://www.moddb.com/mods/spirit-of-half-life/downloads/spirit-of-half-life-12-crossplatform) and place **cl_dlls/dlls** folders from archive to your mod folder.
 
 ## Mods which based on vanilla Spirit of Half-Life 1.2 or older(Fully playable with SoHL 1.2 libraries)
-1. [Accidental Assassin](http://www.moddb.com/mods/accidental-assassin)
+1. [Accidental Assassin](http://www.moddb.com/mods/accidental-assassin) (has inner bugs; type **restart** if you stuck on changelevel)
 2. [Big Scientists](http://www.moddb.com/mods/big-scientists)
 3. [Black Silla Assault DEMO v1.2](http://www.moddb.com/mods/black-silla-assault)
 4. [Blbej Den](http://www.moddb.com/mods/blbej-den)
@@ -721,10 +721,10 @@ For Linux and OS X you must download crossbuild from [here](http://www.moddb.com
 6. [ESCAPE (final)](http://www.moddb.com/mods/half-life-escape) by *DMC Interactive*
 7. [ESCAPE 2](http://www.moddb.com/mods/half-life-escape) by *DMC Interactive*
 8. [Force of Evil](http://www.moddb.com/mods/force-of-evil)
-9. [Friendship: Town of half-life.ru mappers v2.0](https://www.runthinkshootlive.com/posts/friendship/)
+9. [Friendship: Town of half-life.ru mappers v2.0](https://www.runthinkshootlive.com/posts/friendship/) (has inner bugs)
 10. [Malevolence v1.4 Open Source Beta](http://www.moddb.com/mods/malevolence)
 11. [Portrait of Freeman v1.1](https://www.runthinkshootlive.com/posts/portrait-of-freeman/)
-12. [Project M.L.P v1.0](http://www.moddb.com/mods/project-mlp)
+12. [Project M.L.P v1.0](http://www.moddb.com/mods/project-mlp) (Remove **halflife.wad** from mod folder)
 13. [Snark Planet Demo](http://www.moddb.com/mods/snark-planet)
 14. [Survive in Catacombs](http://www.moddb.com/mods/survive-in-catacombs)
 15. [Survive in Catacombs 2: Fear (Bloodbath)](http://www.moddb.com/mods/survive-in-catacombs-2)
