@@ -106,7 +106,7 @@ For mappacks - place *.bsp files to **valve/maps** folder, *.wad files to **valv
 76. [Freeman's Return 2](http://jpmaps.wz.cz/epizody.htm)
 77. [Freeman's Revenge](https://www.runthinkshootlive.com/posts/freemans-revenge/)
 78. [Freeman's Tomb( The Crypt )](http://twhl.info/vault.php?map=3787)
-79. [G-Invasion v2.5( G-Man Invasion )](http://www.moddb.com/mods/g-man-invasion) (there is an inner crash bug on final titles: some text lines are too long and cannot be properly displayed)
+79. [G-Invasion v2.5](http://www.moddb.com/mods/g-man-invasion) aka G-Man Invasion (there is an inner crash bug on final titles: some text lines are too long and cannot be properly displayed)
 80. [G-Man House](http://hl.loess.ru/?mod=404)
 81. [GameStar( Episode 4 GameStar )](https://www.runthinkshootlive.com/posts/gamestar/)
 82. [Gateway](http://www.moddb.com/mods/gateway)
@@ -331,7 +331,7 @@ For mappacks - place *.bsp files to **valve/maps** folder, *.wad files to **valv
 14. [Pillars of Pain: A Buddy & Kona Saga( PoP-BaKs )](https://www.runthinkshootlive.com/posts/pillars-of-pain/)
 15. [Star Wars Half-Life](http://twhl.info/vault.php?map=274) (second map running via console using **map swpart2** cmd)
 16. [The Crabulator v0.1.9.6.1](https://www.fileplanet.com/148679/140000/fileinfo/Half-Life---The-Crabulator-v0.1.9.6.1) (Rename mod folder to **TheCrabulator**)
-17. [The Mansion](http://twhl.info/competitions.php?results=14) by Unbreakable
+17. [The Mansion](http://twhl.info/competitions.php?results=14) by *Unbreakable*
 18. [TS_MF](https://www.runthinkshootlive.com/posts/ts_mf/)
 19. [TWHL Cubicles](http://twhl.info/vault.php?map=5499)
 20. [Valve ERC Contest #1 - The martyred pop machine](https://www.runthinkshootlive.com/posts/contest-1-maps/)
@@ -425,7 +425,7 @@ Mods:
 38. [CataXen](http://twhl.info/vault.php?map=3429)
 39. [Cause of Death](http://twhl.info/competitions.php?results=7)
 40. [Challenge](http://www.snarkpit.net/index.php?s=maps&map=3266) (map by *tnkqwe*)
-41. [CHALLENGE aka Can You Live](http://twhl.info/vault.php?map=2229) (map by *killer487554*; remove spaces in the map name before you play)
+41. [CHALLENGE](http://twhl.info/vault.php?map=2229) aka Can You Live (map by *killer487554*; remove spaces in the map name before you play)
 42. [Choices](https://www.runthinkshootlive.com/posts/choices/)
 43. [Chuck - Texas Rangers](http://twhl.info/vault.php?map=4253)
 44. [Coach](https://www.runthinkshootlive.com/posts/coach/)
@@ -688,7 +688,7 @@ On iOS use library suffix **sohl** or **Spirit**
 For Linux and OS X you must download crossbuild from [here](http://www.moddb.com/mods/spirit-of-half-life/downloads/spirit-of-half-life-12-crossplatform) and place **cl_dlls/dlls** folders from archive to your mod folder.
 
 ## Mods which based on vanilla Spirit of Half-Life 1.2 or older(Fully playable with SoHL 1.2 libraries)
-1. [Accidental Assassin](http://www.moddb.com/mods/accidental-assassin) (has inner bugs; type **restart** if you stuck on changelevel)
+1. [Accidental Assassin](http://www.moddb.com/mods/accidental-assassin) (this mod has inner bugs; type **restart** if you stuck on changelevel)
 2. [Big Scientists](http://www.moddb.com/mods/big-scientists)
 3. [Black Silla Assault DEMO v1.2](http://www.moddb.com/mods/black-silla-assault)
 4. [Blbej Den](http://www.moddb.com/mods/blbej-den)
@@ -721,7 +721,7 @@ For Linux and OS X you must download crossbuild from [here](http://www.moddb.com
 6. [ESCAPE (final)](http://www.moddb.com/mods/half-life-escape) by *DMC Interactive*
 7. [ESCAPE 2](http://www.moddb.com/mods/half-life-escape) by *DMC Interactive*
 8. [Force of Evil](http://www.moddb.com/mods/force-of-evil)
-9. [Friendship: Town of half-life.ru mappers v2.0](https://www.runthinkshootlive.com/posts/friendship/) (has inner bugs)
+9. [Friendship: Town of half-life.ru mappers v2.0](https://www.runthinkshootlive.com/posts/friendship/) (this mod has inner bugs)
 10. [Malevolence v1.4 Open Source Beta](http://www.moddb.com/mods/malevolence)
 11. [Portrait of Freeman v1.1](https://www.runthinkshootlive.com/posts/portrait-of-freeman/)
 12. [Project M.L.P v1.0](http://www.moddb.com/mods/project-mlp) (Remove **halflife.wad** from mod folder)
