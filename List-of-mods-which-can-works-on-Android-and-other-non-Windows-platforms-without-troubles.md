@@ -662,11 +662,11 @@ Mods:
 # List of Spirit of Half-Life-based mods
 Originally this list was written by Qwertyus(Qortez)
 
-To run mods from this category - first of all place mod folder to folder where is valve folder located.
+To run mods from this category - first of all place mod folder to folder where is **valve** folder located.
 
-On android install launcher from here: [ModDB](http://www.moddb.com/mods/spirit-of-half-life/downloads/spirit-of-half-life-v12-android-port-v10), [Github](https://github.com/nekonomicon/SOHL-1.2-android/releases)
+On android install launcher from [here](http://www.moddb.com/mods/spirit-of-half-life/downloads/spirit-of-half-life-v12-android-port-v10) and run it with command-line parameter `-game modfolder`
 
-On iOS use library suffix **sohl** or Spirit
+On iOS use library suffix **sohl** or **Spirit**
 
 For Linux and OS X you must download crossbuild from [here](http://www.moddb.com/mods/spirit-of-half-life/downloads/spirit-of-half-life-12-crossplatform) and place **cl_dlls/dlls** folders from archive to your mod folder.
 
@@ -736,6 +736,12 @@ For Linux and OS X you must download crossbuild from [here](http://www.moddb.com
 
 # List of Opposing Force-based mods
 Originally this list was written by Qwertyus(Qortez)
+
+To run mods from this category - first of all place mod folder and **gearbox** folder from *Opposing Force* to folder where is **valve** folder located.
+
+On android install launcher from [here](http://www.moddb.com/games/xash3d-android/downloads/half-life-opposing-force-androidbeta) and run it with command-line parameter `-game modfolder`
+
+For mappacks - place *.bsp files to **gearbox/maps** folder, *.wad files to **gearbox** and type **map `<mapname>`** cmd.
 ## The big singleplayer mods or mappacks
 1. [Aron](https://cs-mapping.com.ua/forum/showthread.php?t=37791)
 2. [A Soldiers Tale](http://www.moddb.com/mods/a-soldiers-tale)
@@ -771,7 +777,7 @@ Originally this list was written by Qwertyus(Qortez)
 ## Unfinished mods
 1. [Black Op Mission](http://www.moddb.com/mods/black-op-mission)
 2. [Mission Impossible](https://www.runthinkshootlive.com/posts/mission-impossible/) (the mod is not fully finished and changelevel to the last map doesn't work)
-3. [Poisonheadcrab Nightmare Mappack](http://www.moddb.com/mods/poisonheadcrab-nightmare-mappack-for-half-life)Demo+Update (there are some bugs, but they are inner bugs of the mod)
+3. [Poisonheadcrab Nightmare Mappack](http://www.moddb.com/mods/poisonheadcrab-nightmare-mappack-for-half-life) Demo + Update (there are some bugs, but they are inner bugs of the mod)
 4. [Return to Black Mesa](http://www.hl-rtbm.wbs.cz/) (link dead!)
 5. [The Bounty Hunter](http://www.moddb.com/mods/half-life-the-bounty-hunter)
 6. [Xen Assault](http://www.moddb.com/mods/xen-assault) (there are inner bugs, which interfere with level change in introductury maps **p1vs1** and **xenmp**; you can just skip them and begin to play directly from the map **p1v1**)
@@ -820,6 +826,10 @@ Mods:
 23. [Zombies](https://www.runthinkshootlive.com/posts/zombies/)
 
 # List of XashXT-based mods
+To run mods from this category - first of all place mod folder to folder where is **valve** folder located.
+
+On **android** install launcher from [here](https://github.com/FWGS/XashXT/releases) and run it with command-line parameter `-game <modfolder>`.
+
 1. [Meanwile in Russia demo(MIR)](http://www.moddb.com/games/mir)
 2. Monorail Quest
 
