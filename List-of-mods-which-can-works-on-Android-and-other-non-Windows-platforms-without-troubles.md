@@ -680,7 +680,7 @@ Spirit of Half-Life - extended toolkit for HL1 mappers by *Laurie Cheers*.
  
 To run mods from this category - first of all place mod folder to folder where is **valve** folder located.
 
-On android install launcher from [here](http://www.moddb.com/mods/spirit-of-half-life/downloads/spirit-of-half-life-v12-android-port-v10) and run it with command-line parameter `-game modfolder`
+On android install launcher from [here](http://www.moddb.com/mods/spirit-of-half-life/downloads/spirit-of-half-life-v12-android-port-v10) and run it with command-line parameter `-game <modfolder>`
 
 On iOS use library suffix **sohl** or **Spirit**
 
@@ -876,7 +876,7 @@ NOTE: Many mods from this list was ported only on android, but you can use sourc
 
 Android launcher: [Play Market](https://play.google.com/store/apps/details?id=su.xash.xash3d.ag), [ModDB](http://www.moddb.com/mods/adrenaline-gamer/downloads/adrenaline-gamer-66-android-port), [Github](https://github.com/nekonomicon/AdrenalineGamer-android/releases)
 
-On Linux you can use OpenAG client by YalTeR
+On Linux you can use OpenAG client by YaLTeR
 
 Source code:
 
@@ -976,7 +976,7 @@ Source code:
 
 nekonomicon's branch: https://github.com/nekonomicon/hlsdk-xash3d/tree/bshift
 
-11. Half-Life: Gravgun (unfinished) by mittorn, a1batross and Solexid
+11. Half-Life: Gravgun (unfinished) by *mittorn*, *a1batross* and *Solexid*
 
 *Support temporary abandoned*
 
