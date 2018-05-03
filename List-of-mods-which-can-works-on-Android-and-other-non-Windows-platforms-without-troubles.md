@@ -870,7 +870,7 @@ On **Linux** and **OS X** needed special build for this OSes.
 
 Package for **FreeBSD** already has libraries for some mods from this list.
 
-NOTE: Many mods from this list was ported only on android, but you can use source code to build this mods manually for your platform.
+NOTE: Many mods from this list was ported only on android, but you can use source code to build mod libraries manually for your platform.
 
 1. [Adrenaline Gamer](http://www.moddb.com/mods/adrenaline-gamer)
 
