@@ -851,6 +851,7 @@ nekonomicon's branch: https://github.com/nekonomicon/hlsdk-xash3d/tree/aghl
 
 Android launcher: [Play Market](https://play.google.com/store/apps/details?id=su.xash.xash3d.aomdc), [ModDB](http://www.moddb.com/mods/afraid-of-monsters-dc-remod/downloads/afraid-of-monsters-directors-cut-android-port), [Github](https://github.com/nekonomicon/AoMDC-android/releases)
 
+For Linux and OS X you can download crossbuild from [here](http://www.moddb.com/mods/afraid-of-monsters-dc-remod/downloads/afraid-of-monsters-directors-cut-crossplatform)
 Source code:
 
 nekonomicon's branch: https://github.com/nekonomicon/hlsdk-xash3d/commits/aomdc
@@ -858,6 +859,8 @@ nekonomicon's branch: https://github.com/nekonomicon/hlsdk-xash3d/commits/aomdc
 3. [Black OPS](http://www.moddb.com/mods/black-ops)
 
 Android launcher: [Play Market](https://play.google.com/store/apps/details?id=in.celest.xash3d.blackops), [ModDB](http://www.moddb.com/games/xash3d-android/downloads/black-ops-android-port), [Github](https://github.com/nekonomicon/BlackOps-android/releases)
+
+For Linux and OS X you can download crossbuild from [here](http://www.moddb.com/games/half-life/downloads/black-ops-crossplatform)
 
 Source code:
 
@@ -869,6 +872,8 @@ Android launcher: [Play Market](https://play.google.com/store/apps/details?id=in
 
 library suffix for iOS: **bubblemod**
 
+This mod already has version for linux
+
 Source code:
 
 You can find original source code into archive from **downloads** section on **bubblemod.org**
@@ -879,6 +884,8 @@ nekonomicon's branch: https://github.com/nekonomicon/hlsdk-xash3d/commits/bubble
 
 Android launcher: [Play Market](https://play.google.com/store/apps/details?id=su.xash.xash3d.cad), [ModDB](http://www.moddb.com/mods/cleaners-adventures/downloads/cleaners-adventures-android-port), [Github](https://github.com/nekonomicon/CleanersAdventures-android/releases)
 
+For Linux and OS X you can download crossbuild from [here](http://www.moddb.com/mods/cleaners-adventures/downloads/cleaners-adventures-crossplatform)
+
 Source code:
 
 nekonomicon's branch: https://github.com/nekonomicon/hlsdk-xash3d/commits/CAd
@@ -886,6 +893,8 @@ nekonomicon's branch: https://github.com/nekonomicon/hlsdk-xash3d/commits/CAd
 6. [Counter Strike 1.6](https://store.steampowered.com/app/10/CounterStrike/)
 
 Android launcher: [Play Market](https://play.google.com/store/apps/details?id=in.celest.xash3d.cs16client)
+
+*Not working on pc*
 
 Source code:
 
@@ -939,6 +948,8 @@ Android launcher: [ModDB](http://www.moddb.com/games/xash3d-android/downloads/ha
 
 Android launcher: [Play Market](https://play.google.com/store/apps/details?id=in.celest.xash3d.visitors), [ModDB](http://www.moddb.com/mods/half-life-visitors/downloads/half-life-visitors-android-port), [Github](https://github.com/nekonomicon/HalfLife_Visitors-android/releases)
 
+For Linux and OS X you can download crossbuild from [here](http://www.moddb.com/mods/half-life-visitors/downloads/half-life-visitors-crossplatformwonsteam)
+
 Source code:
 
 nekonomicon's branch: https://github.com/nekonomicon/hlsdk-xash3d/tree/visitors
@@ -973,6 +984,8 @@ Source code: https://github.com/FWGS/paranoia_toolkit
 
 Android launcher: [Play Market](https://play.google.com/store/apps/details?id=in.celest.xash3d.poke646), [ModDB](http://www.moddb.com/mods/poke646/downloads/poke646-android-port), [Github](https://github.com/nekonomicon/Poke646-android/releases)
 
+For Linux you can download special build from [here](http://www.moddb.com/mods/poke646-anniversary-edition/downloads/poke646-port-for-linux-xash3d)
+
 Source code:
 
 nekonomicon's branch: https://github.com/nekonomicon/hlsdk-xash3d/tree/poke646
@@ -980,6 +993,8 @@ nekonomicon's branch: https://github.com/nekonomicon/hlsdk-xash3d/tree/poke646
 18. [Poke646: Vendetta](http://poke646.com/)
 
 Android launcher: [Play Market](https://play.google.com/store/apps/details?id=in.celest.xash3d.vendetta), [ModDB](http://www.moddb.com/mods/poke646-vendetta/downloads/poke646-vendetta-android-port), [Github](https://github.com/nekonomicon/Poke646_Vendetta-android/releases)
+
+For Linux you can download special build from [here](http://www.moddb.com/mods/poke646-anniversary-edition/downloads/poke646-vendetta-for-linux-xash3d-only)
 
 Source code:
 
@@ -997,6 +1012,8 @@ Source code: https://github.com/FWGS/QuakeRemakeDevkit
 
 Android launcher: [ModDB](http://www.moddb.com/mods/rebellion1/downloads/rebellion-10-android-port), [Github](https://github.com/nekonomicon/Rebellion-android/releases)
 
+For Linux and OS X you can download crossbuild from [here](http://www.moddb.com/mods/rebellion1/downloads/rebellion-10-crossplatform)
+
 Source code:
 
 nekonomicon's branch: https://github.com/nekonomicon/hlsdk-xash3d/tree/rebellion
@@ -1007,6 +1024,8 @@ Android launcher: [Play Market](https://play.google.com/store/apps/details?id=su
 
 library suffix for iOS: **rp**
 
+For Linux and OS X you can download crossbuild from [here](http://www.moddb.com/mods/hl-residual-life/downloads/residual-life-15-crossplatform)
+
 Source code:
 
 nekonomicon's branch: https://github.com/nekonomicon/hlsdk-xash3d/tree/residual_point
@@ -1016,6 +1035,8 @@ nekonomicon's branch: https://github.com/nekonomicon/hlsdk-xash3d/tree/residual_
 Android launcher: [Play Market](https://play.google.com/store/apps/details?id=su.xash.xash3d.rpoint), [ModDB](http://www.moddb.com/mods/hl-residual-life/downloads/residual-pointresidual-life-android-port), [Github](https://github.com/nekonomicon/ResidualPoint-android/releases)
 
 library suffix for iOS: **rp**
+
+For Linux and OS X you can download crossbuild from [here](http://www.moddb.com/mods/hl-residual-point/downloads/half-life-residual-point-crossplatform)
 
 Source code:
 
