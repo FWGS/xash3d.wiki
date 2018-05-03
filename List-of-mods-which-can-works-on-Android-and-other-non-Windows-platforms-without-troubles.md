@@ -9,9 +9,9 @@
 # List of Half-Life-based mods
 Originally this list was written by Qwertyus(Qortez)
 
-To run mods from this category - place mod folder to folder where is **valve** folder located and launch xash3d fwgs with command-line parameter -game '<modfolder>'.
+To run mods from this category - place mod folder to folder where is **valve** folder located and launch xash3d fwgs with command-line parameter -game `<modfolder>`.
 
-For mappacks - place *.bsp files to **valve/maps** folder, *.wad files to **valve** and type **map '<mapname>'** cmd.
+For mappacks - place *.bsp files to **valve/maps** folder, *.wad files to **valve** and type **map `<mapname>`** cmd.
 ## The big singleplayer mods and mappacks
 1. [101 grunts](https://www.runthinkshootlive.com/posts/101-grunts/)
 2. [1986(Black Mesa Circa 1979,1986)](https://www.fileplanet.com/110726/110000/fileinfo/Black-Mesa-Circa-1979,-1986)
@@ -827,7 +827,7 @@ For mods from this category - first of all place mod folder to folder where is *
 
 On **android** needed install separate launcher with custom game libraries
 
-On **iOS** needed run the game from Xash3D FWGS app with command-line parameter -game <modfolder> and special library suffix(if it needed).
+On **iOS** needed run the game from Xash3D FWGS app with command-line parameter -game `<modfolder>` and special library suffix(if it needed).
 
 On Linux and OS X needed special build for this OSes.
 
@@ -852,6 +852,7 @@ nekonomicon's branch: https://github.com/nekonomicon/hlsdk-xash3d/tree/aghl
 Android launcher: [Play Market](https://play.google.com/store/apps/details?id=su.xash.xash3d.aomdc), [ModDB](http://www.moddb.com/mods/afraid-of-monsters-dc-remod/downloads/afraid-of-monsters-directors-cut-android-port), [Github](https://github.com/nekonomicon/AoMDC-android/releases)
 
 For Linux and OS X you can download crossbuild from [here](http://www.moddb.com/mods/afraid-of-monsters-dc-remod/downloads/afraid-of-monsters-directors-cut-crossplatform)
+
 Source code:
 
 nekonomicon's branch: https://github.com/nekonomicon/hlsdk-xash3d/commits/aomdc
