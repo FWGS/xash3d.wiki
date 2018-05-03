@@ -894,7 +894,7 @@ nekonomicon's branch: https://github.com/nekonomicon/hlsdk-xash3d/commits/CAd
 
 Android launcher: [Play Market](https://play.google.com/store/apps/details?id=in.celest.xash3d.cs16client)
 
-*Not working on pc*
+*On PC you can run only server.*
 
 Source code:
 
@@ -923,6 +923,8 @@ nekonomicon's branch: https://github.com/nekonomicon/hlsdk-xash3d/tree/dmc
 9. [Escape from the Darkness](http://www.moddb.com/mods/escape-from-the-darkness)
 
 Android launcher: [Play Market](https://play.google.com/store/apps/details?id=in.celest.xash3d.eftd), [ModDB](http://www.moddb.com/mods/escape-from-the-darkness/downloads/escape-from-the-darkness-android-port), [Github](https://github.com/nekonomicon/EscapeFromTheDarkness-android/releases)
+
+For Linux and OS X you can download crossbuild from [here](http://www.moddb.com/mods/escape-from-the-darkness/downloads/escape-from-the-darkness-10-crossplatform)
 
 Source code:
 
@@ -1078,6 +1080,8 @@ Android launcher: [Play Market](https://play.google.com/store/apps/details?id=in
 
 library suffix for iOS: **hunger** / **Hunger**
 
+For Linux and OS X you can download crossbuild from [here](http://www.moddb.com/mods/they-hunger/downloads/they-hunger-trilogy-crossplatform)
+
 Source code:
 
 nekonomicon's branch: https://github.com/nekonomicon/hlsdk-xash3d/tree/theyhunger
@@ -1085,6 +1089,8 @@ nekonomicon's branch: https://github.com/nekonomicon/hlsdk-xash3d/tree/theyhunge
 27. [Times of Troubles](http://www.moddb.com/mods/times-of-troubles)
 
 Android launcher: [Play Market](https://play.google.com/store/apps/details?id=in.celest.xash3d.tot), [ModDB](http://www.moddb.com/mods/times-of-troubles/downloads/times-of-troubles-12-crossplatform), [Github](https://github.com/nekonomicon/TimesOfTroubles-android/releases)
+
+For Linux and OS X you can download crossbuild from [here](http://www.moddb.com/mods/times-of-troubles/downloads/times-of-troubles-12-crossplatform)
 
 Source code:
 
