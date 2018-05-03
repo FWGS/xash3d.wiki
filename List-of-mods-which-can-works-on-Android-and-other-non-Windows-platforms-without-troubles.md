@@ -18,7 +18,7 @@
         - [Singleplayer mods with one map or single maps](#singleplayer-mods-with-one-map-or-single-maps-1)
    - [List of XashXT-based mods](#list-of-xashxt-based-mods)
    - [List of maps for They Hunger](#list-of-maps-for-they-hunger)
-   - [List of mods with custom gamedll](#list-of-mods-with-custom-gamedll)
+   - [List of games and mods with custom gamedll](#list-of-games-and-mods-with-custom-gamedll)
 
 # List of Half-Life-based mods
 Originally this list was written by Qwertyus(Qortez)
