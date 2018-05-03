@@ -1,4 +1,4 @@
-- [List of mods which can works on Android and other non-Windows platforms without troubles](#list-of-mods-which-can-works-on-android-and-other-non-windows-platforms-without-troubles)
+- [List of mods which work on Android and other non-Windows platforms without troubles](#list-of-mods-which-work-on-android-and-other-non-windows-platforms-without-troubles)
    - [List of Half-life-based mods](#list-of-half-life-based-mods)
         - [The big singleplayer mods and mappacks](#the-big-singleplayer-mods-and-mappacks)
         - [Unfinished singleplayer mods and mappacks](#unfinished-singleplayer-mods-and-mappacks)
@@ -19,7 +19,7 @@
    - [List of XashXT-based mods](#list-of-xashxt-based-mods)
    - [List of maps for They Hunger](#list-of-maps-for-they-hunger)
    - [List of games and mods with custom gamedll](#list-of-games-and-mods-with-custom-gamedll)
-   - [List of mods for Counter Strike](#list-of-mods-for-counter-strike)
+   - [List of mods for Counter Strike(Android only)](#list-of-mods-for-counter-strike)
 
 # List of Half-Life-based mods
 Originally this list was written by *Qwertyus*(*Qortez*)
