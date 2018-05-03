@@ -1050,6 +1050,8 @@ Android launcher: [ModDB](http://www.moddb.com/mods/spirit-of-half-life/download
 
 library suffix for iOS: **sohl** / **Spirit**
 
+For Linux and OS X you can download crossbuild from [here](http://www.moddb.com/mods/spirit-of-half-life/downloads/spirit-of-half-life-12-crossplatform)
+
 Source code:
 
 nekonomicon's branch: https://github.com/nekonomicon/hlsdk-xash3d/tree/sohl1.2
