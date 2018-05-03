@@ -21,7 +21,7 @@
    - [List of games and mods with custom gamedll](#list-of-games-and-mods-with-custom-gamedll)
 
 # List of Half-Life-based mods
-Originally this list was written by Qwertyus(Qortez)
+Originally this list was written by *Qwertyus*(*Qortez*)
 
 To run mods from this category - place mod folder to folder where is **valve** folder located and launch xash3d fwgs with command-line parameter `-game <modfolder>`.
 
@@ -99,7 +99,7 @@ For mappacks - place *.bsp files to **valve/maps** folder, *.wad files to **valv
 70. [Fate Reversal v1.1](http://www.moddb.com/mods/fate-reversal)
 71. [Fathom 2.4](http://twhl.info/vault.php?map=4759)
 72. [Freeman](https://www.runthinkshootlive.com/posts/freeman/)
-73. [Freeman's Escape (2 maps by JiggZ)](http://www.moddb.com/mods/freeman-escape-french)
+73. [Freeman's Escape](http://www.moddb.com/mods/freeman-escape-french) (2 maps by *JiggZ*)
 74. [Freeman's Fight](https://www.runthinkshootlive.com/posts/freemans-fight/)
 75. [Freeman's Return](http://jpmaps.wz.cz/epizody.htm)
 76. [Freeman's Return 2](http://jpmaps.wz.cz/epizody.htm)
@@ -114,7 +114,7 @@ For mappacks - place *.bsp files to **valve/maps** folder, *.wad files to **valv
 85. [Gman Island Part 1](https://www.runthinkshootlive.com/posts/gman-island-part-1/)
 86. [Gman Island Part 2](https://www.runthinkshootlive.com/posts/gman-island-part-2/)
 87. [Graber v1.1](http://www.moddb.com/mods/graber-half-life-mod)
-88. [Ground Zero by Derek 'Hellfire' McBurney](http://www.moddb.com/mods/half-life-ground-zero)
+88. [Ground Zero](http://www.moddb.com/mods/half-life-ground-zero) by *Derek 'Hellfire' McBurney*
 89. [Gut Reaction](http://www.moddb.com/mods/gut-reaction)
 90. [Half-Life: Dreamcast v1.1](http://www.moddb.com/mods/half-life-dreamcast)
 91. [Half-Life: OPS](http://www.dcfan.net.ru/forum/f109/half-life-ops-3791/) (link dead!)
@@ -393,7 +393,7 @@ Mods:
 7. [Accidental Life Demo](https://www.runthinkshootlive.com/posts/accidental-life/)
 8. [Aftermath](https://www.fileplanet.com/112021/110000/fileinfo/Aftermath)
 9. [Ali Meyer](https://gamebanana.com/maps/178855)
-10. [Alien](http://hl.loess.ru/?mods=&search=alien) (map by Nicolas Gadenne)
+10. [Alien](http://hl.loess.ru/?mods=&search=alien) (map by *Nicolas Gadenne*)
 11. [Alien Blast](https://www.fileplanet.com/136194/130000/fileinfo/Alien-Blast)
 12. [Alien Survival](http://www.moddb.com/games/half-life/addons/alien-survival-map)
 13. [American Training Facility](https://gamebanana.com/maps/146598)
@@ -542,7 +542,7 @@ Mods:
 156. [Operation Rainbow](http://twhl.info/vault.php?map=3068)
 157. [Operation Randomosity](http://www.moddb.com/games/half-life/addons/operation-randomosity)
 158. [Orb](http://twhl.info/competitions.php?results=20)
-159. [Osprey Chopper Competition](http://twhl.info/competitions.php?results=1) (map by Andy)
+159. [Osprey Chopper Competition](http://twhl.info/competitions.php?results=1) (map by *Andy*)
 160. [Otage Beta v0.05](http://hl.loess.ru/?mods=&search=Otage)
 161. [Outpost](https://www.fileplanet.com/81860/80000/fileinfo/Outpost)
 162. [Oxidum](https://gamebanana.com/maps/162722) (the map is unfinished and after a dead-end there is another interesting place that you can reach only by using of **noclip**)
@@ -562,7 +562,7 @@ Mods:
 176. [Rogat](https://www.runthinkshootlive.com/posts/rogat/)
 177. [Rooms](http://twhl.info/vault.php?map=24) (map by *ghost2*)
 178. [Ruled by Insanity](http://twhl.info/vault.php?map=3580)
-179. [Rube Goldberg( Entity Challenge 2, map by *Captain Terror*)](http://twhl.info/vault.php?map=5014)
+179. [Rube Goldberg](http://twhl.info/vault.php?map=5014) aka Entity Challenge 2(map by *Captain Terror*)
 180. [Rube Goldberg Machine](http://twhl.info/vault.php?map=5006) (map by *TJB*)
 181. [Rum](https://www.runthinkshootlive.com/posts/rum/)
 182. [Rumble](http://hl.loess.ru/?mods=&search=Rumble)
@@ -570,7 +570,7 @@ Mods:
 184. [Runaway](http://hl.loess.ru/?mods=&search=Runaway)
 185. [Runder](https://www.runthinkshootlive.com/posts/runder/)
 186. [s_3_LumbdaCore](http://hlfx.ru/forum/showthread.php?threadid=2433) (map for *Fast Level Design* competition by *Sania3*)
-187. [Saving Santa( Secret Santa 2011 for *Rimrook* by *Urby* )](http://twhl.info/vault.php?map=5726)
+187. [Saving Santa](http://twhl.info/vault.php?map=5726) ( Secret Santa 2011 for *Rimrook* by *Urby* )
 188. [sand_01](http://twhl.info/vault.php?map=3166)
 189. [SciMaker 1.1 (With Kill Func)](http://twhl.info/vault.php?map=1845)
 190. [Scientist Killing](http://twhl.info/vault.php?map=1969)
@@ -674,7 +674,7 @@ Mods:
 288. [Zone: Map 3 (Part 2)](http://www.moddb.com/mods/zone/downloads/zone-map-3)
 
 # List of Spirit of Half-Life-based mods
-Originally this list was written by Qwertyus(Qortez)
+Originally this list was written by *Qwertyus*(*Qortez*)
 
 Spirit of Half-Life - extended toolkit for HL1 mappers by *Laurie Cheers*.
  
@@ -755,9 +755,9 @@ Originally this list was written by Qwertyus(Qortez)
 
 To run mods from this category - first of all place mod folder and **gearbox** folder from *Opposing Force* to folder where is **valve** folder located.
 
-On android install launcher from [here](http://www.moddb.com/games/xash3d-android/downloads/half-life-opposing-force-androidbeta) and run it with command-line parameter `-game modfolder`
+On android install launcher from [here](http://www.moddb.com/games/xash3d-android/downloads/half-life-opposing-force-androidbeta) and run it with command-line parameter `-game <modfolder>`
 
-For mappacks - place *.bsp files to **gearbox/maps** folder, *.wad files to **gearbox** and type **map `<mapname>`** cmd.
+For mappacks - place *.bsp files to **gearbox/maps** folder, *.wad files to **gearbox** and type **`map <mapname>`** cmd.
 ## The big singleplayer mods or mappacks
 1. [Aron](https://cs-mapping.com.ua/forum/showthread.php?t=37791)
 2. [A Soldiers Tale](http://www.moddb.com/mods/a-soldiers-tale)
@@ -864,7 +864,7 @@ For mods from this category - first of all place mod folder to folder where is *
 
 On **android** needed install separate launcher with custom game libraries
 
-On **iOS** needed run the game from Xash3D FWGS app with command-line parameter -game `<modfolder>` and special library suffix(if it needed).
+On **iOS** needed run the game from Xash3D FWGS app with command-line parameter `-game <modfolder>` and special library suffix(if it needed).
 
 On Linux and OS X needed special build for this OSes.
 
