@@ -661,6 +661,15 @@ Mods:
 
 # List of Spirit of Half-Life-based mods
 Originally this list was written by Qwertyus(Qortez)
+
+To run mods from this category - first of all place mod folder to folder where is valve folder located.
+
+On android install launcher from here: [ModDB](http://www.moddb.com/mods/spirit-of-half-life/downloads/spirit-of-half-life-v12-android-port-v10), [Github](https://github.com/nekonomicon/SOHL-1.2-android/releases)
+
+On iOS use library suffix **sohl** or Spirit
+
+For Linux and OS X you must download crossbuild from [here](http://www.moddb.com/mods/spirit-of-half-life/downloads/spirit-of-half-life-12-crossplatform) and place **cl_dlls/dlls** folders from archive to your mod folder.
+
 ## Mods which based on vanilla Spirit of Half-Life 1.2 or older(Fully playable with SoHL 1.2 libraries)
 1. [Accidental Assassin](http://www.moddb.com/mods/accidental-assassin)
 2. [Big Scientists](http://www.moddb.com/mods/big-scientists)
