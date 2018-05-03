@@ -6,7 +6,7 @@
         - [Singleplayer mods or mappacks with a little incompatibilities](#singleplayer-mods-or-mappacks-with-a-little-incompatibilities)
         - [Singleplayer mods which has custom gamedll with minor changes and fully playable with vanilla Half-Life libraries](#singleplayer-mods-which-has-custom-gamedll-with-minor-changes-and-fully-playable-with-vanilla-half-life-libraries)
         - [Singleplayer mods with one map or single maps](#singleplayer-mods-with-one-map-or-single-maps)
-   - [List of Spirit of Half-Life-based mods](#list-of-spirit-of-half-life-based-mods)
+   - [List of mods which based on Spirit of Half-Life](#list-of-mods-which-based-on-spirit-of-half-life)
         - [Mods which based on vanilla Spirit of Half-Life 1.2 or older](#mods-which-based-on-vanilla-spirit-of-half-life-12-or-olderfully-playable-with-sohl-12-libraries)
         - [Mods which based on modified Spirit of Half-Life 1.2 or older](#mods-which-based-on-modified-spirit-of-half-life-12-or-olderpartially-playable-with-sohl-12-libraries-or-not-playable-at-all)
         - [Mods which based on Spirit of Half-Life 1.4/1.5/1.8](#mods-which-based-on-spirit-of-half-life-141518fully-playable-with-sohl-18-libraries-partially-playable-with-sohl-12-libraries-or-not-playable-at-all)
@@ -674,7 +674,7 @@ Mods:
 287. [Zone: Map 2 (Part 1)](http://www.moddb.com/mods/zone/downloads/zone-part-1)
 288. [Zone: Map 3 (Part 2)](http://www.moddb.com/mods/zone/downloads/zone-map-3)
 
-# List of Spirit of Half-Life-based mods
+# List of mods which based on Spirit of Half-Life
 Originally this list was written by *Qwertyus*(*Qortez*)
 
 Spirit of Half-Life - extended toolkit for HL1 mappers by *Laurie Cheers*.
