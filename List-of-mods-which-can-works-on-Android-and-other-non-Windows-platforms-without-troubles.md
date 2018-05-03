@@ -19,6 +19,7 @@
    - [List of XashXT-based mods](#list-of-xashxt-based-mods)
    - [List of maps for They Hunger](#list-of-maps-for-they-hunger)
    - [List of games and mods with custom gamedll](#list-of-games-and-mods-with-custom-gamedll)
+   - [List of mods for Counter Strike](#list-of-mods-for-counter-strike)
 
 # List of Half-Life-based mods
 Originally this list was written by *Qwertyus*(*Qortez*)
@@ -888,7 +889,7 @@ Original source code: https://github.com/martinwebrant/agmod
 
 Android launcher: [Play Market](https://play.google.com/store/apps/details?id=su.xash.xash3d.aomdc), [ModDB](http://www.moddb.com/mods/afraid-of-monsters-dc-remod/downloads/afraid-of-monsters-directors-cut-android-port), [Github](https://github.com/nekonomicon/AoMDC-android/releases)
 
-For Linux and OS X you can download crossbuild from [here](http://www.moddb.com/mods/afraid-of-monsters-dc-remod/downloads/afraid-of-monsters-directors-cut-crossplatform)
+For **Linux** and **OS X** you can download crossbuild from [here](http://www.moddb.com/mods/afraid-of-monsters-dc-remod/downloads/afraid-of-monsters-directors-cut-crossplatform)
 
 Source code:
 
@@ -898,7 +899,7 @@ Source code:
 
 Android launcher: [Play Market](https://play.google.com/store/apps/details?id=in.celest.xash3d.blackops), [ModDB](http://www.moddb.com/games/xash3d-android/downloads/black-ops-android-port), [Github](https://github.com/nekonomicon/BlackOps-android/releases)
 
-For Linux and OS X you can download crossbuild from [here](http://www.moddb.com/games/half-life/downloads/black-ops-crossplatform)
+For **Linux** and **OS X** you can download crossbuild from [here](http://www.moddb.com/games/half-life/downloads/black-ops-crossplatform)
 
 Source code:
 
@@ -1173,3 +1174,10 @@ library suffix for **iOS**: **Zombie-X-DLE**
 Source code:
 
 *nekonomicon's* branch: https://github.com/nekonomicon/SoHL-1.2/tree/zombie-x
+
+# List of mods for Counter Strike
+For mods from this category - place **cstrike** folder to folder where is **valve** folder located and install [CS16Client](https://play.google.com/store/apps/details?id=in.celest.xash3d.cs16client) launcher.
+
+1. [Counter Strike 1.6: Deathmatch](http://www.moddb.com/games/xash3d-android/downloads/cs16dm) by *Hings*
+2. [DeathFortress](https://vk.com/cs_xash3d?w=wall-107446582_62350%2Fall) by *Hings*
+3. [XashFortress](https://vk.com/cs_xash3d?w=wall-107446582_57507%2Fall) by *Solexid*
