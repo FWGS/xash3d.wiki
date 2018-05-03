@@ -943,9 +943,21 @@ nekonomicon's branch: https://github.com/nekonomicon/hlsdk-xash3d/tree/bshift
 
 *Support temporary abandoned*
 
+Old launcher for android [here](https://github.com/FWGS/hlsdk-xash3d/releases)
+
+New launcher(leaked by lostgamer) for android [here](https://vk.com/xashdroid?w=wall-69384313_41512%2Fall) (Rename gravgun.apkk to gravgun.apk)
+
 12. [Half-Life: Opposing Force](https://www.yandex.ru/search/?text=steam%20opposing%20force&lr=54)
 
 Android launcher: [ModDB](http://www.moddb.com/games/xash3d-android/downloads/half-life-opposing-force-androidbeta), [VK](https://vk.com/androidopfor)
+
+Source code:
+
+Hings's branch: https://github.com/H-I-N-G/hlsdk-xash3d
+
+lostgamer's branch: https://github.com/LostGamerHL/hlsdk-xash3d/tree/opfor
+
+nekonomicon's branch: https://github.com/nekonomicon/hlsdk-xash3d/tree/opfor
 
 13. [Half-Life: Visitors](http://www.moddb.com/mods/half-life-visitors)
 
