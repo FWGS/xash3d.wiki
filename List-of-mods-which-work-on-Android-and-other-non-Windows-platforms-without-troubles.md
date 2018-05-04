@@ -33,7 +33,7 @@ For mappacks - place *.bsp files to **valve/maps** folder, *.wad files to **valv
 3. [A dream](https://gamebanana.com/maps/162091) aka [Map a Dream](http://twhl.info/vault.php?map=5529) by *Skals* (set **fps_max** to **60** to prevent a possible sticking of the box in the elevator at the map **comp28m2**)
 4. [Adam](http://www.moddb.com/mods/adam)
 5. [Affliction](http://www.moddb.com/mods/affliction)
-6. [Afraid of Monsters](http://www.moddb.com/mods/afraid-of-monsters)
+6. [Afraid of Monsters](http://www.moddb.com/mods/afraid-of-monsters) (Windows version uses WON HL 1.1.0.7 libraries which has a bug with gibs)
 7. [Agamemnon Icarus Glass](http://twhl.info/vault.php?map=1978)
 8. [Aggregate Pain](https://www.runthinkshootlive.com/posts/aggregate-pain/)
 9. [Alternative Way: Part 1](https://www.runthinkshootlive.com/posts/alternative-way-part-1/)
@@ -43,7 +43,7 @@ For mappacks - place *.bsp files to **valve/maps** folder, *.wad files to **valv
 13. [Back to Xen 2](https://www.runthinkshootlive.com/posts/back-to-xen-2/)
 14. [Be Careful!](https://www.fileplanet.com/110304/110000/fileinfo/Be-Careful!)
 15. [Beginnings](https://www.runthinkshootlive.com/posts/beginnings/)
-16. [Betrayal](http://www.moddb.com/mods/betrayal) (the mod has inner bugs; set **gl_allow_mirrors** to **0** to prevent drops of game's perfomance in some areas)
+16. [Betrayal](http://www.moddb.com/mods/betrayal) (this mod has inner bugs; set **gl_allow_mirrors** to **0** to prevent drops of game's perfomance in some areas)
 17. [Between Two Worlds](https://www.runthinkshootlive.com/posts/between-two-worlds/)
 18. [Black Mesa Energy Testing Chamber](http://twhl.info/competitions.php?results=17)
 19. [Black Mesa Sideline](http://www.isolated-design.de/half-life-mods/black-mesa-sideline/) (set **gl_allow_mirrors** to **0** to prevent drops of game's perfomance in some areas)
@@ -370,13 +370,13 @@ Mods:
 16. [Threatening Skies](http://twhl.info/vault.php?map=3372) *Pre-Demo* (aka *Half-Life 1.5*; you can get stuck in a roof of a train on level change between maps **game010c** and **game010d**; use **noclip** or **restart** command to fix this)
 
 ## Singleplayer mods which has custom gamedll with minor changes and fully playable with vanilla Half-Life libraries
-1. [Big Lolly](http://www.moddb.com/mods/big-lolly)
+1. [Big Lolly](http://www.moddb.com/mods/big-lolly) (Windows version has pink HUD)
 2. [Citizen Arms Demo 2](http://www.moddb.com/mods/citizen-arms) (there are few inner bugs in the mod, but it still playable)
 3. [DALEK unbidden](http://www.moddb.com/mods/dalek-unbidden) 
 4. [Fight for Life](http://www.moddb.com/mods/fight-for-life)
 5. [Half-Life Baby v1.4](http://www.moddb.com/games/half-life/addons/half-life-baby) (it's an unfinished but playable mod; after installing of the mod open **liblist.gam** or **gameinfo.txt** file in the mod's folder and correct the line **gamedll "..\hlbaby\dlls\hl.dll"** for **gamedll "dlls\hl.dll"**, otherwise you'll not be able to start a game)
-6. [Half-Secret](http://www.moddb.com/mods/half-secret)
-7. [Induction](http://www.moddb.com/mods/half-life-induction)
+6. [Half-Secret](http://www.moddb.com/mods/half-secret) (this mod has custom **weapon_snark** code)
+7. [Induction](http://www.moddb.com/mods/half-life-induction) (this mod has new item - **item_flashlight**)
 8. [Lost in Black Mesa(first version without HLFX)](http://half-life.ru/forum/showthread.php?threadid=13959)
 9. [Soldier](http://www.moddb.com/mods/half-life-soldier)
 10. [Solo Operations](http://www.moddb.com/mods/solo-operations)
@@ -984,6 +984,8 @@ Source code:
 Old launcher for android [here](https://github.com/FWGS/hlsdk-xash3d/releases)
 
 New launcher(leaked by *lostgamer*) for android [here](https://vk.com/xashdroid?w=wall-69384313_41512%2Fall) (Rename **gravgun.apkk** to **gravgun.apk**)
+
+Source code: https://github.com/FWGS/hlsdk-xash3d/tree/gravgun
 
 12. [Half-Life: Opposing Force](https://www.yandex.ru/search/?text=steam%20opposing%20force&lr=54)
 
