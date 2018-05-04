@@ -1107,6 +1107,8 @@ For **Linux** and **OS X** you can download crossbuild from [here](http://www.mo
 
 Source code:
 
+[Logic&Trick](https://github.com/LogicAndTrick)'s [mirror](http://files.logic-and-trick.com/Home/Index/Half-Life/Spirit%20of%20Half-Life) with different SoHL versions source code.
+
 *nekonomicon's* branch: https://github.com/nekonomicon/hlsdk-xash3d/tree/sohl1.2
 
 24. [Swiss Cheese Halloween](http://www.moddb.com/mods/half-life-halloween-mod)
