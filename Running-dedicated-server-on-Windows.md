@@ -4,13 +4,14 @@
 * Copy `SteamApps/common/Half-Life` folder to your server directory
 * Place xash3d binaries to `Half-Life` directory
 # Configuring server
-* Use server.cfg to set up server configuration. Add following lines:
+Use server.cfg to set up server configuration. Add following lines if needed:
 ```
 set defaultmap <mapname>
 set port 27015
-set rcon_passowrd <secret password>
+set rcon_password <secret password>
 ```
-change port number if needed
+Server will not run with valid defaultmap.
+Change port number if needed.
 # Running server
 * To run server, execute xash.exe -dedicated -dev 3
 (xash_vc.exe or xash_mingw.exe if xash.exe does not exist)
