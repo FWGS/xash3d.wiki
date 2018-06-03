@@ -11,3 +11,4 @@ This is main wiki for Xash3D FWGS version.
 * [[Mod Porting Guide]]
 * [[Scripting]]
 * [[List of mods which work on Android and other non-Windows platforms without troubles]]
+* [[Running dedicated server on Windows]]
