@@ -1,0 +1,17 @@
+# Getting server files
+* Download Half-Life Dedicated Server from [Steam](https://support.steampowered.com/kb_article.php?p_faqid=643) or [SteamCMD](https://developer.valvesoftware.com/wiki/SteamCMD) (this includes cstrike files too)
+* Download latest win32 [release](https://github.com/FWGS/xash3d/releases)
+* Copy `SteamApps/common/Half-Life` folder to your server directory
+* Place xash3d binaries to `Half-Life` directory
+# Configuring server
+* Use server.cfg to set up server configuration. Add following lines:
+```
+set defaultmap <mapname>
+set port 27015
+set rcon_passowrd <secret password>
+```
+change port number if needed
+# Running server
+* To run server, execute xash.exe -dedicated -dev 3
+(xash_vc.exe or xash_mingw.exe if xash.exe does not exist)
+* Use [Windows Task Scheduler](https://en.wikipedia.org/wiki/Windows_Task_Scheduler) to set up background task for server
