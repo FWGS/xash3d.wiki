@@ -10,9 +10,10 @@ set defaultmap <mapname>
 set port 27015
 set rcon_password <secret password>
 ```
-Server will not run with valid defaultmap.
+Server will not run without valid defaultmap value.
 Change port number if needed.
+rcon_password is optional, but you will not able to control background server without it
 # Running server
 * To run server, execute xash.exe -dedicated -dev 3
 (xash_vc.exe or xash_mingw.exe if xash.exe does not exist)
-* Use [Windows Task Scheduler](https://en.wikipedia.org/wiki/Windows_Task_Scheduler) to set up background task for server
+* Use [Windows Task Scheduler](https://en.wikipedia.org/wiki/Windows_Task_Scheduler) to set up background task for server or register it as Windows Service
