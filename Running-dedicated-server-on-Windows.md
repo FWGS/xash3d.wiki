@@ -14,7 +14,7 @@ Server will not run without valid defaultmap value.
 Change port number if needed.
 rcon_password is optional, but you will not able to control background server without it
 # Running server
-* First of all run cmd.exe from menu "start->execute" or create shortcut for xash.exe.
+* First of all run cmd.exe from menu "start->execute..." or create shortcut for xash.exe.
 Also, you can create .bat file.
 * Enter **xash.exe -dedicated -dev 3** in cmd console, .bat file or shortcut properties and run
 (xash_vc.exe or xash_mingw.exe if xash.exe does not exist)
