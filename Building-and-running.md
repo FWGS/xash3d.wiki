@@ -94,7 +94,7 @@ Setup your msvc6 enviroment, unpack SDL2 to xash3d folder and do:
 
 All mods that ported to android may be build to linux using Android.mk with microndk:
 
-[https://github.com/FWGS/microndk]
+[https://github.com/FWGS/microndk](https://github.com/FWGS/microndk)
 
 Clone microndk repo somewhere, change xash3d_config to preffered configuration (change arch to x86 
 for example)
