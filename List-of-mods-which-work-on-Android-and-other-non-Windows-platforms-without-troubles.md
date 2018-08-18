@@ -1185,3 +1185,4 @@ For mods from this category - place **cstrike** folder to folder where is **valv
 1. [Counter Strike 1.6: Deathmatch](http://www.moddb.com/games/xash3d-android/downloads/cs16dm) by *Hings*
 2. [DeathFortress](https://vk.com/cs_xash3d?w=wall-107446582_62350%2Fall) by *Hings*
 3. [XashFortress](https://vk.com/cs_xash3d?w=wall-107446582_57507%2Fall) by *Solexid*
+4. [Counter Strike: BreakThrough Edition](https://tieba.baidu.com/p/5836356722) by *Chinese Xash3D FWGS Community*
