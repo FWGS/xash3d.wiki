@@ -893,7 +893,7 @@ For **Linux** and **OS X** you can download crossbuild from [here](http://www.mo
 
 Source code:
 
-*nekonomicon's* branch: https://github.com/nekonomicon/hlsdk-xash3d/commits/aomdc
+*nekonomicon's* branch: https://github.com/nekonomicon/hlsdk-xash3d/tree/aomdc
 
 3. [Azure Sheep](https://www.moddb.com/mods/azure-sheep)
 
@@ -903,7 +903,7 @@ For **Linux** and **OS X** you can download crossbuild from [here](https://www.m
 
 Source code:
 
-*nekonomicon's* branch: https://github.com/nekonomicon/hlsdk-xash3d/commits/asheep
+*nekonomicon's* branch: https://github.com/nekonomicon/hlsdk-xash3d/tree/asheep
 
 4. [Black OPS](http://www.moddb.com/mods/black-ops)
 
@@ -913,7 +913,7 @@ For **Linux** and **OS X** you can download crossbuild from [here](http://www.mo
 
 Source code:
 
-*nekonomicon's* branch: https://github.com/nekonomicon/hlsdk-xash3d/commits/blackops
+*nekonomicon's* branch: https://github.com/nekonomicon/hlsdk-xash3d/tree/blackops
 
 5. [Bubblemod](http://www.bubblemod.org/dl_default.php)
 
@@ -986,6 +986,14 @@ Android launcher: [Play Market](https://play.google.com/store/apps/details?id=in
 Source code:
 
 *nekonomicon's* branch: https://github.com/nekonomicon/hlsdk-xash3d/tree/bshift
+
+12. [Half-Life: Echoes](https://www.moddb.com/mods/half-life-echoes)
+
+Android launcher: [ModDB](https://www.moddb.com/games/half-life/downloads/half-life-echoes-android-port), [Github](https://github.com/nekonomicon/HalfLife_Echoes-android/releases)
+
+Source code:
+
+*nekonomicon's* branch: https://github.com/nekonomicon/hlsdk-xash3d/tree/echoes
 
 12. Half-Life: Gravgun (unfinished) by *mittorn*, *a1batross* and *Solexid*
 
