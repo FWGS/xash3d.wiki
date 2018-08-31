@@ -979,7 +979,7 @@ Source code:
 
 *nekonomicon's* branch: https://github.com/nekonomicon/hlsdk-xash3d/tree/eftd
 
-11. [Half-Life: Blue Shift](https://www.yandex.ru/search/?text=steam%20blue%20shift&lr=54)
+11. [Half-Life: Blue Shift](https://store.steampowered.com/app/130/HalfLife_Blue_Shift/)
 
 Android launcher: [Play Market](https://play.google.com/store/apps/details?id=in.celest.xash3d.bshift), [ModDB](http://www.moddb.com/games/half-life-blue-shift/downloads/half-life-blue-shift-android-port-v10), [Github](https://github.com/nekonomicon/BS-android/releases)
 
@@ -997,7 +997,7 @@ New launcher(leaked by *lostgamer*) for android [here](https://vk.com/xashdroid?
 
 Source code: https://github.com/FWGS/hlsdk-xash3d/tree/gravgun
 
-13. [Half-Life: Opposing Force](https://www.yandex.ru/search/?text=steam%20opposing%20force&lr=54)
+13. [Half-Life: Opposing Force](https://store.steampowered.com/app/50/HalfLife_Opposing_Force/)
 
 Android launcher: [ModDB](http://www.moddb.com/games/xash3d-android/downloads/half-life-opposing-force-androidbeta), [VK](https://vk.com/androidopfor)
 
