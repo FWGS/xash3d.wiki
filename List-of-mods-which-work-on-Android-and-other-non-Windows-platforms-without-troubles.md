@@ -118,6 +118,7 @@ For mappacks - place *.bsp files to **valve/maps** folder, *.wad files to **valv
 87. [Graber v1.1](http://www.moddb.com/mods/graber-half-life-mod)
 88. [Ground Zero](http://www.moddb.com/mods/half-life-ground-zero) by *Derek 'Hellfire' McBurney*
 89. [Gut Reaction](http://www.moddb.com/mods/gut-reaction)
+90. [Half-Life C.A.G.E.D.](https://store.steampowered.com/app/679990/HalfLife_Caged/) (set **-num edicts 4096** in command-line parameters for successful start)
 90. [Half-Life: Dreamcast v1.1](http://www.moddb.com/mods/half-life-dreamcast)
 91. [Half-Life: OPS](http://www.dcfan.net.ru/forum/f109/half-life-ops-3791/) (link dead!)
 92. [Half-Quake](http://www.moddb.com/mods/halfquake-amen)
@@ -270,7 +271,6 @@ For mappacks - place *.bsp files to **valve/maps** folder, *.wad files to **valv
 239. [Xen](https://www.runthinkshootlive.com/posts/half-life-xen-2/)
 240. [You Are in Army Now](http://www.pcosmos.ca/mods-hl/downloads/?mod=armynow)
 241. [Zubben](https://www.runthinkshootlive.com/posts/zubben/)
-242. [Half-Life C.A.G.E.D.](https://store.steampowered.com/app/679990/HalfLife_Caged/) (set **-num edicts 4096** in command-line parameters for successful start)
 
 ## Unfinished singleplayer mods and mappacks
 1. [Alpha Research Facility v0.3](http://www.moddb.com/games/half-life/downloads/alpha-research-facility-v-03-steam)
