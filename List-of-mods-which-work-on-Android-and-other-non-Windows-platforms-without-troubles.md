@@ -66,6 +66,7 @@ For mappacks - place *.bsp files to **valve/maps** folder, *.wad files to **valv
 36. [Construction](https://www.runthinkshootlive.com/posts/construction/)
 37. [Conundrum](https://www.runthinkshootlive.com/posts/conundrum/)
 38. [Conundrum 2](https://www.runthinkshootlive.com/posts/conundrum-2/)
+38. [Crack-Life](http://www.moddb.com/mods/crack-life)
 39. [Crash](https://www.runthinkshootlive.com/posts/crash/) (there is a small issue with a lift in a final map - you should stay closely to the lift's button after you've pressed it, otherwise door of the lift won't open)
 40. [CWC Board Mappack Initiative](http://www.moddb.com/mods/cwc-pack-initiative) (the mod has inner bugs)
 41. [DAV Sub](http://www.moddb.com/mods/davsub)
