@@ -1057,7 +1057,7 @@ Source code: https://github.com/FWGS/paranoia_toolkit
 
 19. [Poke646](http://poke646.com/)
 
-Android launcher: [Play Market](https://play.google.com/store/apps/details?id=in.celest.xash3d.poke646), [ModDB](http://www.moddb.com/mods/poke646/downloads/poke646-android-port), [Github](https://github.com/nekonomicon/Poke646-android/releases)
+Android launcher: [Play Market](https://play.google.com/store/apps/details?id=in.celest.xash3d.poke646), [ModDB](http://www.moddb.com/mods/poke646/downloads/poke646-android-port-v11), [Github](https://github.com/nekonomicon/Poke646-android/releases)
 
 For **Linux** you can download special build from [here](http://www.moddb.com/mods/poke646-anniversary-edition/downloads/poke646-port-for-linux-xash3d)
 
@@ -1067,7 +1067,7 @@ Source code:
 
 20. [Poke646: Vendetta](http://poke646.com/)
 
-Android launcher: [Play Market](https://play.google.com/store/apps/details?id=in.celest.xash3d.vendetta), [ModDB](http://www.moddb.com/mods/poke646-vendetta/downloads/poke646-vendetta-android-port), [Github](https://github.com/nekonomicon/Poke646_Vendetta-android/releases)
+Android launcher: [Play Market](https://play.google.com/store/apps/details?id=in.celest.xash3d.vendetta), [ModDB](http://www.moddb.com/mods/poke646-vendetta/downloads/poke646-vendetta-android-port-v11), [Github](https://github.com/nekonomicon/Poke646_Vendetta-android/releases)
 
 For **Linux** you can download special build from [here](http://www.moddb.com/mods/poke646-anniversary-edition/downloads/poke646-vendetta-for-linux-xash3d-only)
 
