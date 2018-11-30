@@ -1212,7 +1212,7 @@ Source code:
 # List of mods for Counter Strike
 For mods from this category - place **cstrike** folder to folder where is **valve** folder located and install [CS16Client](https://play.google.com/store/apps/details?id=in.celest.xash3d.cs16client) launcher.
 
-1. [Counter Strike: BreakThrough Edition](https://tieba.baidu.com/p/5836356722) by *Chinese Xash3D FWGS Community*
+1. [Counter Strike: BreakThrough Edition](https://github.com/MoeMod/CSBTE-Mobile/releases) by *Chinese Xash3D FWGS Community*
 2. [Counter Strike 1.6: Deathmatch](http://www.moddb.com/games/xash3d-android/downloads/cs16dm) by *Hings*
 3. [DeathFortress](https://vk.com/cs_xash3d?w=wall-107446582_62350%2Fall) by *Hings*
 4. [XashFortress](https://vk.com/cs_xash3d?w=wall-107446582_57507%2Fall) by *Solexid*
