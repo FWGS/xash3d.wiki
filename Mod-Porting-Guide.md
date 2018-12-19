@@ -37,12 +37,12 @@ Most singleplayer mods don't really use vgui at all. It is used in multiplayer o
 * Redefine all DLLEXPORT defines as empty field (Place it under _WIN32 macro if you want to keep windows compatibility).
 * Remove hud_servers.cpp and Servers_Init/Servers_Shutdown from hud.cpp
 * Fix CAPS filenames in includes (like STDIO.H, replace by stdio.h).
-* Replace broken macros as DECLARE_MESSAGE, DECLARE_COMMAND by fixed examples from our hlsdk-client port (cl_util.h)
+* Replace broken macros as DECLARE_MESSAGE, DECLARE_COMMAND by fixed examples from our hlsdk-xash3d port (cl_util.h)
 * Add ctype.h where it is need (tolower, isspace functions)
 * Add string.h where it is need (memcpy, strcpy, etc)
 * Use in_defs.h from hlsdk_client
-* Add scoreboard_stub.cpp and input_stub.cpp from hlsdk-client to fix linking.
-Now your client should be able to build and work correctly. Add input_xash3d.cpp from hlsdk-client project to fix input.
+* Add scoreboard_stub.cpp and input_stub.cpp from hlsdk-xash3d to fix linking.
+Now your client should be able to build and work correctly. Add input_xash3d.cpp from hlsdk-xash3d project to fix input.
 
 #### Multiplayer fix (Stage 2)
 Look at hlsdk-xash3d project.
@@ -57,16 +57,16 @@ Main changes are:
 ### Second way: move mod to hlsdk-xash3d
 Look at changes you made in client.
 
-If there are not much changes (for example, only some weapons was add), add these changes in hlsdk-client.
+If there are not much changes (for example, only some weapons was add), add these changes in hlsdk-xash3d.
 
-You may use diff with original HLSDK you used and apply it as patch to hlsdk-client.
+You may use diff with original HLSDK you used and apply it as patch to hlsdk-xash3d.
 
 Files must have same line endings (use dos2unix on all files).
 
 I recommend to enable ignoring space changes in diff.
 ### Writing Makefiles
 
-Use Makefile from hlsdk-client as Makefile example.
+Use Makefile from hlsdk-xash3d as Makefile example.
 
 Get .c and .cpp file lists from Visual Studio project and fill SRCS and SRCS_C variables to Makefile.
 
