@@ -151,7 +151,7 @@ If you built it with XASH_VGUI, also copy vgui.so:
     
 Copy script:
 
-    cp ../xash3d.sh $HOME/Games/Xash3D
+    cp ../scripts/xash3d.sh $HOME/Games/Xash3D
 
 Run:
 
