@@ -1,32 +1,24 @@
-# Some simple scripting extensions was add
-
-Enabling scripting:
-
-`cmd_scripting 1`
-
-This is archive cvar, it will be saved.
-
 ## Console variables
 
 Console variables (or CVars) are present in all quake-based games.
 
-By default, it is settings, created  by engine, server or client libraries.
+By default, it is settings, created by engine, server or client libraries.
 
-But you can use `set` command to define variiables even if they are not created by engine.
+But you can use `set` command to define variables even if they are not created by the engine.
 
 For example, you can set cvar before it is registered in code.
 
 `set defaultmap crossfire`
 
-This works even in server.cfg before server cvars initialization, and engine will reuse it's value on cvar creation
+This works even in server.cfg before server cvars initialization and the engine will reuse its value on cvar creation
 
 ## Aliases
 
-Alias allows to define new commands.
+An alias allows to define new commands.
 
 `alias wnext "invnext;wait;wait;+attack;wait;-attack"`
 
-You can hook any command by adding alias to it and unaliasing it, when you want to use original command.
+You can hook any command by adding an alias to it and unaliasing it, when you want to use original command.
 
 ```
 alias invnext1 "unalias invnext;wnext;alias invnext invnext1"
@@ -35,7 +27,11 @@ alias invnext invnext1
 
 ## CVar substitution
 
-This is extension of xash3d fork, that can be enabled by  cmd_scripting cvar
+This is an extension of Xash3D FWGS(merged to original Xash3D since build 3887), that can be enabled by cmd_scripting cvar.
+
+Enabling scripting: `cmd_scripting 1`
+
+This is an archive cvar and it will be saved.
 
 You can substitute cvar value to any command by adding \$ symbol:
 
@@ -43,7 +39,7 @@ You can substitute cvar value to any command by adding \$ symbol:
 
 ## Condition checking
 
-Other extension, that allows check cvar values.
+Another extension(merged to original Xash3D since build 3887), that allows checking cvar values.
 
 ```
 if <value1> <operator> <value2>
