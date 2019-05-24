@@ -25,21 +25,23 @@ alias invnext1 "unalias invnext;wnext;alias invnext invnext1"
 alias invnext invnext1
 ```
 
-## CVar substitution
+## Scripting extensions
 
-This is an extension of Xash3D FWGS(merged to original Xash3D since build 3887), that can be enabled by cmd_scripting cvar.
+This is an extensions of Xash3D FWGS(merged to original Xash3D since build 3887), that can be enabled by cmd_scripting cvar.
 
 Enabling scripting: `cmd_scripting 1`
 
 This is an archive cvar and it will be saved.
 
+### CVar substitution
+
 You can substitute cvar value to any command by adding \$ symbol:
 
 `echo $sv_cheats`
 
-## Condition checking
+### Condition checking
 
-Another extension(merged to original Xash3D since build 3887), that allows checking cvar values.
+Allows checking cvar values.
 
 ```
 if <value1> <operator> <value2>
@@ -47,6 +49,8 @@ if <value1> <operator> <value2>
 :if <value3>
 ::<action2>
 :<action3>
+else
+:<action4>
 ```
 
 * Values are any string or numeric values (for example, substituted cvars).
