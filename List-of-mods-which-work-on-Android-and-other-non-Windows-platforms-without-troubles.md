@@ -1215,7 +1215,7 @@ library suffix for **iOS**: **Zombie-X-DLE**
 
 Source code:
 
-*nekonomicon's* branch: https://github.com/nekonomicon/SoHL-1.2/tree/zombie-x
+*nekonomicon's* branch: https://github.com/FWGS/hlsdk-xash3d/tree/zombie-x
 
 # List of mods for Counter Strike
 For mods from this category - place **cstrike** folder to folder where is **valve** folder located and install [CS16Client](https://play.google.com/store/apps/details?id=in.celest.xash3d.cs16client) launcher.
