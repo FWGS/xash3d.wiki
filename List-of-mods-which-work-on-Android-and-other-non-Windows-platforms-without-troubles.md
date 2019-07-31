@@ -885,7 +885,7 @@ Source code:
 
 Original source code: https://github.com/martinwebrant/agmod
 
-*nekonomicon's* branch: https://github.com/nekonomicon/hlsdk-xash3d/tree/aghl
+*nekonomicon's* branch: https://github.com/FWGS/hlsdk-xash3d/tree/aghl
 
 2. [Afraid of Monsters: Director's Cut](http://www.moddb.com/mods/afraid-of-monsters-dc)
 
@@ -895,7 +895,7 @@ For **Linux** and **OS X** you can download crossbuild from [here](http://www.mo
 
 Source code:
 
-*nekonomicon's* branch: https://github.com/nekonomicon/hlsdk-xash3d/tree/aomdc
+*nekonomicon's* branch: https://github.com/FWGS/hlsdk-xash3d/tree/aomdc
 
 3. [Azure Sheep](https://www.moddb.com/mods/azure-sheep)
 
@@ -905,7 +905,7 @@ For **Linux** and **OS X** you can download crossbuild from [here](https://www.m
 
 Source code:
 
-*nekonomicon's* branch: https://github.com/nekonomicon/hlsdk-xash3d/tree/asheep
+*nekonomicon's* branch: https://github.com/FWGS/hlsdk-xash3d/tree/asheep
 
 4. [Black OPS](http://www.moddb.com/mods/black-ops)
 
@@ -915,7 +915,7 @@ For **Linux** and **OS X** you can download crossbuild from [here](http://www.mo
 
 Source code:
 
-*nekonomicon's* branch: https://github.com/nekonomicon/hlsdk-xash3d/tree/blackops
+*nekonomicon's* branch: https://github.com/FWGS/hlsdk-xash3d/tree/blackops
 
 5. [Bubblemod](http://www.bubblemod.org/dl_default.php)
 
@@ -929,7 +929,7 @@ Source code:
 
 You can find original source code into archive from **downloads** section on **bubblemod.org**
 
-*nekonomicon's* branch: https://github.com/nekonomicon/hlsdk-xash3d/commits/bubblemod
+*nekonomicon's* branch: https://github.com/FWGS/hlsdk-xash3d/commits/bubblemod
 
 6. [Cleaner's Adventures](http://www.moddb.com/mods/cleaners-adventures)
 
@@ -939,7 +939,7 @@ For **Linux** and **OS X** you can download crossbuild from [here](http://www.mo
 
 Source code:
 
-*nekonomicon's* branch: https://github.com/nekonomicon/hlsdk-xash3d/commits/CAd
+*nekonomicon's* branch: https://github.com/FWGS/hlsdk-xash3d/commits/CAd
 
 7. [Counter Strike 1.6](https://store.steampowered.com/app/10/CounterStrike/)
 
@@ -969,7 +969,7 @@ Source code:
 
 Original source code: https://github.com/ValveSoftware/halflife/tree/master/dmc
 
-*nekonomicon's* branch: https://github.com/nekonomicon/hlsdk-xash3d/tree/dmc
+*nekonomicon's* branch: https://github.com/FWGS/hlsdk-xash3d/tree/dmc
 
 10. [Escape from the Darkness](http://www.moddb.com/mods/escape-from-the-darkness)
 
@@ -979,7 +979,7 @@ For **Linux** and **OS X** you can download crossbuild from [here](http://www.mo
 
 Source code:
 
-*nekonomicon's* branch: https://github.com/nekonomicon/hlsdk-xash3d/tree/eftd
+*nekonomicon's* branch: https://github.com/FWGS/hlsdk-xash3d/tree/eftd
 
 11. [Half-Life: Blue Shift](https://store.steampowered.com/app/130/HalfLife_Blue_Shift/)
 
@@ -987,7 +987,7 @@ Android launcher: [Play Market](https://play.google.com/store/apps/details?id=in
 
 Source code:
 
-*nekonomicon's* branch: https://github.com/nekonomicon/hlsdk-xash3d/tree/bshift
+*nekonomicon's* branch: https://github.com/FWGS/hlsdk-xash3d/tree/bshift
 
 12. [Half-Life: Echoes](https://www.moddb.com/mods/half-life-echoes)
 
@@ -995,7 +995,7 @@ Android launcher: [ModDB](https://www.moddb.com/games/half-life/downloads/half-l
 
 Source code:
 
-*nekonomicon's* branch: https://github.com/nekonomicon/hlsdk-xash3d/tree/echoes
+*nekonomicon's* branch: https://github.com/FWGS/hlsdk-xash3d/tree/echoes
 
 13. Half-Life: Gravgun (unfinished) by *mittorn*, *a1batross* and *Solexid*
 
@@ -1017,7 +1017,7 @@ Source code:
 
 *lostgamer's* branch: https://github.com/LostGamerHL/hlsdk-xash3d/tree/opfor
 
-*nekonomicon's* branch: https://github.com/nekonomicon/hlsdk-xash3d/tree/opfor
+*nekonomicon's* branch: https://github.com/FWGS/hlsdk-xash3d/tree/opfor
 
 15. [Half-Life: TopDown](https://www.moddb.com/mods/half-life-top-downs)
 
@@ -1035,7 +1035,7 @@ For **Linux** and **OS X** you can download crossbuild from [here](http://www.mo
 
 Source code:
 
-*nekonomicon's* branch: https://github.com/nekonomicon/hlsdk-xash3d/tree/visitors
+*nekonomicon's* branch: https://github.com/FWGS/hlsdk-xash3d/tree/visitors
 
 17. [Half-Screwed: Death and Rebirth](http://www.moddb.com/mods/half-screwed) 
 
@@ -1045,7 +1045,7 @@ Source code:
 
 Original source code: https://github.com/desukuran/half-screwed
 
-*nekonomicon's* branch: https://github.com/nekonomicon/hlsdk-xash3d/tree/half-screwed
+*nekonomicon's* branch: https://github.com/FWGS/hlsdk-xash3d/tree/half-screwed
 
 18. [Night at the Office](http://www.moddb.com/mods/night-at-the-office)
 
@@ -1053,7 +1053,7 @@ Android launcher: [Play Market](https://play.google.com/store/apps/details?id=in
 
 Source code:
 
-*nekonomicon's* branch: https://github.com/nekonomicon/hlsdk-xash3d/tree/noffice
+*nekonomicon's* branch: https://github.com/FWGS/hlsdk-xash3d/tree/noffice
 
 19. [Paranoia](http://www.moddb.com/mods/paranoia)
 
@@ -1071,7 +1071,7 @@ For **Linux** you can download special build from [here](http://www.moddb.com/mo
 
 Source code:
 
-*nekonomicon's* branch: https://github.com/nekonomicon/hlsdk-xash3d/tree/poke646
+*nekonomicon's* branch: https://github.com/FWGS/hlsdk-xash3d/tree/poke646
 
 21. [Poke646: Vendetta](http://poke646.com/)
 
@@ -1081,7 +1081,7 @@ For **Linux** you can download special build from [here](http://www.moddb.com/mo
 
 Source code:
 
-*nekonomicon's* branch: https://github.com/nekonomicon/hlsdk-xash3d/tree/poke646_vendetta
+*nekonomicon's* branch: https://github.com/FWGS/hlsdk-xash3d/tree/poke646_vendetta
 
 22. [Quake Remake](http://www.moddb.com/games/quake-remake)
 
@@ -1099,7 +1099,7 @@ For **Linux** and **OS X** you can download crossbuild from [here](http://www.mo
 
 Source code:
 
-*nekonomicon's* branch: https://github.com/nekonomicon/hlsdk-xash3d/tree/rebellion
+*nekonomicon's* branch: https://github.com/FWGS/hlsdk-xash3d/tree/rebellion
 
 24. [Residual Life](http://www.moddb.com/mods/hl-residual-life)
 
@@ -1111,7 +1111,7 @@ For **Linux** and **OS X** you can download crossbuild from [here](http://www.mo
 
 Source code:
 
-*nekonomicon's* branch: https://github.com/nekonomicon/hlsdk-xash3d/tree/residual_point
+*nekonomicon's* branch: https://github.com/FWGS/hlsdk-xash3d/tree/residual_point
 
 25. [Residual Point](http://www.moddb.com/mods/hl-residual-point/downloads/half-life-residual-point-crossplatform)
 
@@ -1123,7 +1123,7 @@ For **Linux** and **OS X** you can download crossbuild from [here](http://www.mo
 
 Source code:
 
-*nekonomicon's* branch: https://github.com/nekonomicon/hlsdk-xash3d/tree/residual_point
+*nekonomicon's* branch: https://github.com/FWGS/hlsdk-xash3d/tree/residual_point
 
 26. [Spirit of Half-Life 1.2](http://www.moddb.com/mods/spirit-of-half-life)
 
@@ -1137,7 +1137,7 @@ Source code:
 
 [Logic&Trick](https://github.com/LogicAndTrick)'s [mirror](http://files.logic-and-trick.com/Home/Index/Half-Life/Spirit%20of%20Half-Life) with different SoHL versions source code.
 
-*nekonomicon's* branch: https://github.com/nekonomicon/hlsdk-xash3d/tree/sohl1.2
+*nekonomicon's* branch: https://github.com/FWGS/hlsdk-xash3d/tree/sohl1.2
 
 27. [Swiss Cheese Halloween](http://www.moddb.com/mods/half-life-halloween-mod)
 
@@ -1147,7 +1147,7 @@ library suffix for **iOS**: **shall**
 
 Source code:
 
-*nekonomicon's* branch: https://github.com/nekonomicon/SoHL-1.2/tree/halloween
+*nekonomicon's* branch: https://github.com/FWGS/hlsdk-xash3d/tree/halloween
 
 28. [The Gate](http://www.moddb.com/mods/the-gate)
 
@@ -1157,7 +1157,7 @@ library suffix for **iOS**: **thegate** / **TheGate**
 
 Source code:
 
-*nekonomicon's* branch: https://github.com/nekonomicon/hlsdk-xash3d/tree/thegate
+*nekonomicon's* branch: https://github.com/FWGS/hlsdk-xash3d/tree/thegate
 
 29. [They Hunger: Trilogy](http://www.moddb.com/mods/they-hunger)
 
@@ -1169,7 +1169,7 @@ For **Linux** and **OS X** you can download crossbuild from [here](http://www.mo
 
 Source code:
 
-*nekonomicon's* branch: https://github.com/nekonomicon/hlsdk-xash3d/tree/theyhunger
+*nekonomicon's* branch: https://github.com/FWGS/hlsdk-xash3d/tree/theyhunger
 
 30. [ThreeWave CTF](https://www.moddb.com/games/deathmatch-classic/downloads/threewave-ctf)
 
@@ -1179,7 +1179,7 @@ For **Linux** and **OS X** you can download patch from [here](https://www.moddb.
 
 Source code:
 
-*nekonomicon's* branch: https://github.com/nekonomicon/hlsdk-xash3d/tree/dmc
+*nekonomicon's* branch: https://github.com/FWGS/hlsdk-xash3d/tree/dmc
 
 31. [Times of Troubles](http://www.moddb.com/mods/times-of-troubles)
 
@@ -1189,7 +1189,7 @@ For **Linux** and **OS X** you can download crossbuild from [here](http://www.mo
 
 Source code:
 
-*nekonomicon's* branch: https://github.com/nekonomicon/hlsdk-xash3d/tree/tot
+*nekonomicon's* branch: https://github.com/FWGS/hlsdk-xash3d/tree/tot
 
 32. [XashXT](https://cs-mapping.com.ua/forum/showthread.php?t=38319)
 
@@ -1205,7 +1205,7 @@ Source code:
 
 Just compile SoHL 1.0-1.2 with -DXENWARRIOR flag.
 
-*nekonomicon's* branch: https://github.com/nekonomicon/hlsdk-xash3d/tree/sohl1.2
+*nekonomicon's* branch: https://github.com/FWGS/hlsdk-xash3d/tree/sohl1.2
 
 34. [Zombie-X](http://www.moddb.com/mods/zombie-x-10-final)
 
