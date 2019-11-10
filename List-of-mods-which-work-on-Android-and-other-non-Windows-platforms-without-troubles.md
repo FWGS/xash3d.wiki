@@ -865,11 +865,11 @@ On **android** install launcher from [here](https://github.com/FWGS/XashXT/relea
 # List of games and mods with custom gamedll
 For mods from this category - first of all place mod folder to folder where is **valve** folder located.
 
-On **android** needed install separate launcher with custom game libraries
+On **android** need to install separate launcher with custom game libraries
 
-On **iOS** needed run the game from Xash3D FWGS app with command-line parameter `-game <modfolder>` and special library suffix(if it needed).
+On **iOS** need to run the game from Xash3D FWGS app with command-line parameter `-game <modfolder>` and special library suffix(if it needed).
 
-On **Linux** and **OS X** needed special build for this OSes.
+On **Linux** and **OS X** need to download special build for this OSes.
 
 Package for **FreeBSD** already has libraries for some mods from this list.
 
