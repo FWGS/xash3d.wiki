@@ -1,3 +1,5 @@
+**MOVED TO https://github.com/FWGS/xash3d-fwgs/blob/master/Documentation/mod-porting-guide.md**
+
 # Server porting
 Original valve's server code was compatible with linux and gcc 2.x.
 Newer gcc versions have restriction which breaks build.
