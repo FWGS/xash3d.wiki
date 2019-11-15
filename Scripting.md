@@ -1,3 +1,5 @@
+**MOVED TO https://github.com/FWGS/xash3d-fwgs/blob/master/Documentation/console-scripting.md**
+
 ## Console variables
 
 Console variables (or CVars) are present in all quake-based games.
