@@ -1,3 +1,5 @@
+**MOVED TO https://github.com/FWGS/xash3d-fwgs/blob/master/Documentation/public-servers-rules-and-recommendations.md**
+
 As online community is growing, we don't want to keep bad or invalid servers on the Internet Games list. It's a common rules for all Xash3D server owners who are using default master server. 
 
 1. Breaking master server or clients is prohibited in any way. If you found a serious bug, contact us at contact 'at' fwgs.ru or post an issue at GitHub.
