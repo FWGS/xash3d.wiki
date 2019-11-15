@@ -1,3 +1,5 @@
+**MOVED TO https://github.com/FWGS/xash3d-fwgs/blob/master/Documentation/input-interface.md**
+
 ## Purpose / Цель
 **Eng:**
 Clients have different platform-depended input code now.
